@@ -25,7 +25,13 @@ export function initUxAi(): () => void {
   const cards = [...document.querySelectorAll<HTMLElement>('.ux-ai-card')];
   if (!section || !stage || !intro || words.length < 2 || !cards.length) return () => {};
 
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
+  // Mobile / reduced motion: static CSS layout. The scroll drum was the main hitch under the hero.
+  if (
+    matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    matchMedia('(max-width: 767px)').matches
+  ) {
+    return () => {};
+  }
 
   const touchUi = matchMedia('(hover: none), (max-width: 767px)').matches;
   const geo = { lx: 0, ly: 0, rx: 0, ry: 0, h: 1000, step: 356 };

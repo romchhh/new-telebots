@@ -1382,6 +1382,12 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
     --finale-band: .1
   }
 
+  .finale-inner,
+  .finale-reveal {
+    will-change: auto;
+    filter: none;
+  }
+
   .finale-inner {
     text-align: center;
     align-items: center;

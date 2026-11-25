@@ -178,10 +178,53 @@
   }
 }
 
-@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+/* Phone: static stack. Sticky 4.5-screen drum + per-frame transforms hitch the scroll. */
+@media (max-width: 767px) {
+  .ux-ai {
+    height: auto !important;
+  }
+
   .ux-ai-stage {
-    height: calc(var(--vh) - 128px);
-    top: 64px;
+    perspective: none;
+    height: auto;
+    top: auto;
+    padding: 72px var(--pad) 48px;
+    position: relative;
+    overflow: visible;
+  }
+
+  .ux-ai-intro {
+    padding: 0;
+    position: relative;
+    inset: auto;
+  }
+
+  .ux-ai-line,
+  .ux-ai-plus,
+  .ux-ai-word,
+  .ux-ai-card {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .ux-ai-drum {
+    transform-style: flat;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+    display: flex;
+    position: relative;
+    inset: auto;
+  }
+
+  .ux-ai-card {
+    --card: min(168px, 42vw);
+    position: relative;
+    top: auto;
+    left: auto;
   }
 }
 

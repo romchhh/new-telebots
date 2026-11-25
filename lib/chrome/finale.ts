@@ -22,7 +22,6 @@ export function initFinale(): () => void {
   let vw = innerWidth;
   let mode = 'reveal';
   let overflowTravel = 0;
-  let finaleDocTop = 0;
   let frozen = false;
   let raf = 0;
   const cache = {
@@ -109,8 +108,6 @@ export function initFinale(): () => void {
     const next = vw < 768 || innerH > 2 * vh ? 'static' : 'reveal';
     overflowTravel = next === 'reveal' ? Math.max(0, Math.ceil(innerH - bandH)) : 0;
     spacer.style.height = overflowTravel ? `${Math.round(bandH) + overflowTravel}px` : '';
-    // Document Y of finale — refreshed on measure, used instead of per-frame getBoundingClientRect.
-    finaleDocTop = Math.round(finale.getBoundingClientRect().top + scrollY);
     if (next !== mode || root.dataset.finaleMode !== next) {
       mode = next;
       root.dataset.finaleMode = next;
@@ -123,16 +120,12 @@ export function initFinale(): () => void {
     if (mode === 'static') {
       unfreeze();
       finale.style.setProperty('--p', '1');
-      const top = finaleDocTop - scrollY;
-      const p = Math.max(0, Math.min(1, (vh - top) / (0.25 * vh)));
-      const pKey = p > 0 ? p.toFixed(3) : '';
-      if (cache.finaleP !== pKey) {
-        cache.finaleP = pKey;
-        if (p > 0) root.style.setProperty('--finale-p', pKey);
-        else root.style.removeProperty('--finale-p');
+      // No per-frame --finale-p / box-shadow on phones — that was the footer hitch.
+      if (cache.finaleP) {
+        cache.finaleP = '';
+        root.style.removeProperty('--finale-p');
       }
-      setActive(p > 0);
-      // Keep header + veil visible while footer scrolls in (no opacity fade).
+      setActive(false);
       if (header) {
         header.style.opacity = '';
         header.style.translate = '';
@@ -248,6 +241,7 @@ export function initFinale(): () => void {
   };
 
   const schedule = () => {
+    if (mode === 'static') return;
     if (!raf) raf = requestAnimationFrame(tick);
   };
 
