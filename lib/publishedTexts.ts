@@ -2,32 +2,30 @@
 
 export const ROBOTS_TXT = `# robots.txt for TeleBots
 # https://telebots.site/robots.txt
+#
+# Do NOT Disallow /_next/ — Google needs JS/CSS chunks to render pages.
+# Blocking /_next/ fills Search Console with "Blocked by robots.txt" on assets.
 
-User-Agent: *
+User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 
-User-Agent: Googlebot
+User-agent: Googlebot
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 
-User-Agent: Bingbot
+User-agent: Bingbot
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 
 Sitemap: https://telebots.site/sitemap.xml
 Sitemap: https://telebots.site/blog-sitemap.xml
 
-Host: https://telebots.site
-
-# Last updated: 2026-11-15
+# Last updated: 2026-11-26
 # Content-Signal: https://contentsignals.org/
 `;
 
