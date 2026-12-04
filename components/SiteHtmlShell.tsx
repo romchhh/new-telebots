@@ -34,6 +34,7 @@ export default function SiteHtmlShell({
 
         <meta name="theme-color" content="#000000" />
         <meta name="google-site-verification" content="B6RsISu82MaHNjyNFTkfGrgB0SFwQDHLNrlGh0RoQe4" />
+        <meta name="facebook-domain-verification" content="b8ywohxtfsgr1snd3fne0h1gs3tog4" />
         {process.env.NEXT_PUBLIC_BING_VERIFICATION && (
           <meta name="msvalidate.01" content={process.env.NEXT_PUBLIC_BING_VERIFICATION} />
         )}
