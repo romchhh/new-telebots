@@ -19,7 +19,8 @@ export function getServiceSeoLongForm(lang: Language, serviceId: string): Servic
     serviceId !== 'chatbots' &&
     serviceId !== 'websites' &&
     serviceId !== 'design' &&
-    serviceId !== 'apps'
+    serviceId !== 'apps' &&
+    serviceId !== 'crm'
   ) {
     return null;
   }

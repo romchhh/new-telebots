@@ -47,6 +47,15 @@ export const SERVICE_PAGE_MEDIA: Record<ServiceId, ServicePageMedia> = {
     ],
     wide: '/other/workspace-laptop-rocks-cinematic.jpg',
   },
+  crm: {
+    feature: '/services/services-crm.jpg',
+    strip: [
+      '/portfolio/portfolio-lumen-crm.jpg',
+      '/portfolio/portfolio-adfocus-crm.jpg',
+      '/portfolio/portfolio-elf-duck-crm.jpg',
+    ],
+    wide: '/services/services-crm-hero.jpg',
+  },
 };
 
 export function getServicePageMedia(serviceId: ServiceId): ServicePageMedia {

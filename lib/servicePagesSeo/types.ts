@@ -1,6 +1,6 @@
 import type { ServiceAudienceCopy } from '@/components/ServiceAudienceSection';
 
-export type ServiceSeoSlug = 'chatbots' | 'websites' | 'design' | 'apps';
+export type ServiceSeoSlug = 'chatbots' | 'websites' | 'design' | 'apps' | 'crm';
 
 export type ServiceRichBlock = { title: string; body: string };
 

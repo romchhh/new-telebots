@@ -614,6 +614,66 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Telegram-бот знакомств: KYC, интересы, DateRadar'
     ),
   },
+  {
+    id: 'lumen-crm',
+    image: '/portfolio/portfolio-lumen-crm.jpg',
+    category: 'websites',
+    copy: t(
+      'LUMEN CRM',
+      'Адмін-кабінет студії: продукти, запити, ліди та медіа',
+      'Studio admin CRM: products, inquiries, leads & media',
+      ['CRM', 'Admin', 'Inquiries'],
+      ['CRM', 'Admin', 'Inquiries'],
+      'Дашборд • Запити • Продукти • Ролі',
+      'Dashboard • Inquiries • Products • Roles',
+      'Panel admina studia: produkty, zapytania, leady i media',
+      'Админ-кабинет студии: продукты, запросы, лиды и медиа',
+      ['CRM', 'Admin', 'Zapytania'],
+      ['CRM', 'Admin', 'Запросы'],
+      'Dashboard • Zapytania • Produkty • Role',
+      'Дашборд • Запросы • Продукты • Роли'
+    ),
+  },
+  {
+    id: 'adfocus-crm',
+    image: '/portfolio/portfolio-adfocus-crm.jpg',
+    category: 'websites',
+    copy: t(
+      'ADFOCUS CRM',
+      'Фарм-система + CRM: кабінет, ролі, клієнти та метрики',
+      'Farm system + CRM: cabinet, roles, clients & metrics',
+      ['CRM', 'Farm', 'Roles'],
+      ['CRM', 'Farm', 'Roles'],
+      'Суперадмін • Клієнти • Профіт • Статуси',
+      'Superadmin • Clients • Profit • Statuses',
+      'System farm + CRM: panel, role, klienci i metryki',
+      'Фарм-система + CRM: кабинет, роли, клиенты и метрики',
+      ['CRM', 'Farm', 'Role'],
+      ['CRM', 'Фарм', 'Роли'],
+      'Superadmin • Klienci • Profit • Statusy',
+      'Суперадмин • Клиенты • Профит • Статусы'
+    ),
+  },
+  {
+    id: 'elf-duck-crm',
+    image: '/portfolio/portfolio-elf-duck-crm.jpg',
+    category: 'websites',
+    copy: t(
+      'ELF DUCK CRM',
+      'Продажі й маркетинг: замовлення, клієнти, інсайти',
+      'Sales & marketing: orders, clients, product insights',
+      ['CRM', 'Sales', 'Dashboard'],
+      ['CRM', 'Sales', 'Dashboard'],
+      'Виручка • Замовлення • Повторні покупки',
+      'Revenue • Orders • Repeat purchases',
+      'Sprzedaż i marketing: zamówienia, klienci, insighty',
+      'Продажи и маркетинг: заказы, клиенты, инсайты',
+      ['CRM', 'Sales', 'Dashboard'],
+      ['CRM', 'Продажи', 'Дашборд'],
+      'Przychód • Zamówienia • Powtórne zakupy',
+      'Выручка • Заказы • Повторные покупки'
+    ),
+  },
 ];
 
 export function getPortfolioCards(lang: Lang): Array<

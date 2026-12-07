@@ -73,6 +73,7 @@ TeleBots (telebots.site; ФОП Федонюк Роман Ігорович, ЄД
 - [Chatbots](https://telebots.site/uk/services/chatbots): Telegram / WhatsApp / Viber bots with CRM and payments
 - [Mobile apps](https://telebots.site/uk/services/apps): iOS and Android — MVP, payments, push, App Store / Google Play
 - [Design](https://telebots.site/uk/services/design): Logo, brand identity, and UI/UX
+- [CRM systems](https://telebots.site/uk/services/crm): Custom CRM — pipeline, clients, tasks, roles, integrations
 
 ## Contact
 

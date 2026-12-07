@@ -1,14 +1,19 @@
-export const SERVICE_IDS = ['websites', 'chatbots', 'design', 'apps'] as const;
+export const SERVICE_IDS = ['websites', 'chatbots', 'design', 'apps', 'crm'] as const;
 export type ServiceId = (typeof SERVICE_IDS)[number];
 
-export const SERVICE_KEY_MAP: Record<
-  ServiceId,
-  'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage'
-> = {
+export type ServiceTranslationKey =
+  | 'websitesPage'
+  | 'chatbotsPage'
+  | 'designPage'
+  | 'appsPage'
+  | 'crmPage';
+
+export const SERVICE_KEY_MAP: Record<ServiceId, ServiceTranslationKey> = {
   websites: 'websitesPage',
   chatbots: 'chatbotsPage',
   design: 'designPage',
   apps: 'appsPage',
+  crm: 'crmPage',
 };
 
 export const SERVICE_IMAGES: Record<ServiceId, string> = {
@@ -16,6 +21,7 @@ export const SERVICE_IMAGES: Record<ServiceId, string> = {
   chatbots: '/services/services-chatbots.jpg',
   design: '/services/services-design.jpg',
   apps: '/services/services-apps-hero.jpg',
+  crm: '/services/services-crm-hero.jpg',
 };
 
 export function getServiceKey(serviceId: string): ServiceId | null {
@@ -23,9 +29,7 @@ export function getServiceKey(serviceId: string): ServiceId | null {
   return null;
 }
 
-export function getServiceKeyForTranslations(
-  serviceId: string
-): 'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage' | null {
+export function getServiceKeyForTranslations(serviceId: string): ServiceTranslationKey | null {
   const id = getServiceKey(serviceId);
   return id ? SERVICE_KEY_MAP[id] : null;
 }
@@ -34,17 +38,20 @@ export function hasPricing(_serviceId: ServiceId): boolean {
   return true;
 }
 
-export function getPricingKey(
-  serviceId: ServiceId
-): 'pricingChatbots' | 'pricingWebsites' | 'pricingDesign' | 'pricingApps' {
-  const map: Record<
-    ServiceId,
-    'pricingChatbots' | 'pricingWebsites' | 'pricingDesign' | 'pricingApps'
-  > = {
+export type ServicePricingKey =
+  | 'pricingChatbots'
+  | 'pricingWebsites'
+  | 'pricingDesign'
+  | 'pricingApps'
+  | 'pricingCrm';
+
+export function getPricingKey(serviceId: ServiceId): ServicePricingKey {
+  const map: Record<ServiceId, ServicePricingKey> = {
     chatbots: 'pricingChatbots',
     websites: 'pricingWebsites',
     design: 'pricingDesign',
     apps: 'pricingApps',
+    crm: 'pricingCrm',
   };
   return map[serviceId];
 }

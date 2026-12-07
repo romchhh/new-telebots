@@ -7,15 +7,19 @@ import OrderCtaPill from '@/components/OrderCtaPill';
 import { SITE_PX } from '@/lib/siteLayout';
 import { CARD_MEDIA } from '@/lib/siteUi';
 
-const SERVICE_SLUG: Record<'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage', string> = {
+const SERVICE_SLUG: Record<
+  'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage' | 'crmPage',
+  string
+> = {
   websitesPage: 'websites',
   chatbotsPage: 'chatbots',
   designPage: 'design',
   appsPage: 'apps',
+  crmPage: 'crm',
 };
 
 interface ServiceItemProps {
-  serviceKey: 'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage';
+  serviceKey: 'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage' | 'crmPage';
   image: string;
   imagePosition: 'left' | 'right';
   lang: Language;

@@ -352,5 +352,86 @@ export const EN_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       },
     ],
   },
+  crm: {
+    audienceSection: {
+      title: 'Turnkey CRM is a fit',
+      titleAccent: 'if you:',
+      items: [
+        'Spreadsheets and chats no longer keep up with sales and operations',
+        'You need your own system instead of one-size-fits-all SaaS',
+        'You want funnel, clients, tasks and roles in one workspace',
+        'You need integrations with bot, site, email or payments',
+        'Your team needs access control — who sees and edits what',
+        'You plan to grow modules after launch, not freeze in a template',
+      ],
+    },
+    aboutParagraphs: [
+      'CRM is not “another spreadsheet” but a working loop: leads, deals, clients, tasks, statuses and reports in one place. We build around your process, not the other way around.',
+      'We ship custom workspaces: from a light CRM for small business to agency systems with funnel, projects and time tracking. Roles, API and integrations are in scope from the first release.',
+      'Portfolio includes Lumen CRM, AdFocus CRM and Elf Duck CRM — different niches, one approach: clear UI, tight permissions and data that does not get lost in chats.',
+    ],
+    whatWeDoTitle: 'What CRM development includes',
+    whatWeDoItems: [
+      {
+        title: 'Pipeline and client cards',
+        body: 'Leads, deals, statuses, communication history. Managers see the next step without digging through messengers.',
+      },
+      {
+        title: 'Tasks, projects, time tracking',
+        body: 'Delivery workflow next to sales: assignees, deadlines, hours per project.',
+      },
+      {
+        title: 'Roles and permissions',
+        body: 'Superadmin, manager, executor — each sees only their sections. No “everyone sees everything”.',
+      },
+      {
+        title: 'Integrations',
+        body: 'Telegram bot, site, email, payments, Google Sheets, external APIs — leads and statuses stay in sync.',
+      },
+      {
+        title: 'Dashboard and API',
+        body: 'Owner reports and REST API for mobile clients and adjacent services.',
+      },
+      {
+        title: 'Support after launch',
+        body: 'New modules, process tweaks, team training — CRM grows with the business.',
+      },
+    ],
+    techTitle: 'Technologies',
+    techLines: [
+      'Backend: FastAPI, Flask, Node.js / Nest — per brief',
+      'UI: server-rendered (HTMX/Jinja) or React/Next for the workspace',
+      'DB: PostgreSQL / SQLite with migrations',
+      'Auth: email code, password, roles and ACL per section',
+      'Integrations: Telegram, SMTP/Gmail, REST webhooks',
+    ],
+    faqTitle: 'FAQ',
+    faq: [
+      {
+        question: 'How much does CRM development cost?',
+        answer: priceFaq,
+      },
+      {
+        question: 'Why not AmoCRM / Bitrix?',
+        answer:
+          'Off-the-shelf SaaS is faster to start but often bends your process to its fields. Custom CRM pays off when you need your modules, roles, integrations or internal logic that boxed products lack.',
+      },
+      {
+        question: 'How long until the first release?',
+        answer:
+          'Typically 3–8 weeks depending on modules (pipeline, tasks, time tracking, API). Timeline is fixed after a process brief.',
+      },
+      {
+        question: 'Can you connect the bot and the site?',
+        answer:
+          'Yes. Leads from Telegram, site forms or email land in CRM automatically — no manual copy-paste.',
+      },
+      {
+        question: 'Who owns the code and data?',
+        answer:
+          'You do. We hand over the repo, server/DB access and short documentation for your team.',
+      },
+    ],
+  },
 
 };

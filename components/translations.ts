@@ -84,6 +84,11 @@ export const translations = {
             body: 'iOS і Android під ваш процес: MVP, каталог, кабінет, оплата й пуші — один код або нативні клієнти.',
             href: 'services/apps',
           },
+          {
+            title: 'CRM-системи',
+            body: 'Кастомна CRM під ваш процес: воронка, клієнти, задачі, ролі й інтеграції з ботом і сайтом.',
+            href: 'services/crm',
+          },
         ],
       },
       principles: {
@@ -466,6 +471,45 @@ export const translations = {
           crmTitle: 'Публікація в сторах і супровід',
         },
       },
+      crmPage: {
+        title: 'CRM-системи',
+        teaserOffer:
+          'Кастомна CRM під ваш процес: воронка, клієнти, задачі, ролі й інтеграції. Строк і бюджет — після брифу.',
+        subtitle: 'Розробка CRM-систем: воронка продажів, клієнти, задачі, облік і ролі доступу.',
+        description:
+          'Збираємо CRM під ваш бізнес — не під чужий шаблон. Ліди й угоди, кабінет команди, права доступу, API та звʼязок з ботом і сайтом. У портфоліо: Lumen CRM, AdFocus CRM, Elf Duck CRM.',
+        button: 'Замовити CRM',
+        serviceHero: {
+          tagline: 'Своя CRM замість таблиць і «універсального» SaaS. Описуєте процес — ми називаємо модулі, строк і бюджет.',
+          title: 'Розробка CRM-систем',
+          subtitle: '',
+          intro: 'Воронка, клієнти, задачі, ролі й інтеграції. Перший робочий контур — за кілька тижнів після узгодженого ТЗ.',
+          ctaQuestion: 'Обговоримо CRM без зобовʼязань?',
+          ctaQuestionShort: 'Безкоштовно',
+          startDate: { label: 'Старт', value: 'від 2 тижнів' },
+          duration: { label: 'типовий реліз', value: '3–8 тижнів' },
+        },
+        audienceSection: {
+          title: 'Цей формат для вас, якщо',
+          titleAccent: 'ви:',
+          items: [
+            'Таблиці й чати вже не тягнуть продажі та виробництво',
+            'Потрібна своя система замість чужого SaaS «для всіх»',
+            'Хочете воронку, клієнтів, задачі й ролі в одному кабінеті',
+            'Потрібні інтеграції з ботом, сайтом, поштою чи оплатами',
+            'Команді важливі права доступу: хто що бачить і змінює',
+            'Плануєте розвивати модулі після запуску, а не «застиглий» шаблон',
+          ],
+        },
+        descriptionSectionTitle: 'Що входить у розробку CRM від TeleBots',
+        structure: {
+          mainTitle: 'Кастомна CRM для бізнесу',
+          leadGenTitle: 'Воронка, ліди та клієнти',
+          supportTitle: 'Задачі, проєкти, облік часу',
+          salesTitle: 'Ролі, доступи та дашборд',
+          crmTitle: 'Інтеграції з ботом, сайтом і API',
+        },
+      },
       serviceLearnMore: 'Дізнатися детальніше',
       servicePagePortfolioTitle: 'Приклади робіт',
       servicePagePortfolioSubtitle:
@@ -672,6 +716,38 @@ export const translations = {
           },
         ],
       },
+      pricingCrm: {
+        categoryLabel: 'CRM',
+        title: 'Тарифні плани на розробку CRM',
+        subtitle: 'Від легкої CRM для команди до системи з воронкою, задачами та API',
+        popularBadge: 'Popular',
+        featuresLabel: 'Що входить',
+        forWhomLabel: 'Для кого',
+        contactNote: 'Потрібне індивідуальне рішення?',
+        contactLink: 'Зв\'яжіться з нами',
+        contactSuffix: 'для обговорення проєкту',
+        plans: [
+          {
+            name: 'START',
+            price: '$1 500–3 000',
+            description: 'Базовий кабінет: клієнти, статуси, ролі, простий дашборд.',
+            features: ['Клієнти та статуси', 'Ролі доступу', 'Дашборд', 'Адмінка користувачів', 'Базові інтеграції'],
+          },
+          {
+            name: 'BUSINESS',
+            price: '$3 000–6 000',
+            popular: true,
+            description: 'Воронка, задачі/проєкти, облік або розсилки, API.',
+            features: ['Усе з START', 'Воронка угод', 'Задачі / проєкти', 'Облік часу або розсилки', 'REST API'],
+          },
+          {
+            name: 'CUSTOM',
+            price: 'від $6 000',
+            description: 'Складна логіка, кілька відділів, глибокі інтеграції та супровід.',
+            features: ['Мультиролі та ACL', 'Кастомні модулі', 'Глибокі інтеграції', 'Міграція даних', 'Супровід після запуску'],
+          },
+        ],
+      },
       servicePageBlocks: {
         whatWeDoTitle: 'Що ми робимо',
         termsTitle: 'Умови співпраці',
@@ -706,6 +782,12 @@ export const translations = {
           terms: ['Оцінка після брифу: стек, екрани, інтеграції', 'Оплата зазвичай поетапно: аванс, проміжні етапи, реліз', 'Термін MVP типово 4–8 тижнів залежно від обсягу', 'Правки в межах ТЗ без додаткової плати', 'Допомога з акаунтами розробника та модерацією сторів'],
           integrations: ['Платежі: Stripe, Apple Pay, Google Pay, локальні провайдери', 'Push: Firebase Cloud Messaging / APNs', 'CRM і бекенд: REST/GraphQL, ваші API', 'Аналітика: Firebase, AppMetrica, Amplitude', 'Auth: email, телефон, OAuth'],
           tech: ['React Native або Flutter для кросплатформи', 'Swift / Kotlin за потреби нативних модулів', 'Node.js / Nest / Firebase як бекенд', 'CI/CD: TestFlight, Play Console, GitHub Actions']
+        },
+        crm: {
+          whatWeDo: ['Кастомні CRM під процес компанії', 'Воронка продажів, клієнти, ліди та угоди', 'Задачі, проєкти та облік часу команди', 'Ролі доступу й адмінка користувачів', 'Інтеграції з Telegram-ботом, сайтом, поштою та оплатами', 'Дашборд, звіти та REST API'],
+          terms: ['Оцінка після брифу процесів і модулів', 'Оплата зазвичай поетапно: аванс, проміжні етапи, реліз', 'Типовий перший реліз 3–8 тижнів', 'Правки в межах ТЗ без додаткової плати', 'Передача коду, доступів і коротке навчання команди'],
+          integrations: ['Telegram-боти та вебхуки з сайту', 'Email / SMTP / Gmail intake лідів', 'Платежі та статуси замовлень', 'Google Sheets як легка синхронізація', 'Зовнішні REST API та CRM-міграції'],
+          tech: ['FastAPI / Flask / Node.js — за ТЗ', 'HTMX або React/Next для кабінету', 'PostgreSQL з міграціями', 'Ролі, ACL і audit-friendly логи']
         }
       }
     },
@@ -925,6 +1007,11 @@ export const translations = {
             title: 'Mobile apps',
             body: 'iOS and Android for your workflow: MVP, catalog, account, payments and push — one codebase or native clients.',
             href: 'services/apps',
+          },
+          {
+            title: 'CRM systems',
+            body: 'Custom CRM for your process: pipeline, clients, tasks, roles, and bot/site integrations.',
+            href: 'services/crm',
           },
         ],
       },
@@ -1308,6 +1395,45 @@ export const translations = {
           crmTitle: 'Store publishing and support',
         },
       },
+      crmPage: {
+        title: 'CRM systems',
+        teaserOffer:
+          'Custom CRM for your process: pipeline, clients, tasks, roles and integrations. Timeline and budget after a brief.',
+        subtitle: 'CRM development: sales pipeline, clients, tasks, operations and access roles.',
+        description:
+          'We build CRM around your business — not someone else’s template. Leads and deals, team workspace, permissions, API and links to your bot and site. Portfolio: Lumen CRM, AdFocus CRM, Elf Duck CRM.',
+        button: 'Order CRM',
+        serviceHero: {
+          tagline: 'Your own CRM instead of spreadsheets and “universal” SaaS. You describe the process — we name modules, timeline and budget.',
+          title: 'CRM development',
+          subtitle: '',
+          intro: 'Pipeline, clients, tasks, roles and integrations. First working loop in a few weeks after agreed scope.',
+          ctaQuestion: 'Shall we discuss CRM with no commitment?',
+          ctaQuestionShort: 'Free',
+          startDate: { label: 'Start', value: 'from 2 weeks' },
+          duration: { label: 'typical release', value: '3–8 weeks' },
+        },
+        audienceSection: {
+          title: 'This is for you if',
+          titleAccent: 'you:',
+          items: [
+            'Spreadsheets and chats no longer keep up with sales and operations',
+            'You need your own system instead of one-size-fits-all SaaS',
+            'You want funnel, clients, tasks and roles in one workspace',
+            'You need integrations with bot, site, email or payments',
+            'Your team needs access control — who sees and edits what',
+            'You plan to grow modules after launch, not freeze in a template',
+          ],
+        },
+        descriptionSectionTitle: 'What CRM development from TeleBots includes',
+        structure: {
+          mainTitle: 'Custom CRM for business',
+          leadGenTitle: 'Pipeline, leads and clients',
+          supportTitle: 'Tasks, projects, time tracking',
+          salesTitle: 'Roles, permissions and dashboard',
+          crmTitle: 'Integrations with bot, site and API',
+        },
+      },
       serviceLearnMore: 'Learn more',
       servicePagePortfolioTitle: 'Our work',
       servicePagePortfolioSubtitle:
@@ -1447,6 +1573,38 @@ export const translations = {
           },
         ],
       },
+      pricingCrm: {
+        categoryLabel: 'CRM',
+        title: 'Pricing plans for CRM development',
+        subtitle: 'From a light team CRM to a system with pipeline, tasks and API',
+        popularBadge: 'POPULAR',
+        featuresLabel: "What's included",
+        forWhomLabel: 'For whom',
+        contactNote: 'Need a custom solution?',
+        contactLink: 'Contact us',
+        contactSuffix: 'to discuss your project',
+        plans: [
+          {
+            name: 'START',
+            price: '$1,500–3,000',
+            description: 'Basic workspace: clients, statuses, roles, simple dashboard.',
+            features: ['Clients and statuses', 'Access roles', 'Dashboard', 'User admin', 'Basic integrations'],
+          },
+          {
+            name: 'BUSINESS',
+            price: '$3,000–6,000',
+            popular: true,
+            description: 'Pipeline, tasks/projects, time tracking or broadcasts, API.',
+            features: ['Everything in START', 'Deal pipeline', 'Tasks / projects', 'Time tracking or broadcasts', 'REST API'],
+          },
+          {
+            name: 'CUSTOM',
+            price: 'from $6,000',
+            description: 'Complex logic, multiple departments, deep integrations and support.',
+            features: ['Multi-role and ACL', 'Custom modules', 'Deep integrations', 'Data migration', 'Post-launch support'],
+          },
+        ],
+      },
       servicePageBlocks: {
         whatWeDoTitle: 'What we do',
         termsTitle: 'Terms of cooperation',
@@ -1481,6 +1639,12 @@ export const translations = {
           terms: ['Quote after brief: stack, screens, integrations', 'Payment usually in stages: advance, milestones, release', 'Typical MVP timeline 4–8 weeks depending on scope', 'Revisions within scope at no extra cost', 'Help with developer accounts and store review'],
           integrations: ['Payments: Stripe, Apple Pay, Google Pay, local providers', 'Push: Firebase Cloud Messaging / APNs', 'CRM and backend: REST/GraphQL, your APIs', 'Analytics: Firebase, AppMetrica, Amplitude', 'Auth: email, phone, OAuth'],
           tech: ['React Native or Flutter for cross-platform', 'Swift / Kotlin for native modules when needed', 'Node.js / Nest / Firebase as backend', 'CI/CD: TestFlight, Play Console, GitHub Actions']
+        },
+        crm: {
+          whatWeDo: ['Custom CRM built around your company process', 'Sales pipeline, clients, leads and deals', 'Tasks, projects and team time tracking', 'Access roles and user admin', 'Integrations with Telegram bot, site, email and payments', 'Dashboard, reports and REST API'],
+          terms: ['Quote after a process and modules brief', 'Payment usually in stages: advance, milestones, release', 'Typical first release 3–8 weeks', 'Revisions within scope at no extra cost', 'Code and access handover plus short team onboarding'],
+          integrations: ['Telegram bots and site webhooks', 'Email / SMTP / Gmail lead intake', 'Payments and order statuses', 'Google Sheets for light sync', 'External REST APIs and CRM migrations'],
+          tech: ['FastAPI / Flask / Node.js — per brief', 'HTMX or React/Next for the workspace', 'PostgreSQL with migrations', 'Roles, ACL and audit-friendly logs']
         }
       }
     },
@@ -1700,6 +1864,11 @@ export const translations = {
             title: 'Aplikacje mobilne',
             body: 'iOS i Android pod Twój proces: MVP, katalog, konto, płatności i push — jeden kod lub natywne klienty.',
             href: 'services/apps',
+          },
+          {
+            title: 'Systemy CRM',
+            body: 'Dedykowany CRM pod Twój proces: lejek, klienci, zadania, role i integracje z botem oraz stroną.',
+            href: 'services/crm',
           },
         ],
       },
@@ -2083,6 +2252,45 @@ export const translations = {
           crmTitle: 'Publikacja w store’ach i wsparcie',
         },
       },
+      crmPage: {
+        title: 'Systemy CRM',
+        teaserOffer:
+          'CRM na zamówienie pod Twój proces: lejek, klienci, zadania, role i integracje. Termin i budżet po briefie.',
+        subtitle: 'Tworzenie CRM: lejek sprzedaży, klienci, zadania, ewidencja i role dostępu.',
+        description:
+          'Budujemy CRM pod Twój biznes — nie pod cudzy szablon. Leady i deale, panel zespołu, uprawnienia, API oraz powiązanie z botem i stroną. W portfolio: Lumen CRM, AdFocus CRM, Elf Duck CRM.',
+        button: 'Zamów CRM',
+        serviceHero: {
+          tagline: 'Własne CRM zamiast arkuszy i „uniwersalnego” SaaS. Opisujesz proces — my nazywamy moduły, termin i budżet.',
+          title: 'Tworzenie systemów CRM',
+          subtitle: '',
+          intro: 'Lejek, klienci, zadania, role i integracje. Pierwszy działający obieg w kilka tygodni po uzgodnionym zakresie.',
+          ctaQuestion: 'Porozmawiamy o CRM bez zobowiązań?',
+          ctaQuestionShort: 'Bezpłatnie',
+          startDate: { label: 'Start', value: 'od 2 tygodni' },
+          duration: { label: 'typowy release', value: '3–8 tygodni' },
+        },
+        audienceSection: {
+          title: 'Ten format jest dla Ciebie, jeśli',
+          titleAccent: 'Ty:',
+          items: [
+            'Arkusze i czaty nie nadążają za sprzedażą i produkcją',
+            'Potrzebujesz własnego systemu zamiast uniwersalnego SaaS',
+            'Chcesz lejek, klientów, zadania i role w jednym panelu',
+            'Potrzebujesz integracji z botem, stroną, pocztą lub płatnościami',
+            'Zespołowi zależy na prawach dostępu — kto co widzi i edytuje',
+            'Planujesz rozwijać moduły po starcie, a nie „zastygły” szablon',
+          ],
+        },
+        descriptionSectionTitle: 'Co obejmuje tworzenie CRM w TeleBots',
+        structure: {
+          mainTitle: 'CRM na zamówienie dla biznesu',
+          leadGenTitle: 'Lejek, leady i klienci',
+          supportTitle: 'Zadania, projekty, czas pracy',
+          salesTitle: 'Role, dostępy i dashboard',
+          crmTitle: 'Integracje z botem, stroną i API',
+        },
+      },
       serviceLearnMore: 'Dowiedz się więcej',
       servicePagePortfolioTitle: 'Przykłady prac',
       servicePagePortfolioSubtitle:
@@ -2222,6 +2430,38 @@ export const translations = {
           },
         ],
       },
+      pricingCrm: {
+        categoryLabel: 'CRM',
+        title: 'Plany cenowe tworzenia CRM',
+        subtitle: 'Od lekkiego CRM dla zespołu do systemu z lejkiem, zadaniami i API',
+        popularBadge: 'POPULAR',
+        featuresLabel: 'Co zawiera',
+        forWhomLabel: 'Dla kogo',
+        contactNote: 'Potrzebujesz rozwiązania na zamówienie?',
+        contactLink: 'Skontaktuj się z nami',
+        contactSuffix: 'aby omówić projekt',
+        plans: [
+          {
+            name: 'START',
+            price: '$1 500–3 000',
+            description: 'Podstawowy panel: klienci, statusy, role, prosty dashboard.',
+            features: ['Klienci i statusy', 'Role dostępu', 'Dashboard', 'Panel użytkowników', 'Podstawowe integracje'],
+          },
+          {
+            name: 'BUSINESS',
+            price: '$3 000–6 000',
+            popular: true,
+            description: 'Lejek, zadania/projekty, ewidencja czasu lub mailingi, API.',
+            features: ['Wszystko ze START', 'Lejek deali', 'Zadania / projekty', 'Czas pracy lub mailingi', 'REST API'],
+          },
+          {
+            name: 'CUSTOM',
+            price: 'od $6 000',
+            description: 'Złożona logika, kilka działów, głębokie integracje i wsparcie.',
+            features: ['Multi-role i ACL', 'Moduły na zamówienie', 'Głębokie integracje', 'Migracja danych', 'Wsparcie po starcie'],
+          },
+        ],
+      },
       servicePageBlocks: {
         whatWeDoTitle: 'Co robimy',
         termsTitle: 'Warunki współpracy',
@@ -2256,6 +2496,12 @@ export const translations = {
           terms: ['Wycena po briefie: stack, ekrany, integracje', 'Płatność zwykle etapami: zaliczka, milestone’y, release', 'Typowy MVP: 4–8 tygodni w zależności od zakresu', 'Poprawki w ramach zakresu w cenie', 'Pomoc z kontami deweloperskimi i moderacją store’ów'],
           integrations: ['Płatności: Stripe, Apple Pay, Google Pay, lokalni providerzy', 'Push: Firebase Cloud Messaging / APNs', 'CRM i backend: REST/GraphQL, Twoje API', 'Analityka: Firebase, AppMetrica, Amplitude', 'Auth: e-mail, telefon, OAuth'],
           tech: ['React Native lub Flutter (cross-platform)', 'Swift / Kotlin przy modułach natywnych', 'Node.js / Nest / Firebase jako backend', 'CI/CD: TestFlight, Play Console, GitHub Actions']
+        },
+        crm: {
+          whatWeDo: ['CRM na zamówienie pod proces firmy', 'Lejek sprzedaży, klienci, leady i deale', 'Zadania, projekty i ewidencja czasu zespołu', 'Role dostępu i panel użytkowników', 'Integracje z botem Telegram, stroną, pocztą i płatnościami', 'Dashboard, raporty i REST API'],
+          terms: ['Wycena po briefie procesów i modułów', 'Płatność zwykle etapami: zaliczka, kamienie milowe, release', 'Typowy pierwszy release 3–8 tygodni', 'Poprawki w uzgodnionym zakresie bez dopłaty', 'Przekazanie kodu, dostępów i krótkie szkolenie zespołu'],
+          integrations: ['Boty Telegram i webhooki ze strony', 'Email / SMTP / Gmail — zbieranie leadów', 'Płatności i statusy zamówień', 'Google Sheets jako lekka synchronizacja', 'Zewnętrzne REST API i migracje CRM'],
+          tech: ['FastAPI / Flask / Node.js — wg briefu', 'HTMX lub React/Next dla panelu', 'PostgreSQL z migracjami', 'Role, ACL i logi przyjazne audytowi']
         }
       }
     },
@@ -2475,6 +2721,11 @@ export const translations = {
             title: 'Мобильные приложения',
             body: 'iOS и Android под ваш процесс: MVP, каталог, кабинет, оплата и пуши — один код или нативные клиенты.',
             href: 'services/apps',
+          },
+          {
+            title: 'CRM-системы',
+            body: 'Кастомная CRM под ваш процесс: воронка, клиенты, задачи, роли и интеграции с ботом и сайтом.',
+            href: 'services/crm',
           },
         ],
       },
@@ -2858,6 +3109,45 @@ export const translations = {
           crmTitle: 'Публикация в сторах и сопровождение',
         },
       },
+      crmPage: {
+        title: 'CRM-системы',
+        teaserOffer:
+          'Кастомная CRM под ваш процесс: воронка, клиенты, задачи, роли и интеграции. Срок и бюджет — после брифа.',
+        subtitle: 'Разработка CRM: воронка продаж, клиенты, задачи, учёт и роли доступа.',
+        description:
+          'Собираем CRM под ваш бизнес — не под чужой шаблон. Лиды и сделки, кабинет команды, права доступа, API и связь с ботом и сайтом. В портфолио: Lumen CRM, AdFocus CRM, Elf Duck CRM.',
+        button: 'Заказать CRM',
+        serviceHero: {
+          tagline: 'Своя CRM вместо таблиц и «универсального» SaaS. Описываете процесс — мы называем модули, срок и бюджет.',
+          title: 'Разработка CRM-систем',
+          subtitle: '',
+          intro: 'Воронка, клиенты, задачи, роли и интеграции. Первый рабочий контур — через несколько недель после согласованного ТЗ.',
+          ctaQuestion: 'Обсудим CRM без обязательств?',
+          ctaQuestionShort: 'Бесплатно',
+          startDate: { label: 'Старт', value: 'от 2 недель' },
+          duration: { label: 'типичный релиз', value: '3–8 недель' },
+        },
+        audienceSection: {
+          title: 'Этот формат для вас, если',
+          titleAccent: 'вы:',
+          items: [
+            'Таблицы и чаты уже не тянут продажи и производство',
+            'Нужна своя система вместо чужого SaaS «для всех»',
+            'Хотите воронку, клиентов, задачи и роли в одном кабинете',
+            'Нужны интеграции с ботом, сайтом, почтой или оплатами',
+            'Команде важны права доступа: кто что видит и меняет',
+            'Планируете развивать модули после запуска, а не «застывший» шаблон',
+          ],
+        },
+        descriptionSectionTitle: 'Что входит в разработку CRM от TeleBots',
+        structure: {
+          mainTitle: 'Кастомная CRM для бизнеса',
+          leadGenTitle: 'Воронка, лиды и клиенты',
+          supportTitle: 'Задачи, проекты, учёт времени',
+          salesTitle: 'Роли, доступы и дашборд',
+          crmTitle: 'Интеграции с ботом, сайтом и API',
+        },
+      },
       serviceLearnMore: 'Узнать подробнее',
       servicePagePortfolioTitle: 'Примеры работ',
       servicePagePortfolioSubtitle:
@@ -2997,6 +3287,38 @@ export const translations = {
           },
         ],
       },
+      pricingCrm: {
+        categoryLabel: 'CRM',
+        title: 'Тарифные планы на разработку CRM',
+        subtitle: 'От лёгкой CRM для команды до системы с воронкой, задачами и API',
+        popularBadge: 'POPULAR',
+        featuresLabel: 'Что входит',
+        forWhomLabel: 'Для кого',
+        contactNote: 'Нужно индивидуальное решение?',
+        contactLink: 'Свяжитесь с нами',
+        contactSuffix: 'для обсуждения проекта',
+        plans: [
+          {
+            name: 'START',
+            price: '$1 500–3 000',
+            description: 'Базовый кабинет: клиенты, статусы, роли, простой дашборд.',
+            features: ['Клиенты и статусы', 'Роли доступа', 'Дашборд', 'Админка пользователей', 'Базовые интеграции'],
+          },
+          {
+            name: 'BUSINESS',
+            price: '$3 000–6 000',
+            popular: true,
+            description: 'Воронка, задачи/проекты, учёт или рассылки, API.',
+            features: ['Всё из START', 'Воронка сделок', 'Задачи / проекты', 'Учёт времени или рассылки', 'REST API'],
+          },
+          {
+            name: 'CUSTOM',
+            price: 'от $6 000',
+            description: 'Сложная логика, несколько отделов, глубокие интеграции и сопровождение.',
+            features: ['Мультироли и ACL', 'Кастомные модули', 'Глубокие интеграции', 'Миграция данных', 'Сопровождение после запуска'],
+          },
+        ],
+      },
       servicePageBlocks: {
         whatWeDoTitle: 'Что мы делаем',
         termsTitle: 'Условия сотрудничества',
@@ -3031,6 +3353,12 @@ export const translations = {
           terms: ['Оценка после брифа: стек, экраны, интеграции', 'Оплата обычно поэтапно: аванс, промежуточные этапы, релиз', 'Срок MVP типично 4–8 недель в зависимости от объёма', 'Правки в рамках ТЗ без доплаты', 'Помощь с аккаунтами разработчика и модерацией сторов'],
           integrations: ['Платежи: Stripe, Apple Pay, Google Pay, локальные провайдеры', 'Push: Firebase Cloud Messaging / APNs', 'CRM и бэкенд: REST/GraphQL, ваши API', 'Аналитика: Firebase, AppMetrica, Amplitude', 'Auth: email, телефон, OAuth'],
           tech: ['React Native или Flutter для кроссплатформы', 'Swift / Kotlin при необходимости нативных модулей', 'Node.js / Nest / Firebase как бэкенд', 'CI/CD: TestFlight, Play Console, GitHub Actions']
+        },
+        crm: {
+          whatWeDo: ['Кастомные CRM под процесс компании', 'Воронка продаж, клиенты, лиды и сделки', 'Задачи, проекты и учёт времени команды', 'Роли доступа и админка пользователей', 'Интеграции с Telegram-ботом, сайтом, почтой и оплатами', 'Дашборд, отчёты и REST API'],
+          terms: ['Оценка после брифа процессов и модулей', 'Оплата обычно поэтапно: аванс, промежуточные этапы, релиз', 'Типичный первый релиз 3–8 недель', 'Правки в рамках ТЗ без доплаты', 'Передача кода, доступов и короткое обучение команды'],
+          integrations: ['Telegram-боты и вебхуки с сайта', 'Email / SMTP / Gmail intake лидов', 'Платежи и статусы заказов', 'Google Sheets как лёгкая синхронизация', 'Внешние REST API и миграции CRM'],
+          tech: ['FastAPI / Flask / Node.js — по ТЗ', 'HTMX или React/Next для кабинета', 'PostgreSQL с миграциями', 'Роли, ACL и audit-friendly логи']
         }
       }
     },

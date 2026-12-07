@@ -2,7 +2,7 @@ import type { Language } from '@/components/translations';
 import type { ServiceOutcomesCopy } from '@/components/ServiceOutcomesSection';
 import type { ServiceId } from '@/app/[lang]/services/[serviceId]/metadata';
 
-const uk: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCopy> = {
+const uk: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy> = {
   websites: {
     valueLead: [
       { text: 'Ми робимо не «сайт для галочки», а ' },
@@ -247,10 +247,71 @@ const uk: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCop
       ],
     },
   },
+  crm: {
+    valueLead: [
+      { text: 'Робимо не «ще одну таблицю», а ' },
+      { text: 'робочу CRM під ваш процес', pink: true },
+      { text: ' — воронка, клієнти, задачі й права в одному кабінеті.' },
+    ],
+    problems: {
+      eyebrow: 'До проєкту',
+      title: 'Які проблеми',
+      titleAccent: 'вирішуємо',
+      items: [
+        {
+          title: 'Дані в таблицях і чатах',
+          body: 'Ліди в Excel, угоди в Telegram — немає єдиної воронки й історії по клієнту.',
+          emphasis: 'єдиної воронки',
+        },
+        {
+          title: 'Чужий SaaS ламає процес',
+          body: 'AmoCRM / Bitrix змушують підлаштовувати поля й етапи, а не ваш реальний продаж.',
+          emphasis: 'підлаштовувати',
+        },
+        {
+          title: 'Усі бачать усе',
+          body: 'Менеджери, виробництво й фінанси в одному доступі — ризик помилок і витоку даних.',
+          emphasis: 'ризик помилок',
+        },
+        {
+          title: 'Інтеграції вручну',
+          body: 'Бот, сайт і пошта не синхронізуються — години копіювання статусів між сервісами.',
+          emphasis: 'копіювання',
+        },
+      ],
+    },
+    benefits: {
+      eyebrow: 'Після запуску',
+      title: 'Яку користь',
+      titleAccent: 'отримує клієнт',
+      items: [
+        {
+          title: 'Процес у системі',
+          body: 'Воронка, картки клієнтів і задачі під ваші етапи — не під шаблон коробки.',
+          emphasis: 'під ваші етапи',
+        },
+        {
+          title: 'Ролі та ACL',
+          body: 'Кожен відділ бачить свої розділи: продаж, виконання, звіти власника.',
+          emphasis: 'свої розділи',
+        },
+        {
+          title: 'Ліди з бота й сайту',
+          body: 'Заявки потрапляють у CRM автоматично — без ручного переносу з чатів.',
+          emphasis: 'автоматично',
+        },
+        {
+          title: 'Код і дані ваші',
+          body: 'Репозиторій, БД і API на вашій стороні — можна розвивати модулі без vendor lock-in.',
+          emphasis: 'без vendor lock-in',
+        },
+      ],
+    },
+  },
 
 };
 
-const en: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCopy> = {
+const en: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy> = {
   websites: {
     valueLead: [
       { text: 'We build more than a brochure site — a ' },
@@ -495,10 +556,71 @@ const en: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCop
       ],
     },
   },
+  crm: {
+    valueLead: [
+      { text: 'We build more than another spreadsheet — a ' },
+      { text: 'CRM that matches your process', pink: true },
+      { text: ': pipeline, clients, tasks and permissions in one workspace.' },
+    ],
+    problems: {
+      eyebrow: 'Before',
+      title: 'Problems',
+      titleAccent: 'we solve',
+      items: [
+        {
+          title: 'Data in sheets and chats',
+          body: 'Leads in Excel, deals in Telegram — no single pipeline or client history.',
+          emphasis: 'single pipeline',
+        },
+        {
+          title: 'Generic SaaS bends your flow',
+          body: 'Off-the-shelf CRM forces your stages into their fields, not your real sales motion.',
+          emphasis: 'forces your stages',
+        },
+        {
+          title: 'Everyone sees everything',
+          body: 'Sales, ops and finance in one access level — errors and data leaks.',
+          emphasis: 'data leaks',
+        },
+        {
+          title: 'Manual integrations',
+          body: 'Bot, site and email do not sync — hours copying statuses between tools.',
+          emphasis: 'copying statuses',
+        },
+      ],
+    },
+    benefits: {
+      eyebrow: 'After launch',
+      title: 'Value for',
+      titleAccent: 'your business',
+      items: [
+        {
+          title: 'Your process in the product',
+          body: 'Pipeline, client cards and tasks follow your stages — not a boxed template.',
+          emphasis: 'your stages',
+        },
+        {
+          title: 'Roles and ACL',
+          body: 'Each team sees its sections: sales, delivery, owner dashboards.',
+          emphasis: 'its sections',
+        },
+        {
+          title: 'Leads from bot and site',
+          body: 'Inquiries land in CRM automatically — no manual chat copy-paste.',
+          emphasis: 'automatically',
+        },
+        {
+          title: 'You own code and data',
+          body: 'Repo, database and API on your side — grow modules without vendor lock-in.',
+          emphasis: 'without vendor lock-in',
+        },
+      ],
+    },
+  },
 
 };
 
-const pl: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCopy> = {
+const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy> = {
   websites: {
     valueLead: [
       { text: 'Tworzymy nie stronę „dla show”, lecz ' },
@@ -743,10 +865,71 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCop
       ],
     },
   },
+  crm: {
+    valueLead: [
+      { text: 'Tworzymy nie „kolejny arkusz”, lecz ' },
+      { text: 'CRM pod Twój proces', pink: true },
+      { text: ' — lejek, klienci, zadania i uprawnienia w jednym panelu.' },
+    ],
+    problems: {
+      eyebrow: 'Przed projektem',
+      title: 'Jakie problemy',
+      titleAccent: 'rozwiązujemy',
+      items: [
+        {
+          title: 'Dane w arkuszach i czatach',
+          body: 'Leady w Excelu, deale na Telegramie — brak jednego lejka i historii klienta.',
+          emphasis: 'jednego lejka',
+        },
+        {
+          title: 'Obcy SaaS psuje proces',
+          body: 'Gotowe CRM zmusza do dopasowania pól i etapów, a nie do realnej sprzedaży.',
+          emphasis: 'dopasowania pól',
+        },
+        {
+          title: 'Wszyscy widzą wszystko',
+          body: 'Sprzedaż, produkcja i finanse w jednym dostępie — błędy i wyciek danych.',
+          emphasis: 'wyciek danych',
+        },
+        {
+          title: 'Integracje ręcznie',
+          body: 'Bot, strona i poczta się nie synchronizują — godziny kopiowania statusów.',
+          emphasis: 'kopiowania statusów',
+        },
+      ],
+    },
+    benefits: {
+      eyebrow: 'Po starcie',
+      title: 'Jaką korzyść',
+      titleAccent: 'dostaje klient',
+      items: [
+        {
+          title: 'Proces w systemie',
+          body: 'Lejek, karty klientów i zadania pod Twoje etapy — nie pod szablon pudełka.',
+          emphasis: 'pod Twoje etapy',
+        },
+        {
+          title: 'Role i ACL',
+          body: 'Każdy dział widzi swoje sekcje: sprzedaż, realizacja, raporty właściciela.',
+          emphasis: 'swoje sekcje',
+        },
+        {
+          title: 'Leady z bota i strony',
+          body: 'Zgłoszenia trafiają do CRM automatycznie — bez ręcznego przenoszenia z czatów.',
+          emphasis: 'automatycznie',
+        },
+        {
+          title: 'Kod i dane są Twoje',
+          body: 'Repozytorium, BD i API po Twojej stronie — rozwój modułów bez vendor lock-in.',
+          emphasis: 'bez vendor lock-in',
+        },
+      ],
+    },
+  },
 
 };
 
-const ru: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCopy> = {
+const ru: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy> = {
   websites: {
     valueLead: [
       { text: 'Мы делаем не «сайт для галочки», а ' },
@@ -991,10 +1174,71 @@ const ru: Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCop
       ],
     },
   },
+  crm: {
+    valueLead: [
+      { text: 'Делаем не «ещё одну таблицу», а ' },
+      { text: 'CRM под ваш процесс', pink: true },
+      { text: ' — воронка, клиенты, задачи и права в одном кабинете.' },
+    ],
+    problems: {
+      eyebrow: 'До проекта',
+      title: 'Какие проблемы',
+      titleAccent: 'решаем',
+      items: [
+        {
+          title: 'Данные в таблицах и чатах',
+          body: 'Лиды в Excel, сделки в Telegram — нет единой воронки и истории по клиенту.',
+          emphasis: 'единой воронки',
+        },
+        {
+          title: 'Чужой SaaS ломает процесс',
+          body: 'AmoCRM / Bitrix заставляют подстраивать поля и этапы, а не реальные продажи.',
+          emphasis: 'подстраивать',
+        },
+        {
+          title: 'Все видят всё',
+          body: 'Продажи, производство и финансы в одном доступе — риск ошибок и утечки данных.',
+          emphasis: 'утечки данных',
+        },
+        {
+          title: 'Интеграции вручную',
+          body: 'Бот, сайт и почта не синхронизируются — часы копирования статусов между сервисами.',
+          emphasis: 'копирования',
+        },
+      ],
+    },
+    benefits: {
+      eyebrow: 'После запуска',
+      title: 'Какую пользу',
+      titleAccent: 'получает клиент',
+      items: [
+        {
+          title: 'Процесс в системе',
+          body: 'Воронка, карточки клиентов и задачи под ваши этапы — не под шаблон коробки.',
+          emphasis: 'под ваши этапы',
+        },
+        {
+          title: 'Роли и ACL',
+          body: 'Каждый отдел видит свои разделы: продажи, исполнение, отчёты владельца.',
+          emphasis: 'свои разделы',
+        },
+        {
+          title: 'Лиды с бота и сайта',
+          body: 'Заявки попадают в CRM автоматически — без ручного переноса из чатов.',
+          emphasis: 'автоматически',
+        },
+        {
+          title: 'Код и данные ваши',
+          body: 'Репозиторий, БД и API на вашей стороне — развитие модулей без vendor lock-in.',
+          emphasis: 'без vendor lock-in',
+        },
+      ],
+    },
+  },
 
 };
 
-const byLang: Record<Language, Record<'websites' | 'chatbots' | 'design' | 'apps', ServiceOutcomesCopy>> = {
+const byLang: Record<Language, Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy>> = {
   uk,
   en,
   pl,
@@ -1005,7 +1249,13 @@ export function getServiceOutcomesCopy(
   lang: Language,
   serviceId: ServiceId
 ): ServiceOutcomesCopy | null {
-  if (serviceId !== 'websites' && serviceId !== 'chatbots' && serviceId !== 'design' && serviceId !== 'apps') {
+  if (
+    serviceId !== 'websites' &&
+    serviceId !== 'chatbots' &&
+    serviceId !== 'design' &&
+    serviceId !== 'apps' &&
+    serviceId !== 'crm'
+  ) {
     return null;
   }
   return byLang[lang]?.[serviceId] ?? byLang.uk[serviceId] ?? null;

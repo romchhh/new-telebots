@@ -13,6 +13,7 @@ export type ServicePageCaseCard = {
 };
 
 const FEATURED_CASE_IDS: Record<ServiceId, string[]> = {
+  crm: ['lumen-crm', 'adfocus-crm', 'elf-duck-crm', 'chars-kyiv', 'flix-market', 'carbit'],
   design: [
     'emaro-autocare',
     'royal-glow',
@@ -88,7 +89,7 @@ export function getServicePageCases(lang: Language, serviceId: ServiceId): Servi
   const category = serviceId === 'chatbots' ? 'chatbots' : 'websites';
   for (const card of all) {
     if (used.has(card.id)) continue;
-    if (serviceId === 'design' || serviceId === 'apps') {
+    if (serviceId === 'design' || serviceId === 'apps' || serviceId === 'crm') {
       if (card.category !== 'websites' && card.category !== 'chatbots') continue;
     } else if (card.category !== category) {
       continue;

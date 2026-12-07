@@ -30,6 +30,11 @@ export default function ServicesHubPageClient({ lang }: { lang: Language }) {
       image: '/services/services-apps-hero.jpg',
       imagePosition: 'left' as const,
     },
+    {
+      key: 'crmPage' as const,
+      image: '/services/services-crm-hero.jpg',
+      imagePosition: 'right' as const,
+    },
   ];
 
   return (

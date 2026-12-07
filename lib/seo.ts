@@ -565,7 +565,13 @@ export function generateServiceSchema(serviceName: string, description: string, 
   return schema;
 }
 
-type ServiceOfferKey = 'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage' | 'parsersPage';
+type ServiceOfferKey =
+  | 'websitesPage'
+  | 'chatbotsPage'
+  | 'designPage'
+  | 'appsPage'
+  | 'crmPage'
+  | 'parsersPage';
 
 const SERVICE_OFFER_CONFIG: Record<
   ServiceOfferKey,
@@ -623,6 +629,18 @@ const SERVICE_OFFER_CONFIG: Record<
       en: 'Mobile app development (iOS & Android)',
       pl: 'Tworzenie aplikacji mobilnych (iOS i Android)',
       ru: 'Разработка мобильных приложений (iOS и Android)',
+    },
+  },
+  crmPage: {
+    slug: 'crm',
+    imagePath: '/services/services-crm-hero.jpg',
+    priceMin: 1500,
+    priceMax: 8000,
+    names: {
+      uk: 'Розробка CRM-систем під бізнес',
+      en: 'Custom CRM system development',
+      pl: 'Tworzenie systemów CRM pod biznes',
+      ru: 'Разработка CRM-систем под бизнес',
     },
   },
   parsersPage: {

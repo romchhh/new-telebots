@@ -1665,6 +1665,7 @@ const smartBody: CaseStudyDefinition = {
 import { MORE_CASE_STUDIES } from '@/lib/caseStudiesMore';
 import { BATCH3_CASE_STUDIES } from '@/lib/caseStudiesBatch3';
 import { BATCH4_CASE_STUDIES } from '@/lib/caseStudiesBatch4';
+import { CRM_CASE_STUDIES } from '@/lib/caseStudiesCrm';
 
 const STUDIES: Record<string, CaseStudyDefinition> = {
   [tradeground.id]: tradeground,
@@ -1678,6 +1679,7 @@ const STUDIES: Record<string, CaseStudyDefinition> = {
   ...MORE_CASE_STUDIES,
   ...BATCH3_CASE_STUDIES,
   ...BATCH4_CASE_STUDIES,
+  ...CRM_CASE_STUDIES,
 };
 
 export function getCaseStudy(caseId: string): CaseStudyDefinition | undefined {

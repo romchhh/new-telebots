@@ -37,6 +37,9 @@ export const LIVE_CASE_IDS = [
   'kreona',
   'journey-zavadska',
   'vevyne-dating-bot',
+  'lumen-crm',
+  'adfocus-crm',
+  'elf-duck-crm',
 ] as const;
 
 /**
@@ -55,6 +58,7 @@ export const RESERVED_CASE_IDS = [
   'tron-energy-bot',
   'style-chat-vakhula',
   'landscaper-academy',
+  'zond-crm',
 ] as const;
 
 export const FLAGSHIP_CASE_IDS = [...LIVE_CASE_IDS, ...RESERVED_CASE_IDS] as const;

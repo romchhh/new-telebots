@@ -1,6 +1,6 @@
 import { Language } from '@/components/translations';
 
-export type PricingSectionId = 'websites' | 'chatbots' | 'design' | 'apps';
+export type PricingSectionId = 'websites' | 'chatbots' | 'design' | 'apps' | 'crm';
 
 export interface PricingSectionCopy {
   id: PricingSectionId;
@@ -157,6 +157,21 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Дизайн у Figma, бекенд і стори можна замовити пакетом — так швидше узгоджуються екрани, API й вимоги модерації.',
         ],
       },
+      {
+        id: 'crm',
+        plansNote:
+          'Тарифи на CRM: START ($1 500–3 000) — клієнти, ролі, дашборд; BUSINESS ($3 000–6 000) — воронка, задачі, API; CUSTOM (від $6 000) — складна логіка та міграції.',
+        bullets: [
+          'Воронка, картки клієнтів, задачі та облік часу під ваш процес',
+          'Ролі, ACL і адмінка користувачів',
+          'Інтеграції: Telegram-бот, сайт, email, платежі, Google Sheets',
+          'Дашборд, звіти та REST API для мобільних і зовнішніх сервісів',
+        ],
+        paragraphs: [
+          'Легка CRM для команди дешевша за систему з кількома відділами, воронкою угод, обліком часу та глибокими інтеграціями. Оцінку даємо після брифу процесів і модуля.',
+          'Можна стартувати з START і нарощувати модулі — код і дані залишаються у вас, без прив’язки до чужого SaaS.',
+        ],
+      },
     ],
     closingSeo:
       'Якщо ви шукаєте підрядника на розробку сайту під ключ, телеграм-бота з оплатою або редизайн продукту — надішліть опис задачі через форму нижче або замовте безкоштовну консультацію. Ми підкажемо оптимальний стек, орієнтовний бюджет і терміни, щоб ви могли порівняти пропозицію з іншими виконавцями на прозорих умовах. Для великих проєктів можемо підготувати порівняльну таблицю етапів і орієнтовних витрат по кожному модулі.',
@@ -208,6 +223,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Скільки коштує сайт (блог)', href: '/uk/blog/skilky-koshtuye-sayt' },
       { label: 'Розробка сайтів', href: '/uk/services/websites' },
       { label: 'Мобільні додатки', href: '/uk/services/apps' },
+      { label: 'CRM-системи', href: '/uk/services/crm' },
     ],
   },
   en: {
@@ -320,6 +336,21 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Figma design, backend and store release can be ordered as a package — screens, APIs and review requirements stay aligned.',
         ],
       },
+      {
+        id: 'crm',
+        plansNote:
+          'CRM tiers: START ($1,500–3,000) — clients, roles, dashboard; BUSINESS ($3,000–6,000) — pipeline, tasks, API; CUSTOM (from $6,000) — complex logic and migrations.',
+        bullets: [
+          'Pipeline, client cards, tasks and time tracking for your process',
+          'Roles, ACL and user admin',
+          'Integrations: Telegram bot, site, email, payments, Google Sheets',
+          'Dashboard, reports and REST API for mobile and external services',
+        ],
+        paragraphs: [
+          'A light team CRM costs less than multi-department builds with deal pipeline, time tracking and deep integrations. We quote after a process and modules brief.',
+          'You can start with START and grow modules — code and data stay with you, without generic SaaS lock-in.',
+        ],
+      },
     ],
     closingSeo:
       'If you need a turnkey website, a payment-enabled Telegram bot or a product redesign, use the form below or book a free consultation. We will suggest stack, ballpark budget and timeline so you can compare options transparently. For large builds we can break down modules and indicative costs per stage.',
@@ -370,6 +401,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Custom Telegram bot cost', href: '/en/solutions/telegram-bot-order-price' },
       { label: 'Website services', href: '/en/services/websites' },
       { label: 'Mobile apps', href: '/en/services/apps' },
+      { label: 'CRM systems', href: '/en/services/crm' },
     ],
   },
   pl: {
@@ -482,6 +514,21 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Design w Figma, backend i store’y można zamówić w pakiecie — ekrany, API i wymagania moderacji są spójne.',
         ],
       },
+      {
+        id: 'crm',
+        plansNote:
+          'CRM: START ($1 500–3 000) — klienci, role, dashboard; BUSINESS ($3 000–6 000) — lejek, zadania, API; CUSTOM (od $6 000) — złożona logika i migracje.',
+        bullets: [
+          'Lejek, karty klientów, zadania i czas pracy pod Twój proces',
+          'Role, ACL i panel użytkowników',
+          'Integracje: bot Telegram, strona, email, płatności, Google Sheets',
+          'Dashboard, raporty i REST API dla mobile i zewnętrznych serwisów',
+        ],
+        paragraphs: [
+          'Lekkie CRM dla zespołu kosztuje mniej niż system z wieloma działami, lejkiem deali i głębokimi integracjami. Wycenę dajemy po briefie procesów i modułów.',
+          'Możesz zacząć od START i dokładać moduły — kod i dane zostają u Ciebie, bez lock-in obcego SaaS.',
+        ],
+      },
     ],
     closingSeo:
       'Szukasz wykonawcy strony pod klucz, sklepu internetowego lub redesignu produktu? Wyślij opis zadania w formularzu lub zamów bezpłatną konsultację. Podpowiemy stack, orientacyjny budżet i terminy przy przejrzystych założeniach. Przy dużych projektach możemy rozłożyć koszty na moduły i etapy.',
@@ -531,6 +578,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Kup chatboty', href: '/pl/solutions/chatbots-buy' },
       { label: 'Cena rozwoju chatbotów', href: '/pl/solutions/chatbot-development-price' },
       { label: 'Aplikacje mobilne', href: '/pl/services/apps' },
+      { label: 'Systemy CRM', href: '/pl/services/crm' },
     ],
   },
   ru: {
@@ -643,6 +691,21 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Дизайн в Figma, бэкенд и сторы можно заказать пакетом — так быстрее согласовываются экраны, API и требования модерации.',
         ],
       },
+      {
+        id: 'crm',
+        plansNote:
+          'Тарифы на CRM: START ($1 500–3 000) — клиенты, роли, дашборд; BUSINESS ($3 000–6 000) — воронка, задачи, API; CUSTOM (от $6 000) — сложная логика и миграции.',
+        bullets: [
+          'Воронка, карточки клиентов, задачи и учёт времени под ваш процесс',
+          'Роли, ACL и админка пользователей',
+          'Интеграции: Telegram-бот, сайт, email, платежи, Google Sheets',
+          'Дашборд, отчёты и REST API для мобильных и внешних сервисов',
+        ],
+        paragraphs: [
+          'Лёгкая CRM для команды дешевле системы с несколькими отделами, воронкой сделок и глубокими интеграциями. Оценку даём после брифа процессов и модулей.',
+          'Можно стартовать с START и наращивать модули — код и данные остаются у вас, без привязки к чужому SaaS.',
+        ],
+      },
     ],
     closingSeo:
       'Если вы ищете подрядчика на разработку сайта под ключ, телеграм-бота с оплатой или редизайн продукта — пришлите описание задачи через форму ниже или закажите бесплатную консультацию. Мы подскажем стек, ориентировочный бюджет и сроки на прозрачных условиях. Для крупных проектов можем привести разбивку по модулям и этапам.',
@@ -693,6 +756,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Telegram-бот на заказ', href: '/ru/solutions/telegram-bot-order-price' },
       { label: 'Разработка сайтов', href: '/ru/services/websites' },
       { label: 'Мобильные приложения', href: '/ru/services/apps' },
+      { label: 'CRM-системы', href: '/ru/services/crm' },
     ],
   },
 };

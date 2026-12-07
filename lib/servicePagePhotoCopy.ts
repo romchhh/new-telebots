@@ -55,6 +55,17 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
       featureAlt: 'Ноутбук і телефон під час розробки мобільного додатку',
       wideAlt: 'Розробка мобільного додатку TeleBots',
     },
+    crm: {
+      title: 'Як виглядає робота над CRM',
+      lead: 'Воронка, картки клієнтів і ролі — від брифу процесу до кабінету, де команда не губить ліди між чатами.',
+      alts: [
+        'CRM-кабінет: воронка та клієнти',
+        'Робоче місце під час розробки CRM',
+        'Дашборд CRM на екрані',
+      ],
+      featureAlt: 'Ноутбук з інтерфейсом CRM на робочому столі',
+      wideAlt: 'Розробка CRM-системи TeleBots',
+    },
   },
   en: {
     websites: {
@@ -100,6 +111,17 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
       ],
       featureAlt: 'Laptop and phone during mobile app development',
       wideAlt: 'TeleBots mobile app development',
+    },
+    crm: {
+      title: 'What the CRM build looks like',
+      lead: 'Pipeline, client cards and roles — from process brief to a workspace where leads do not get lost in chats.',
+      alts: [
+        'CRM workspace: pipeline and clients',
+        'Workspace during CRM development',
+        'CRM dashboard on screen',
+      ],
+      featureAlt: 'Laptop with CRM interface on a desk',
+      wideAlt: 'TeleBots CRM development',
     },
   },
   pl: {
@@ -147,6 +169,17 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
       featureAlt: 'Laptop i telefon podczas tworzenia aplikacji mobilnej',
       wideAlt: 'Tworzenie aplikacji mobilnej TeleBots',
     },
+    crm: {
+      title: 'Jak wygląda praca nad CRM',
+      lead: 'Lejek, karty klientów i role — od briefu procesu do panelu, w którym zespół nie gubi leadów w czatach.',
+      alts: [
+        'Panel CRM: lejek i klienci',
+        'Stanowisko podczas tworzenia CRM',
+        'Dashboard CRM na ekranie',
+      ],
+      featureAlt: 'Laptop z interfejsem CRM na biurku',
+      wideAlt: 'Tworzenie systemu CRM TeleBots',
+    },
   },
   ru: {
     websites: {
@@ -192,6 +225,17 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
       ],
       featureAlt: 'Ноутбук и телефон во время разработки мобильного приложения',
       wideAlt: 'Разработка мобильного приложения TeleBots',
+    },
+    crm: {
+      title: 'Как выглядит работа над CRM',
+      lead: 'Воронка, карточки клиентов и роли — от брифа процесса до кабинета, где команда не теряет лиды между чатами.',
+      alts: [
+        'CRM-кабинет: воронка и клиенты',
+        'Рабочее место во время разработки CRM',
+        'Дашборд CRM на экране',
+      ],
+      featureAlt: 'Ноутбук с интерфейсом CRM на рабочем столе',
+      wideAlt: 'Разработка CRM-системы TeleBots',
     },
   },
 };

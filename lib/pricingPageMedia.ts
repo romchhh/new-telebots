@@ -8,6 +8,7 @@ export const PRICING_GALLERY_IMAGES = [
   '/services/services-chatbots.jpg',
   '/services/services-design.jpg',
   '/services/services-apps-hero.jpg',
+  '/services/services-crm-hero.jpg',
 ] as const;
 
 /**
@@ -33,5 +34,9 @@ export const PRICING_SECTION_IMAGES: Record<
   apps: {
     primary: '/services/services-apps-hero.jpg',
     secondary: '/other/workspace-laptop-rocks-cinematic.jpg',
+  },
+  crm: {
+    primary: '/services/services-crm-hero.jpg',
+    secondary: '/portfolio/portfolio-lumen-crm.jpg',
   },
 };
