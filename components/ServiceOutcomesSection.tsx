@@ -40,7 +40,7 @@ function emphasizeBody(body: string, emphasis?: string) {
   return (
     <>
       {before}
-      <span className="font-semibold text-brand">{emphasis}</span>
+      <span className="font-semibold text-neutral-900">{emphasis}</span>
       {after}
     </>
   );
@@ -61,8 +61,7 @@ function OutcomesBlock({
   return (
     <div className={isBenefits ? 'border-t border-neutral-100 pt-8 md:pt-10' : ''}>
       <h2 className={`max-w-3xl text-neutral-900 ${TYPE_DISPLAY_H2}`} style={display}>
-        {copy.title}{' '}
-        <span className="text-brand">{copy.titleAccent}</span>
+        {copy.title} {copy.titleAccent}
       </h2>
       <div className={`mt-6 sm:mt-8 ${SERVICE_CARD_GRID}`}>
         {copy.items.map((item, i) => (
@@ -95,7 +94,7 @@ export default function ServiceOutcomesSection({ copy }: { copy: ServiceOutcomes
           >
             {copy.valueLead.map((part, i) =>
               part.pink ? (
-                <span key={i} className="font-semibold text-brand">
+                <span key={i} className="font-semibold text-neutral-900">
                   {part.text}
                 </span>
               ) : (

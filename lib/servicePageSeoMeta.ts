@@ -60,14 +60,14 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'MVP, каталог, кабінет, оплата й пуші. Після брифу називаємо стек, строк і бюджет.',
     },
     crm: {
-      title: 'Розробка CRM під ключ від $1 500',
+      title: 'Кастомні CRM для компаній від $750',
       description:
-        'Кастомна CRM під ваш процес: воронка, клієнти, задачі, ролі та інтеграції з ботом і сайтом. Перший реліз зазвичай 3–8 тижнів — бюджет після брифу.',
+        'Кастомні CRM під окремі компанії: свої модулі, ролі, KPI та інтеграції. Нестандартні запити, ACL під оргструктуру, міграція з таблиць. Перший реліз 3–8 тижнів — бюджет після брифу.',
       keywords:
         'розробка crm, crm на замовлення, кастомна crm, воронка продажів crm, crm інтеграція telegram, TeleBots',
-      openGraphTitle: 'CRM під ваш бізнес від $1 500',
+      openGraphTitle: 'Кастомна CRM під вашу компанію від $750',
       openGraphDescription:
-        'Замість таблиць і чужого SaaS — своя система з правами доступу та API. Lumen CRM, AdFocus CRM у портфоліо.',
+        'CRM під унікальне ТЗ компанії — не шаблон SaaS. Код і дані ваші. Lumen, AdFocus, Elf Duck у портфоліо.',
     },
   },
   en: {
@@ -112,14 +112,14 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'MVP, catalog, account, payments and push. After a brief we name stack, timeline and budget.',
     },
     crm: {
-      title: 'Custom CRM development from $1,500',
+      title: 'Custom CRM for companies from $750',
       description:
-        'CRM built around your process: pipeline, clients, tasks, roles and bot/site integrations. First release typically 3–8 weeks — budget after a brief.',
+        'Custom CRMs for individual companies: your modules, roles, KPIs and integrations. Non-standard requests, ACL for org structure, migration from spreadsheets. First release 3–8 weeks — budget after a brief.',
       keywords:
         'custom crm development, crm system, sales pipeline crm, crm telegram integration, business crm, TeleBots',
-      openGraphTitle: 'CRM for your business from $1,500',
+      openGraphTitle: 'Custom CRM for your company from $750',
       openGraphDescription:
-        'Instead of spreadsheets and generic SaaS — your workspace with ACL and API. Lumen CRM, AdFocus CRM in our portfolio.',
+        'CRM built for your company’s unique spec — not template SaaS. You own code and data. Lumen, AdFocus, Elf Duck in our portfolio.',
     },
   },
   pl: {
@@ -164,14 +164,14 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'MVP, katalog, konto, płatności i push. Po briefie podajemy stack, termin i budżet.',
     },
     crm: {
-      title: 'Tworzenie CRM pod klucz od $1 500',
+      title: 'Customowe CRM dla firm od $750',
       description:
-        'CRM na zamówienie pod Twój proces: lejek, klienci, zadania, role i integracje z botem oraz stroną. Pierwszy release zwykle 3–8 tygodni — budżet po briefie.',
+        'Customowe CRM dla odrębnych firm: własne moduły, role, KPI i integracje. Niestandardowe zapytania, ACL pod strukturę organizacji, migracja z arkuszy. Pierwszy release 3–8 tygodni — budżet po briefie.',
       keywords:
         'tworzenie crm, crm na zamówienie, system crm, lejek sprzedaży crm, integracja crm telegram, TeleBots',
-      openGraphTitle: 'CRM pod Twój biznes od $1 500',
+      openGraphTitle: 'Customowe CRM pod Twoją firmę od $750',
       openGraphDescription:
-        'Zamiast arkuszy i obcego SaaS — własny panel z ACL i API. Lumen CRM, AdFocus CRM w portfolio.',
+        'CRM pod unikalne TZ firmy — nie szablon SaaS. Kod i dane są Twoje. Lumen, AdFocus, Elf Duck w portfolio.',
     },
   },
   ru: {
@@ -216,14 +216,14 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'MVP, каталог, кабинет, оплата и пуши. После брифа называем стек, срок и бюджет.',
     },
     crm: {
-      title: 'Разработка CRM под ключ от $1 500',
+      title: 'Кастомные CRM для компаний от $750',
       description:
-        'Кастомная CRM под ваш процесс: воронка, клиенты, задачи, роли и интеграции с ботом и сайтом. Первый релиз обычно 3–8 недель — бюджет после брифа.',
+        'Кастомные CRM под отдельные компании: свои модули, роли, KPI и интеграции. Нестандартные запросы, ACL под оргструктуру, миграция из таблиц. Первый релиз 3–8 недель — бюджет после брифа.',
       keywords:
         'разработка crm, crm на заказ, кастомная crm, воронка продаж crm, интеграция crm telegram, TeleBots',
-      openGraphTitle: 'CRM под ваш бизнес от $1 500',
+      openGraphTitle: 'Кастомная CRM под вашу компанию от $750',
       openGraphDescription:
-        'Вместо таблиц и чужого SaaS — своя система с правами доступа и API. Lumen CRM, AdFocus CRM в портфолио.',
+        'CRM под уникальное ТЗ компании — не шаблон SaaS. Код и данные ваши. Lumen, AdFocus, Elf Duck в портфолио.',
     },
   },
 };

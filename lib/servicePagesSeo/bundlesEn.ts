@@ -354,77 +354,77 @@ export const EN_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
   },
   crm: {
     audienceSection: {
-      title: 'Turnkey CRM is a fit',
-      titleAccent: 'if you:',
+      title: 'Custom CRM for your company',
+      titleAccent: 'is a fit if:',
       items: [
-        'Spreadsheets and chats no longer keep up with sales and operations',
-        'You need your own system instead of one-size-fits-all SaaS',
-        'You want funnel, clients, tasks and roles in one workspace',
-        'You need integrations with bot, site, email or payments',
-        'Your team needs access control — who sees and edits what',
-        'You plan to grow modules after launch, not freeze in a template',
+        'You have requirements generic SaaS “for everyone” does not cover',
+        'You need your own entities and modules for your company’s process',
+        'Access roles must mirror departments and responsibility zones',
+        'Leads from bot, site and email must land in your fields',
+        'Your KPI on the dashboard — not boxed template widgets',
+        'Code and data stay yours for ongoing development',
       ],
     },
     aboutParagraphs: [
-      'CRM is not “another spreadsheet” but a working loop: leads, deals, clients, tasks, statuses and reports in one place. We build around your process, not the other way around.',
-      'We ship custom workspaces: from a light CRM for small business to agency systems with funnel, projects and time tracking. Roles, API and integrations are in scope from the first release.',
-      'Portfolio includes Lumen CRM, AdFocus CRM and Elf Duck CRM — different niches, one approach: clear UI, tight permissions and data that does not get lost in chats.',
+      'We develop custom CRM systems for individual companies: first we capture unique requirements, then we assemble modules, roles and integrations for that process — not the other way around.',
+      'Typical custom requests we deliver: dedicated work zones (e.g. farm + CRM), product catalog + inquiry queue, sales/marketing KPI and referrals, time/project tracking, non-standard ACL, API and migration from Excel or other SaaS.',
+      'Lumen, AdFocus and Elf Duck are three different companies with different specs. What they share: the system mirrors their process 1:1, data does not get lost in chats, and the client owns the code.',
     ],
-    whatWeDoTitle: 'What CRM development includes',
+    whatWeDoTitle: 'Custom requests we deliver',
     whatWeDoItems: [
       {
-        title: 'Pipeline and client cards',
-        body: 'Leads, deals, statuses, communication history. Managers see the next step without digging through messengers.',
+        title: 'Modules for your company’s niche',
+        body: 'Not just “leads and deals”: catalog and inquiries, farm zone, SKU insights, hour tracking, referrals — what boxed CRM lacks but your process needs.',
       },
       {
-        title: 'Tasks, projects, time tracking',
-        body: 'Delivery workflow next to sales: assignees, deadlines, hours per project.',
+        title: 'Roles and access zones',
+        body: 'Superadmin, manager, executor, separate departments. Who sees sales, who sees only their module. No “everyone in one table”.',
       },
       {
-        title: 'Roles and permissions',
-        body: 'Superadmin, manager, executor — each sees only their sections. No “everyone sees everything”.',
+        title: 'Dashboard for your KPIs',
+        body: 'Revenue, repeat purchases, active accounts, lead queue — widgets from your brief, without paying for unused SaaS blocks.',
       },
       {
-        title: 'Integrations',
-        body: 'Telegram bot, site, email, payments, Google Sheets, external APIs — leads and statuses stay in sync.',
+        title: 'Integrations into your stack',
+        body: 'Telegram bot, site forms, email, payments, Google Sheets, external APIs — statuses stay in sync without manual copying.',
       },
       {
-        title: 'Dashboard and API',
-        body: 'Owner reports and REST API for mobile clients and adjacent services.',
+        title: 'Migration from sheets and SaaS',
+        body: 'We move clients, deals and history from Excel / Sheets / another CRM into your new system with field validation.',
       },
       {
-        title: 'Support after launch',
-        body: 'New modules, process tweaks, team training — CRM grows with the business.',
+        title: 'Code and growth on your side',
+        body: 'Repo, database, documentation. After launch we add modules for new company requirements — without vendor lock-in.',
       },
     ],
     techTitle: 'Technologies',
     techLines: [
-      'Backend: FastAPI, Flask, Node.js / Nest — per brief',
-      'UI: server-rendered (HTMX/Jinja) or React/Next for the workspace',
-      'DB: PostgreSQL / SQLite with migrations',
-      'Auth: email code, password, roles and ACL per section',
+      'Backend: FastAPI, Flask, Node.js / Nest — per company spec',
+      'UI: HTMX/Jinja or React/Next for the custom workspace',
+      'DB: PostgreSQL with migrations',
+      'Auth: roles and ACL per section / zone',
       'Integrations: Telegram, SMTP/Gmail, REST webhooks',
     ],
     faqTitle: 'FAQ',
     faq: [
       {
-        question: 'How much does CRM development cost?',
+        question: 'How much does a custom CRM cost?',
         answer: priceFaq,
       },
       {
-        question: 'Why not AmoCRM / Bitrix?',
+        question: 'How is this different from AmoCRM / Bitrix?',
         answer:
-          'Off-the-shelf SaaS is faster to start but often bends your process to its fields. Custom CRM pays off when you need your modules, roles, integrations or internal logic that boxed products lack.',
+          'Boxed CRM is faster to start but forces you into its fields. Custom CRM is for unique modules, roles, zones or integrations — like in the Lumen, AdFocus and Elf Duck cases.',
+      },
+      {
+        question: 'What custom requests have you delivered before?',
+        answer:
+          'Dedicated farm+CRM zones with 4 roles; studio admin (catalog, inquiries, media, ACL); e-commerce workspace with sales/marketing KPI, referrals and SKU insights; migrations from spreadsheets and APIs for adjacent services.',
       },
       {
         question: 'How long until the first release?',
         answer:
-          'Typically 3–8 weeks depending on modules (pipeline, tasks, time tracking, API). Timeline is fixed after a process brief.',
-      },
-      {
-        question: 'Can you connect the bot and the site?',
-        answer:
-          'Yes. Leads from Telegram, site forms or email land in CRM automatically — no manual copy-paste.',
+          'Typically 3–8 weeks after a brief on custom requirements and an agreed module list.',
       },
       {
         question: 'Who owns the code and data?',

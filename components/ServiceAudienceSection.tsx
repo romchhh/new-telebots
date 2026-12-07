@@ -28,8 +28,7 @@ export default function ServiceAudienceSection({ copy }: ServiceAudienceSectionP
     <div className={`relative overflow-hidden bg-white ${SERVICE_SECTION_Y} ${SITE_PX}`}>
       <div className="relative mx-auto w-full max-w-[90rem]">
         <h2 className={`mb-6 text-center text-neutral-900 sm:mb-8 ${TYPE_DISPLAY_H2}`} style={display}>
-          {title}{' '}
-          <span className="text-brand">{titleAccent}</span>
+          {title} {titleAccent}
         </h2>
 
         <div className={SERVICE_CARD_GRID}>

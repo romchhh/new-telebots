@@ -634,8 +634,8 @@ const SERVICE_OFFER_CONFIG: Record<
   crmPage: {
     slug: 'crm',
     imagePath: '/services/services-crm-hero.jpg',
-    priceMin: 1500,
-    priceMax: 8000,
+    priceMin: 750,
+    priceMax: 4000,
     names: {
       uk: 'Розробка CRM-систем під бізнес',
       en: 'Custom CRM system development',

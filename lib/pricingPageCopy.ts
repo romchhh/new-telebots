@@ -160,7 +160,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'crm',
         plansNote:
-          'Тарифи на CRM: START ($1 500–3 000) — клієнти, ролі, дашборд; BUSINESS ($3 000–6 000) — воронка, задачі, API; CUSTOM (від $6 000) — складна логіка та міграції.',
+          'Тарифи на CRM: START ($750–1 500) — клієнти, ролі, дашборд; BUSINESS ($1 500–3 000) — воронка, задачі, API; CUSTOM (від $3 000) — складна логіка та міграції.',
         bullets: [
           'Воронка, картки клієнтів, задачі та облік часу під ваш процес',
           'Ролі, ACL і адмінка користувачів',
@@ -339,7 +339,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'crm',
         plansNote:
-          'CRM tiers: START ($1,500–3,000) — clients, roles, dashboard; BUSINESS ($3,000–6,000) — pipeline, tasks, API; CUSTOM (from $6,000) — complex logic and migrations.',
+          'CRM tiers: START ($750–1,500) — clients, roles, dashboard; BUSINESS ($1,500–3,000) — pipeline, tasks, API; CUSTOM (from $3,000) — complex logic and migrations.',
         bullets: [
           'Pipeline, client cards, tasks and time tracking for your process',
           'Roles, ACL and user admin',
@@ -517,7 +517,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'crm',
         plansNote:
-          'CRM: START ($1 500–3 000) — klienci, role, dashboard; BUSINESS ($3 000–6 000) — lejek, zadania, API; CUSTOM (od $6 000) — złożona logika i migracje.',
+          'CRM: START ($750–1 500) — klienci, role, dashboard; BUSINESS ($1 500–3 000) — lejek, zadania, API; CUSTOM (od $3 000) — złożona logika i migracje.',
         bullets: [
           'Lejek, karty klientów, zadania i czas pracy pod Twój proces',
           'Role, ACL i panel użytkowników',
@@ -694,7 +694,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'crm',
         plansNote:
-          'Тарифы на CRM: START ($1 500–3 000) — клиенты, роли, дашборд; BUSINESS ($3 000–6 000) — воронка, задачи, API; CUSTOM (от $6 000) — сложная логика и миграции.',
+          'Тарифы на CRM: START ($750–1 500) — клиенты, роли, дашборд; BUSINESS ($1 500–3 000) — воронка, задачи, API; CUSTOM (от $3 000) — сложная логика и миграции.',
         bullets: [
           'Воронка, карточки клиентов, задачи и учёт времени под ваш процесс',
           'Роли, ACL и админка пользователей',

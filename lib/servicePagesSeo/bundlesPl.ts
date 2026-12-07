@@ -350,77 +350,77 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
   },
   crm: {
     audienceSection: {
-      title: 'CRM pod klucz pasuje',
-      titleAccent: 'jeśli:',
+      title: 'Customowe CRM pod firmę',
+      titleAccent: 'pasuje, jeśli:',
       items: [
-        'Arkusze i czaty nie nadążają za sprzedażą i produkcją',
-        'Potrzebujesz własnego systemu zamiast uniwersalnego SaaS',
-        'Chcesz lejek, klientów, zadania i role w jednym panelu',
-        'Potrzebujesz integracji z botem, stroną, pocztą lub płatnościami',
-        'Zespołowi zależy na prawach dostępu — kto co widzi i edytuje',
-        'Planujesz rozwijać moduły po starcie, a nie „zastygły” szablon',
+        'Masz wymagania, których nie ma w uniwersalnym SaaS „dla wszystkich”',
+        'Potrzebujesz własnych encji i modułów pod proces Twojej firmy',
+        'Role dostępu muszą odzwierciedlać działy i strefy odpowiedzialności',
+        'Leady z bota, strony i poczty muszą trafiać do Twoich pól',
+        'Na dashboardzie — Twoje KPI, a nie szablonowe widgety z pudełka',
+        'Kod i dane zostają u Ciebie na dalszy rozwój',
       ],
     },
     aboutParagraphs: [
-      'CRM to nie „kolejny arkusz”, lecz obieg pracy: leady, deale, klienci, zadania, statusy i raporty w jednym miejscu. Budujemy pod Twój proces, nie odwrotnie.',
-      'Tworzymy customowe panele: od lekkiego CRM dla małej firmy po systemy agencji z lejkiem, projektami i ewidencją czasu. Role, API i integracje od pierwszego release’u.',
-      'W portfolio: Lumen CRM, AdFocus CRM i Elf Duck CRM — różne nisze, jedno podejście: czytelny UI, jasne uprawnienia i dane, które nie giną w czatach.',
+      'Tworzymy customowe systemy CRM dla odrębnych firm: najpierw ustalamy unikalne wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
+      'Typowe customowe zapytania, które zamykamy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
+      'Kase Lumen, AdFocus i Elf Duck — trzy różne firmy z różnym TZ. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
     ],
-    whatWeDoTitle: 'Co obejmuje tworzenie CRM',
+    whatWeDoTitle: 'Jakie customowe zapytania realizujemy',
     whatWeDoItems: [
       {
-        title: 'Lejek i karty klientów',
-        body: 'Leady, deale, statusy, historia kontaktu. Menedżer widzi następny krok bez grzebania w messengerach.',
+        title: 'Moduły pod niszę firmy',
+        body: 'Nie tylko „leady i deale”: katalog i zapytania, strefa farm, SKU-insights, ewidencja godzin, referral — tego nie ma w pudełku, ale jest w Twoim procesie.',
       },
       {
-        title: 'Zadania, projekty, czas pracy',
-        body: 'Produkcja obok sprzedaży: wykonawcy, terminy, godziny na projekt.',
+        title: 'Role i strefy dostępu',
+        body: 'Superadmin, menedżer, wykonawca, osobne działy. Kto widzi sprzedaż, kto tylko swój moduł. Bez „wszyscy w jednej tabeli”.',
       },
       {
-        title: 'Role i dostępy',
-        body: 'Superadmin, menedżer, wykonawca — każdy widzi tylko swoje sekcje. Bez „wszyscy widzą wszystko”.',
+        title: 'Dashboard pod Twoje KPI',
+        body: 'Przychód, powtórne zakupy, aktywni klienci, kolejka leadów — widgety z briefu, bez abonamentu za zbędne bloki SaaS.',
       },
       {
-        title: 'Integracje',
-        body: 'Bot Telegram, strona, email, płatności, Google Sheets, zewnętrzne API — leady i statusy są zsynchronizowane.',
+        title: 'Integracje z istniejącym stackiem',
+        body: 'Bot Telegram, formularze strony, email, płatności, Google Sheets, zewnętrzne API — statusy synchronizują się bez ręcznego kopiowania.',
       },
       {
-        title: 'Dashboard i API',
-        body: 'Raporty dla właściciela, REST API dla klientów mobilnych i sąsiednich serwisów.',
+        title: 'Migracja z arkuszy i SaaS',
+        body: 'Przenosimy klientów, deale i historię z Excel / Sheets / innej CRM do Twojego nowego systemu z weryfikacją pól.',
       },
       {
-        title: 'Wsparcie po starcie',
-        body: 'Nowe moduły, zmiany procesów, szkolenie zespołu — CRM rośnie z biznesem.',
+        title: 'Kod i rozwój u Ciebie',
+        body: 'Repozytorium, BD, dokumentacja. Po starcie dodajemy moduły pod nowe wymagania firmy — bez vendor lock-in.',
       },
     ],
     techTitle: 'Technologie',
     techLines: [
-      'Backend: FastAPI, Flask, Node.js / Nest — wg briefu',
-      'UI: server-rendered (HTMX/Jinja) lub React/Next dla panelu',
-      'BD: PostgreSQL / SQLite z migracjami',
-      'Auth: kod email, hasło, role i ACL na sekcje',
+      'Backend: FastAPI, Flask, Node.js / Nest — według TZ firmy',
+      'UI: HTMX/Jinja lub React/Next dla customowego panelu',
+      'BD: PostgreSQL z migracjami',
+      'Auth: role i ACL na sekcje / strefy',
       'Integracje: Telegram, SMTP/Gmail, webhooks REST',
     ],
     faqTitle: 'Częste pytania',
     faq: [
       {
-        question: 'Ile kosztuje CRM?',
+        question: 'Ile kosztuje customowe CRM?',
         answer: priceFaq,
       },
       {
-        question: 'Dlaczego nie AmoCRM / Bitrix?',
+        question: 'Czym to różni się od AmoCRM / Bitrix?',
         answer:
-          'Gotowy SaaS jest szybszy na start, ale często wymusza Twój proces na swoich polach. Custom CRM ma sens, gdy potrzebujesz własnych modułów, ról, integracji lub logiki, której nie ma w pudełku.',
+          'Pudełko jest szybsze na start, ale dopasowuje Cię do swoich pól. Customowe CRM jest potrzebne przy unikalnych modułach, rolach, strefach lub integracjach — jak w kasach Lumen, AdFocus i Elf Duck.',
+      },
+      {
+        question: 'Jakie customowe zapytania już realizowaliście?',
+        answer:
+          'Osobne strefy farm+CRM z 4 rolami; admin studia (katalog, zapytania, media, ACL); panel e-commerce z KPI sales/marketing, referral i SKU-insights; migracje z arkuszy i API dla sąsiednich serwisów.',
       },
       {
         question: 'Jak długo trwa pierwszy release?',
         answer:
-          'Typowo 3–8 tygodni w zależności od modułów (lejek, zadania, czas pracy, API). Termin ustalamy po briefie procesów.',
-      },
-      {
-        question: 'Czy da się podłączyć bota i stronę?',
-        answer:
-          'Tak. Leady z Telegrama, formularzy strony lub poczty trafiają do CRM automatycznie — bez ręcznego kopiowania.',
+          'Typowo 3–8 tygodni po briefie customowych wymagań i uzgodnionej liście modułów.',
       },
       {
         question: 'Kto jest właścicielem kodu i danych?',
