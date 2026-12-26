@@ -13,6 +13,38 @@ const sortedPosts = [...allBlogPosts].sort((a, b) => {
   return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
 });
 
+const TOPIC_GROUPS: Array<{
+  id: string;
+  title: string;
+  lead: string;
+  categories: Array<(typeof allBlogPosts)[number]['category']>;
+}> = [
+  {
+    id: 'pricing',
+    title: 'Ціни',
+    lead: 'Скільки коштує сайт, бот, магазин чи дизайн — і від чого залежить бюджет.',
+    categories: ['pricing'],
+  },
+  {
+    id: 'telegram',
+    title: 'Telegram-боти',
+    lead: 'Як запускати бота, рахувати вартість і збирати заявки в месенджері.',
+    categories: ['telegram'],
+  },
+  {
+    id: 'websites',
+    title: 'Сайти',
+    lead: 'Розробка, SEO і технічна база для лендінгів, корпоративних сайтів і магазинів.',
+    categories: ['websites'],
+  },
+  {
+    id: 'practice',
+    title: 'Практика для бізнесу',
+    lead: 'Автоматизація, ШІ та безпека — короткі матеріали для власників і команд.',
+    categories: ['business', 'ai', 'security'],
+  },
+];
+
 const sectionHeadingClass =
   'text-3xl sm:text-4xl md:text-5xl font-black text-black uppercase tracking-wide leading-tight';
 const sectionHeadingWhiteClass =
@@ -87,8 +119,7 @@ export default function BlogHubPageClient() {
                   'Дізнавайтеся про останні новини, кейси та корисні поради від нашої команди'}
               </p>
               <p className="mx-auto max-w-3xl text-lg leading-relaxed text-gray-300 sm:text-lg md:text-xl md:leading-relaxed">
-                {t.blog?.description ||
-                  'У нашому блозі ми ділимося досвідом розробки, кейсами успішних проєктів, корисними порадами та останніми новинами зі світу технологій. Слідкуйте за нами в соціальних мережах, щоб не пропустити нові публікації!'}
+                Блог TeleBots українською для власників бізнесу й маркетологів: ціни на сайти та Telegram-ботів, розбір стеку й практичні кроки перед замовленням. Кожна стаття має короткий опис — можна обрати тему й одразу перейти до цифр або гайду.
               </p>
             </div>
           </div>
@@ -102,14 +133,30 @@ export default function BlogHubPageClient() {
                 {t.blog?.articlesTitle || 'Статті та гайди'}
               </h2>
               <p className="mx-auto max-w-3xl text-lg leading-relaxed text-gray-600 md:text-xl">
-                {t.blog?.articlesSubtitle ||
-                  '19 матеріалів українською: ціни TeleBots, Telegram-боти, сайти та SEO'}
+                {sortedPosts.length} матеріалів українською: ціни TeleBots, Telegram-боти, сайти та SEO.
               </p>
             </div>
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-              {sortedPosts.map((post) => (
-                <BlogCard key={post.slug} post={post} />
-              ))}
+            <div className="space-y-16">
+              {TOPIC_GROUPS.map((group) => {
+                const posts = sortedPosts.filter((post) => group.categories.includes(post.category));
+                if (posts.length === 0) return null;
+                return (
+                  <div key={group.id}>
+                    <h3
+                      className="mb-2 text-2xl font-black uppercase tracking-wide text-black md:text-3xl"
+                      style={{ fontFamily: 'var(--font-display)' }}
+                    >
+                      {group.title}
+                    </h3>
+                    <p className="mb-8 max-w-3xl text-base leading-relaxed text-gray-600 md:text-lg">{group.lead}</p>
+                    <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                      {posts.map((post) => (
+                        <BlogCard key={post.slug} post={post} />
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>

@@ -12,41 +12,48 @@ export type ServicePageCaseCard = {
   category: 'websites' | 'chatbots';
 };
 
-const FEATURED_CASE_IDS: Record<ServiceId, string[]> = {
-  crm: ['lumen-crm', 'adfocus-crm', 'elf-duck-crm', 'chars-kyiv', 'flix-market', 'carbit'],
-  design: [
-    'emaro-autocare',
-    'royal-glow',
-    'cosmy',
-    'zavadska',
-    'dente',
-    'chars-kyiv',
-    'filo-estate',
-    'emvi-digital',
-    'royal-academy',
-  ],
-  apps: [
-    'carbit',
-    'flix-market',
-    'applum-bot',
-    'smart-bodycourse-bot',
-    'emaro-autocare',
-    'chars-kyiv',
-    'toptrendshop',
-    'nieznany-piekarz',
-  ],
-  websites: [
-    'emaro-autocare',
-    'flix-market',
-    'filo-estate',
-    'royal-glow',
-    'zavadska',
-    'nieznany-piekarz',
-    'emvi-digital',
-    'toptrendshop',
-    'wesauto',
-  ],
-  chatbots: [
+const WEBSITES_DEFAULT = [
+  'flavus-capital',
+  'emaro-autocare',
+  'flix-market',
+  'filo-estate',
+  'royal-glow',
+  'zavadska',
+  'nieznany-piekarz',
+  'emvi-digital',
+  'toptrendshop',
+  'wesauto',
+];
+
+const CRM_UK = ['lumen-crm', 'adfocus-crm', 'elf-duck-crm', 'chars-kyiv', 'flix-market', 'carbit'];
+
+function featuredIds(lang: Language, serviceId: ServiceId): string[] {
+  if (serviceId === 'crm') {
+    return lang === 'uk' ? CRM_UK : ['lumen-crm', 'adfocus-crm', 'elf-duck-crm'];
+  }
+  if (serviceId === 'design') {
+    return ['emaro-autocare', 'royal-glow', 'zavadska', 'dente'];
+  }
+  if (serviceId === 'apps') {
+    return [
+      'carbit',
+      'flix-market',
+      'applum-bot',
+      'smart-bodycourse-bot',
+      'emaro-autocare',
+      'chars-kyiv',
+      'toptrendshop',
+      'nieznany-piekarz',
+    ];
+  }
+  if (serviceId === 'websites') {
+    if (lang === 'pl') return ['emaro-autocare', 'nieznany-piekarz', 'flix-market', 'flavus-capital'];
+    if (lang === 'uk' || lang === 'ru') {
+      return ['flavus-capital', 'emaro-autocare', 'flix-market', 'filo-estate'];
+    }
+    return WEBSITES_DEFAULT;
+  }
+  return [
     'tradeground-bot',
     'applum-bot',
     'smart-bodycourse-bot',
@@ -55,8 +62,8 @@ const FEATURED_CASE_IDS: Record<ServiceId, string[]> = {
     'normalnoauto',
     'journey-zavadska',
     'flixmarket',
-  ],
-};
+  ];
+}
 
 function toCaseCard(card: ReturnType<typeof getPortfolioCards>[number]): ServicePageCaseCard {
   return {
@@ -72,13 +79,13 @@ function toCaseCard(card: ReturnType<typeof getPortfolioCards>[number]): Service
 
 export function getServicePageCases(lang: Language, serviceId: ServiceId): ServicePageCaseCard[] {
   const all = getPortfolioCards(lang);
-  const featuredIds = FEATURED_CASE_IDS[serviceId];
+  const ids = featuredIds(lang, serviceId);
   const byId = new Map(all.map((c) => [c.id, c]));
 
   const picked: ServicePageCaseCard[] = [];
   const used = new Set<string>();
 
-  for (const id of featuredIds) {
+  for (const id of ids) {
     const card = byId.get(id);
     if (card) {
       picked.push(toCaseCard(card));
@@ -86,10 +93,14 @@ export function getServicePageCases(lang: Language, serviceId: ServiceId): Servi
     }
   }
 
+  const limitTail = serviceId === 'design' || (serviceId === 'crm' && lang !== 'uk');
+
+  if (limitTail) return picked;
+
   const category = serviceId === 'chatbots' ? 'chatbots' : 'websites';
   for (const card of all) {
     if (used.has(card.id)) continue;
-    if (serviceId === 'design' || serviceId === 'apps' || serviceId === 'crm') {
+    if (serviceId === 'apps' || (serviceId === 'crm' && lang === 'uk')) {
       if (card.category !== 'websites' && card.category !== 'chatbots') continue;
     } else if (card.category !== category) {
       continue;

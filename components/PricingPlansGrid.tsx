@@ -1,5 +1,7 @@
 'use client';
 
+import { RADIUS_PILL, RADIUS_SHELL } from '@/lib/siteUi';
+
 export type PricingPlanCard = {
   name: string;
   price: string;
@@ -14,6 +16,7 @@ interface PricingPlansGridProps {
   plans: PricingPlanCard[];
   popularLabel?: string;
   className?: string;
+  appearance?: 'default' | 'home';
 }
 
 /** Три колонки тарифів — як у блозі /uk/blog/skilky-koshtuye-sayt */
@@ -21,18 +24,27 @@ export default function PricingPlansGrid({
   plans,
   popularLabel = 'Popular',
   className = '',
+  appearance = 'default',
 }: PricingPlansGridProps) {
+  const isHome = appearance === 'home';
+
   return (
-    <div className={`grid gap-6 sm:grid-cols-1 md:grid-cols-3 ${className}`}>
+    <div className={`grid gap-4 sm:grid-cols-1 md:grid-cols-3 md:gap-5 lg:gap-6 ${className}`}>
       {plans.map((plan) => (
         <div
           key={plan.name}
-          className={`relative rounded-2xl border p-6 md:p-7 ${
-            plan.popular ? 'border-black bg-black text-white shadow-lg' : 'border-gray-200 bg-white'
+          className={`relative ${isHome ? `${RADIUS_SHELL} p-6 sm:p-7 md:p-8` : 'rounded-2xl p-6 md:p-7'} border ${
+            plan.popular
+              ? 'border-black bg-black text-white shadow-lg'
+              : isHome
+                ? 'border-neutral-200/80 bg-neutral-50'
+                : 'border-gray-200 bg-white'
           }`}
         >
           {plan.popular && (
-            <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-white px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-black">
+            <span
+              className={`absolute -top-3 left-1/2 -translate-x-1/2 ${RADIUS_PILL} bg-brand px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-neutral-900`}
+            >
               {popularLabel}
             </span>
           )}
@@ -44,7 +56,9 @@ export default function PricingPlansGrid({
             {plan.name}
           </h3>
           <p
-            className={`mt-2 text-3xl font-black ${plan.popular ? 'text-white' : 'text-black'}`}
+            className={`mt-2 font-black ${isHome ? 'text-[clamp(1.75rem,3vw,2.35rem)]' : 'text-3xl'} ${
+              plan.popular ? 'text-white' : 'text-black'
+            }`}
             style={headingStyle}
           >
             {plan.price}

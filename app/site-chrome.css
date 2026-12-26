@@ -1701,3 +1701,90 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
     width: fit-content;
   }
 }
+
+.header-consult {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, opacity .2s ease;
+}
+
+.header-consult:hover {
+  opacity: .82;
+}
+
+.navigation-controls[data-header-solid=false] .site-header:not(.site-header--menu) .header-consult {
+  background: #fff;
+  border-color: #fff;
+  color: #050505;
+}
+
+.navigation-controls[data-header-solid=true] .site-header:not(.site-header--menu) .header-consult {
+  background: #050505;
+  border-color: #050505;
+  color: #fff;
+}
+
+.site-header--menu .header-consult {
+  background: #fff;
+  border-color: #fff;
+  color: #050505;
+}
+
+.navigation-links .nav-consult {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  margin-top: 8px;
+  padding: 0 22px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: #fff;
+  color: #050505;
+  font-size: clamp(14px, 1.4vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.navigation-links .nav-consult:hover {
+  opacity: 1;
+  background: #f4f4f6;
+}
+
+@media (max-width:767px) {
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-consult {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .navigation-links .nav-consult {
+    min-height: 48px;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width:768px) {
+  .header-consult {
+    padding: 0 20px;
+    font-size: 13px;
+  }
+}

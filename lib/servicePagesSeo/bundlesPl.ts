@@ -20,10 +20,10 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       ],
     },
     aboutParagraphs: [
-      'W komunikatorach klienci oczekują szybkiej odpowiedzi bez zbędnych kroków. Bot Telegram to nie tylko autoresponder — to kanał sprzedaży i obsługi, który działa 24/7 i skaluje się z ruchem.',
-      'TeleBots dostarcza chatboty pod klucz: od zbierania leadów po katalogi, płatności, CRM i odpowiedzi wspierane AI. Ponad 200 wdrożeń — wiemy, które architektury wytrzymują produkcję.',
-      'Proces jest przejrzysty: konsultacja, specyfikacja, wdrożenie, dokumentacja i szkolenie. Po starcie zostajemy w kontakcie — wsparcie i rozwój ustalamy osobno.',
-      'Stack: Python (aiogram, Pyrogram, Telethon), Node.js, integracje Mono, LiqPay, WayForPay, Stripe, AmoCRM, HubSpot, Arkusze Google. Pierwszy prototyp scenariusza możliwy już po starcie; pełne wdrożenia zwykle 2–4 tygodnie w zależności od zakresu.',
+      'W komunikatorach klienci oczekują szybkiej odpowiedzi bez zbędnych kroków. Bot Telegram to kanał sprzedaży i obsługi 24/7 — lead, rezerwacja albo status zamówienia bez czekania na managera.',
+      'Dla firm z Polski robimy m.in. boty zapisów, katalog z koszykiem i powiadomienia dla zespołu. Przykład strony z rynku PL: Nieznany Piekarz — zapisy na warsztaty i Przelewy24. W botach podłączamy płatności, które realnie wdrażamy: Stripe, LiqPay, WayForPay, Mono.',
+      'LITE startuje od $100 (ok. 400 zł), PRO z płatnością i CRM — $200–300. CUSTOM od $300. Ponad 200 wdrożeń; pierwszy prototyp scenariusza — zwykle w 24 h, pełne wdrożenie 2–4 tygodnie.',
+      'Stack: Python (aiogram, Pyrogram, Telethon), Node.js, AmoCRM, HubSpot, Arkusze Google. Po starcie zostajemy przy wsparciu — zakres ustalamy osobno.',
     ],
     whatWeDoTitle: 'Co budujemy',
     whatWeDoItems: [
@@ -103,10 +103,10 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       ],
     },
     aboutParagraphs: [
-      'Strona to pierwszy sygnał wiarygodności — powinna prowadzić do kontaktu lub zakupu. TeleBots buduje witryny nastawione na konwersję, szybkość i SEO.',
-      'Next.js, React i TypeScript dają wysokie wyniki PageSpeed i przewidywalną architekturę. Projekt i development w jednym zespole — bez strat w przekazaniu.',
-      'Dostarczamy analitykę, formy, integracje z CRM i komunikatorami oraz techniczne SEO od pierwszego dnia. Terminy uzgadniamy na piśmie; po starcie pomagamy z przekazaniem i utrzymaniem.',
-      'Budżet zależy od liczby widoków, integracji i poziomu designu — wycena po krótkim briefie; orientacyjne poziomy w tabeli poniżej.',
+      'Dla klienta z Polski liczą się trzy rzeczy na pierwszym ekranie telefonu: co sprzedajesz, ile to kosztuje i jak zostawić zapytanie. Reszta strony tego nie nadrobi.',
+      'Budujemy na Next.js 14+ i TypeScript. Landing startuje od $150 (ok. 600 zł przy kursie ok. 4 zł/$), typowo w 1–2 tygodnie. Treści i ceny zmieniasz w panelu.',
+      'W pakiecie: Google Analytics, Search Console, formularz do Telegrama lub e-maila, sitemap.xml i SSL. Przykłady z rynku PL: detailing EMARO Auto Care w Warszawie oraz zapisy Nieznany Piekarz z płatnością Przelewy24.',
+      'Strona firmowa zwykle 2–4 tygodnie, sklep — od 4 tygodni. Budżet i etapy ustalamy po briefie; widełki w USD i orientacyjnie w PLN są w tabeli poniżej.',
     ],
     whatWeDoTitle: 'Typy stron',
     whatWeDoItems: [
@@ -146,7 +146,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       {
         question: 'Jak długo trwa realizacja?',
         answer:
-          'Landing: od kilku dni. Wizytówka: ok. 1–2 tygodnie. Serwis firmowy: 2–4 tygodnie. Sklep zależy od integracji — opisujemy harmonogram w ofercie.',
+          'Landing: 1–2 tygodnie po uzgodnionym zakresie. Wizytówka: 1–2 tygodnie. Serwis firmowy: 2–4 tygodnie. Sklep zależy od integracji — opisujemy harmonogram w ofercie.',
       },
       {
         question: 'Czy pomagacie w SEO po wdrożeniu?',
@@ -364,7 +364,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     aboutParagraphs: [
       'Tworzymy customowe systemy CRM dla odrębnych firm: najpierw ustalamy unikalne wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
       'Typowe customowe zapytania, które zamykamy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
-      'Kase Lumen, AdFocus i Elf Duck — trzy różne firmy z różnym TZ. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
+      'Case’y Lumen, AdFocus i Elf Duck — trzy różne firmy z różnym TZ. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
     ],
     whatWeDoTitle: 'Jakie customowe zapytania realizujemy',
     whatWeDoItems: [

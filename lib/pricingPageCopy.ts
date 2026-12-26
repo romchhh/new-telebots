@@ -414,11 +414,11 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
     subtitle:
       'Przejrzyste przedziały cenowe dla stron, sklepów online, chatbotów i designu — widełki pomagają zaplanować budżet; dokładna wycena po briefie i zakresie.',
     intro:
-      'Na tej stronie zebraliśmy orientacyjne przedziały cenowe dla stron internetowych, sklepów online, chatbotów oraz projektowania interfejsów. Ostateczna wycena zależy od integracji, języków, poziomu customizacji, terminów i wsparcia po starcie — zakres i cena są zawsze uzgadniane w ofercie przed rozpoczęciem prac.',
+      'Na tej stronie zebraliśmy orientacyjne przedziały cenowe dla stron, sklepów, chatbotów i designu. Chatbot startuje od $100–200 (pakiet LITE), PRO z płatnością to $200–300, a CUSTOM od $300 — nie „od $300 za każdego bota”. Obok dolarów podajemy orientacyjne złotówki (ok. 4 zł za $1); faktura może być w USD albo w PLN według kursu z dnia.',
     introSecondary:
       'TeleBots realizuje nowoczesne strony i sklepy (m.in. Next.js), chatboty z CRM i płatnościami, a także UI/UX i branding. Współpracujemy z klientami z Ukrainy i zagranicą; komunikacja po ukraińsku, angielsku, polsku i rosyjsku. Projekty od landingów po rozbudowane e-commerce. Poniżej: strukturalne widełki i czynniki kosztów — przydatne przy zapytaniach typu „ile kosztuje strona internetowa” czy „cena sklepu online”.',
     paymentAndEstimate:
-      'Płatności zwykle dzielimy na etapy: przed startem i po odbiorze lub sprintami przy większych systemach. Możliwy przelew na działalność jednoosobową, faktura dla firm oraz płatności międzynarodowe po uzgodnieniu. Po krótkim briefie podajemy orientacyjny harmonogram i budżet; często proponujemy fazowy MVP. Kwoty mogą być w USD lub przeliczeniu w PLN według kursu z dnia faktury.',
+      'Płatności zwykle dzielimy na etapy: przed startem i po odbiorze lub sprintami przy większych systemach. Możliwy przelew na działalność jednoosobową, faktura dla firm oraz płatności międzynarodowe po uzgodnieniu. Po krótkim briefie podajemy orientacyjny harmonogram i budżet. Kwoty w tabeli są w USD i orientacyjnie w PLN (ok. 4 zł/$); na fakturze obowiązuje kurs z dnia.',
     plansBlockTitle: 'Skąd biorą się te ceny i co obejmują',
     plansBlockIntro:
       'Poniżej oficjalne orientacyjne widełki TeleBots w dolarach USA ($). To nie sztywny cennik, lecz typowe pakiety, które regularnie realizujemy. Dokładną kwotę ustalamy po bezpłatnym briefie i uzgodnionym zakresie — bez ukrytych pozycji.',
@@ -559,9 +559,9 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Nie. W ofercie wymienione są wszystkie etapy prac. Hosting, domena, płatne API i wsparcie po starcie uzgadniane osobno.',
       },
       {
-        question: 'Dlaczego ceny są w dolarach?',
+        question: 'Dlaczego ceny są w dolarach i złotówkach?',
         answer:
-          'Widełki w USD ułatwiają porównanie. Klienci z Ukrainy mogą płacić w UAH po kursie z dnia faktury — szczegóły w ofercie.',
+          'Widełki w USD ułatwiają porównanie. Dla klientów z Polski podajemy też orientacyjne kwoty w PLN (ok. 4 zł za $1). Na fakturze obowiązuje kurs z dnia — szczegóły w ofercie.',
       },
       {
         question: 'Jak szybko otrzymam dokładną wycenę?',
@@ -577,6 +577,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Strony internetowe', href: '/pl/services/websites' },
       { label: 'Kup chatboty', href: '/pl/solutions/chatbots-buy' },
       { label: 'Cena rozwoju chatbotów', href: '/pl/solutions/chatbot-development-price' },
+      { label: 'Koszt bota Telegram na zamówienie', href: '/pl/solutions/telegram-bot-order-price' },
       { label: 'Aplikacje mobilne', href: '/pl/services/apps' },
       { label: 'Systemy CRM', href: '/pl/services/crm' },
     ],

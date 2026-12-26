@@ -1,34 +1,37 @@
-import { type ReactNode } from 'react';
 import type { ServiceLongFormBundle, ServiceRichBlock } from '@/lib/servicePagesSeo/types';
 import FaqAccordion from '@/components/FaqAccordion';
-import KeyboardKeyBadge, { KEYBOARD_BENEFIT_SYMBOLS } from '@/components/KeyboardKeyBadge';
+import ServiceHomeCard from '@/components/ServiceHomeCard';
+import ServicePrincipleKey from '@/components/ServicePrincipleKey';
+import ServiceSplitSection from '@/components/ServiceSplitSection';
 import { SITE_PX } from '@/lib/siteLayout';
-import {
-  SERVICE_CARD,
-  SERVICE_CARD_BODY,
-  SERVICE_CARD_GRID,
-  SERVICE_CARD_SIZE,
-  SERVICE_CARD_TITLE,
-  SERVICE_SECTION_Y,
-  TYPE_DISPLAY_H2,
-} from '@/lib/siteUi';
+import { RADIUS_SHELL } from '@/lib/siteUi';
 
 interface ServiceSeoLongFormProps {
   copy: ServiceLongFormBundle;
 }
 
 const display = { fontFamily: 'var(--font-display)' } as const;
-const shell = 'mx-auto w-full max-w-[90rem]';
-const sectionPad = SITE_PX;
-const sectionY = SERVICE_SECTION_Y;
+const sans = { fontFamily: 'var(--font-sans)' } as const;
+const cardGrid = 'grid w-full min-w-0 grid-cols-2 gap-3 sm:gap-5 lg:gap-6';
 
-function SectionTitle({ children }: { children: ReactNode }) {
+function StepList({ items }: { items: string[] }) {
   return (
-    <div className="mb-6 sm:mb-8">
-      <h2 className={`text-neutral-900 ${TYPE_DISPLAY_H2}`} style={display}>
-        {children}
-      </h2>
-    </div>
+    <ol className={cardGrid}>
+      {items.map((line, i) => (
+        <li
+          key={line}
+          className={`flex h-full flex-col gap-3 ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-4 sm:gap-4 sm:p-6 md:p-7`}
+        >
+          <ServicePrincipleKey number={i + 1} />
+          <p
+            className="text-sm font-black leading-[1.2] tracking-tight text-neutral-900 sm:text-[clamp(1.05rem,2.2vw,1.35rem)]"
+            style={display}
+          >
+            {line}
+          </p>
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -44,81 +47,51 @@ export default function ServiceSeoLongForm({ copy }: ServiceSeoLongFormProps) {
     designExtras,
   } = copy;
 
-  const body = `${SERVICE_CARD_TITLE} sm:leading-snug`;
-  const desc = SERVICE_CARD_BODY;
-  const card = `${SERVICE_CARD_SIZE} ${SERVICE_CARD}`;
-  const cardGap = SERVICE_CARD_GRID;
-
   return (
     <>
-      <section className={`${sectionY} ${sectionPad} border-t border-gray-100 bg-white`}>
-        <div className={shell}>
-          <SectionTitle>{whatWeDoTitle}</SectionTitle>
-          <div className={cardGap}>
-            {whatWeDoItems.map((item: ServiceRichBlock, i: number) => (
-              <article key={item.title} className={card}>
-                <KeyboardKeyBadge n={i + 1} size="md" className="mb-4 sm:mb-5" />
-                <h3 className={`${SERVICE_CARD_TITLE} mb-2 sm:mb-3`} style={display}>
-                  {item.title}
-                </h3>
-                <p className={desc}>{item.body}</p>
-              </article>
-            ))}
-          </div>
+      <ServiceSplitSection title={whatWeDoTitle}>
+        <div className={cardGrid}>
+          {whatWeDoItems.map((item: ServiceRichBlock, i: number) => (
+            <ServiceHomeCard key={item.title} number={i + 1} title={item.title} body={item.body} />
+          ))}
         </div>
-      </section>
+      </ServiceSplitSection>
 
       {websitesExtras ? (
-        <section className={`${sectionY} ${sectionPad} border-t border-gray-100 bg-white`}>
-          <div className={shell}>
-            <SectionTitle>{websitesExtras.scopeTitle}</SectionTitle>
-            <ul className={cardGap}>
-              {websitesExtras.scopeItems.map((line: string, i: number) => (
-                <li key={line} className={card}>
-                  <KeyboardKeyBadge n={i + 1} size="md" className="mb-4 sm:mb-5" />
-                  <p className={body}>{line}</p>
-                </li>
-              ))}
-            </ul>
+        <ServiceSplitSection title={websitesExtras.scopeTitle}>
+          <div className={cardGrid}>
+            {websitesExtras.scopeItems.map((line: string, i: number) => (
+              <ServiceHomeCard key={line} number={i + 1} title={line} />
+            ))}
           </div>
-        </section>
+        </ServiceSplitSection>
       ) : null}
 
       {designExtras ? (
-        <section className={`${sectionY} ${sectionPad} border-t border-gray-100 bg-white`}>
-          <div className={shell}>
-            <SectionTitle>{designExtras.processTitle}</SectionTitle>
-            <ol className={cardGap}>
-              {designExtras.processItems.map((step: string, i: number) => (
-                <li key={step} className={card}>
-                  <KeyboardKeyBadge n={i + 1} size="md" className="mb-4 sm:mb-5" />
-                  <p className={body}>{step}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+        <ServiceSplitSection title={designExtras.processTitle}>
+          <StepList items={designExtras.processItems} />
+        </ServiceSplitSection>
       ) : null}
 
-      <section className={`${sectionY} ${sectionPad} border-t border-gray-100 bg-white`}>
-        <div className={shell}>
-          <SectionTitle>{techTitle}</SectionTitle>
-          <ul className={cardGap}>
-            {techLines.map((line: string, i: number) => (
-              <li key={line} className={card}>
-                <KeyboardKeyBadge
-                  symbol={KEYBOARD_BENEFIT_SYMBOLS[i % KEYBOARD_BENEFIT_SYMBOLS.length]}
-                  size="md"
-                  className="mb-4 sm:mb-5"
-                />
-                <p className={body}>{line}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <ServiceSplitSection title={techTitle}>
+        <ul className={cardGrid}>
+          {techLines.map((line: string, i: number) => (
+            <li
+              key={line}
+              className={`flex h-full flex-col gap-3 ${RADIUS_SHELL} border border-neutral-200/80 bg-white p-4 sm:gap-4 sm:p-6`}
+            >
+              <span className="text-xs font-semibold tabular-nums text-neutral-400 sm:text-sm" style={sans}>
+                {String(i + 1).padStart(2, '0')}
+              </span>
+              <p className="text-sm leading-relaxed text-neutral-700 sm:text-lg" style={sans}>
+                {line}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </ServiceSplitSection>
 
-      <FaqAccordion title={faqTitle} items={faq} sectionClassName={sectionPad} />
+      <FaqAccordion title={faqTitle} items={faq} sectionClassName={SITE_PX} />
     </>
   );
 }

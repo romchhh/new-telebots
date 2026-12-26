@@ -3,7 +3,7 @@ import Image from 'next/image';
 import OrderCtaPill from '@/components/OrderCtaPill';
 import StructuredData from '@/components/StructuredData';
 import { translations, type Language } from '@/components/translations';
-import { WHATSAPP_HREF } from '@/lib/legal';
+import { WHATSAPP_HREF, legal } from '@/lib/legal';
 import { SITE_PX, SITE_CONTAINER, SITE_INNER_WIDE } from '@/lib/siteLayout';
 import AboutHeadline from '@/components/AboutHeadline';
 import AboutServiceTeasers from '@/components/AboutServiceTeasers';
@@ -125,6 +125,15 @@ export default function AboutPageClient({ lang }: { lang: Language }) {
               <p className="text-lg leading-relaxed text-gray-700 md:text-xl md:leading-[1.65]">
                 {t.about.founder.bio}
               </p>
+              <p className="mt-5 text-base leading-relaxed text-gray-600">
+                {lang === 'en'
+                  ? 'TeleBots is run by Roman Fedoniuk as a sole proprietorship. The team covers development, UI/UX and launch — without a separate design vendor in the middle.'
+                  : lang === 'pl'
+                    ? 'TeleBots prowadzi Roman Fedoniuk jako jednoosobowa działalność. W zespole są development i UI/UX — od briefu do startu, bez osobnej agencji „w środku”.'
+                    : lang === 'ru'
+                      ? 'TeleBots ведёт Роман Федонюк как ФОП. В команде разработка и UI/UX — от брифа до запуска, без отдельного подрядчика посередине.'
+                      : 'TeleBots веде Роман Федонюк як ФОП. У команді розробка і UI/UX — від брифу до запуску, без окремого підрядника посередині.'}
+              </p>
               <div className="mt-8">
                 <OrderCtaPill size="sm" label={t.modal.title} className="w-full sm:w-auto" />
               </div>
@@ -185,6 +194,54 @@ export default function AboutPageClient({ lang }: { lang: Language }) {
           </div>
 
           <AboutInfoCards copy={t.about.whyUs} lang={lang} contactHref={`/${lang}/contact`} />
+          <p className="mt-6 text-base text-gray-600 md:text-lg">
+            {lang === 'en' ? 'See the work behind the 200+ projects: ' : lang === 'pl' ? 'Zobacz realizacje stojące za 200+ projektami: ' : lang === 'ru' ? 'Смотрите работы за цифрой 200+: ' : 'Дивіться роботи за цифрою 200+: '}
+            <Link href={`/${lang}/portfolio`} className="font-semibold text-black underline-offset-4 hover:underline">
+              {t.nav.portfolio}
+            </Link>
+            {lang === 'uk' ? (
+              <>
+                {' · '}
+                <Link href="/uk/blog" className="font-semibold text-black underline-offset-4 hover:underline">
+                  блог
+                </Link>
+              </>
+            ) : null}
+          </p>
+        </div>
+      </section>
+
+      <section className={`border-t border-gray-100 bg-white py-12 md:py-16 ${SITE_PX}`}>
+        <div className="mx-auto max-w-6xl">
+          <h2 className="mb-6 text-sm font-bold uppercase tracking-[0.3em] text-black">
+            {lang === 'en' ? 'Company details' : lang === 'pl' ? 'Dane firmy' : lang === 'ru' ? 'Реквизиты' : 'Реквізити'}
+          </h2>
+          <dl className="grid gap-4 text-base text-gray-700 md:grid-cols-2 md:text-lg">
+            <div>
+              <dt className="text-sm uppercase tracking-wider text-gray-500">
+                {lang === 'pl' ? 'Wykonawca' : lang === 'en' ? 'Provider' : 'Виконавець'}
+              </dt>
+              <dd className="mt-1 font-semibold text-black">{legal.companyName}</dd>
+            </div>
+            <div>
+              <dt className="text-sm uppercase tracking-wider text-gray-500">ЄДРПОУ</dt>
+              <dd className="mt-1 font-semibold text-black">{legal.edrpou}</dd>
+            </div>
+            <div>
+              <dt className="text-sm uppercase tracking-wider text-gray-500">
+                {lang === 'pl' ? 'Adres' : lang === 'en' ? 'Address' : 'Адреса'}
+              </dt>
+              <dd className="mt-1">{lang === 'pl' ? 'Warszawa, Polska · adres prawny: Kijów, Ukraina' : legal.legalAddress}</dd>
+            </div>
+            <div>
+              <dt className="text-sm uppercase tracking-wider text-gray-500">Email</dt>
+              <dd className="mt-1">
+                <a href={`mailto:${legal.email}`} className="font-semibold text-black hover:underline">
+                  {legal.email}
+                </a>
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
       

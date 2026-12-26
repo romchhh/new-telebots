@@ -83,9 +83,12 @@ export default function Footer({ t, lang, currentLang, onConsultClick }: FooterP
 
   const nav = [
     { href: `/${currentLanguage}`, label: c.home },
+    { href: `/${currentLanguage}/about`, label: t.footer.about },
     { href: `/${currentLanguage}/services`, label: t.nav.services },
+    { href: `/${currentLanguage}/services/crm`, label: currentLanguage === 'pl' ? 'CRM' : currentLanguage === 'en' ? 'CRM' : 'CRM' },
     { href: `/${currentLanguage}/portfolio`, label: t.nav.portfolio },
     { href: BLOG_PATH, label: t.nav.blog },
+    { href: `/${currentLanguage}/pricing`, label: t.nav.pricing },
     { href: `/${currentLanguage}/contact`, label: t.nav.contact },
   ];
 

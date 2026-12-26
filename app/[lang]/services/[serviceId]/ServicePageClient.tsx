@@ -6,6 +6,8 @@ import type { ServicePageCaseCard } from '@/lib/servicePageCases';
 import ServiceHeroSection from '@/components/ServiceHeroSection';
 import ServiceAudienceSection from '@/components/ServiceAudienceSection';
 import ServiceOutcomesSection from '@/components/ServiceOutcomesSection';
+import ServiceHomeCard from '@/components/ServiceHomeCard';
+import ServiceSplitSection from '@/components/ServiceSplitSection';
 import {
   ServicePageFeaturePhoto,
   ServicePagePhotoStrip,
@@ -15,18 +17,11 @@ import SiteCtaBand from '@/components/SiteCtaBand';
 import ContactFormSection from '@/components/ContactFormSection';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ServiceSeoLongForm from '@/components/ServiceSeoLongForm';
+import Link from 'next/link';
 import PricingTable from '@/components/PricingTable';
-import KeyboardKeyBadge, { KEYBOARD_BENEFIT_SYMBOLS } from '@/components/KeyboardKeyBadge';
 import { translations, type Language } from '@/components/translations';
-import { SITE_PX } from '@/lib/siteLayout';
-import {
-  SERVICE_CARD,
-  SERVICE_CARD_GRID,
-  SERVICE_CARD_SIZE,
-  SERVICE_CARD_TITLE,
-  SERVICE_SECTION_Y,
-  TYPE_DISPLAY_H2,
-} from '@/lib/siteUi';
+import { SITE_INNER_WIDE, SITE_PX } from '@/lib/siteLayout';
+import { RADIUS_PILL, SITE_SECTION_Y } from '@/lib/siteUi';
 import { BREADCRUMB_HOME, BREADCRUMB_SERVICES } from '@/lib/breadcrumbLabels';
 import type { ServiceLongFormBundle } from '@/lib/servicePagesSeoContent';
 import { getServicePageMedia } from '@/lib/servicePageMedia';
@@ -46,6 +41,9 @@ type ServicePageViewProps = {
   cases: ServicePageCaseCard[];
   longForm: ServiceLongFormBundle | null;
 };
+
+const display = { fontFamily: 'var(--font-display)' } as const;
+const sans = { fontFamily: 'var(--font-sans)' } as const;
 
 export default function ServicePageClient({
   lang,
@@ -85,9 +83,14 @@ export default function ServicePageClient({
   };
   const heroCopy = serviceExtended.serviceHero;
   const audienceCopy = longForm?.audienceSection ?? serviceExtended.audienceSection;
-  const outcomesCopy = serviceExtended.outcomesSection ?? getServiceOutcomesCopy(lang, serviceId);
+  const outcomesCopy =
+    serviceId === 'design' ? null : serviceExtended.outcomesSection ?? getServiceOutcomesCopy(lang, serviceId);
+  const hideDuplicateBlocks =
+    (serviceId === 'websites' && (lang === 'uk' || lang === 'ru' || lang === 'pl')) ||
+    serviceId === 'design';
   const pageMedia = getServicePageMedia(serviceId);
   const photoCopy = getServicePagePhotoCopy(lang, serviceId);
+  const scrollTargetId = 'service-main';
 
   const breadcrumbs = [
     { name: BREADCRUMB_HOME[lang], url: `/${lang}` },
@@ -116,26 +119,24 @@ export default function ServicePageClient({
           hero={heroCopy}
           viewButtonLabel={t.hero.viewButton}
           orderButtonLabel={service.button}
-          scrollTargetId="service-main"
+          scrollTargetId={scrollTargetId}
         />
       ) : null}
 
-      <Breadcrumbs
-        items={breadcrumbs.map((crumb, index) => ({
-          name: crumb.name,
-          href: index < breadcrumbs.length - 1 ? crumb.url : undefined,
-        }))}
-      />
-
-      {audienceCopy && audienceCopy.items.length > 0 ? (
-        <section id="service-main" className="border-t border-gray-100 bg-white">
-          <ServiceAudienceSection copy={audienceCopy} />
-        </section>
-      ) : null}
-
-      {outcomesCopy ? <ServiceOutcomesSection copy={outcomesCopy} /> : null}
+      <div className={`bg-white pt-8 ${SITE_PX}`}>
+        <div className={SITE_INNER_WIDE}>
+          <Breadcrumbs
+            variant="inline"
+            items={breadcrumbs.map((crumb, index) => ({
+              name: crumb.name,
+              href: index < breadcrumbs.length - 1 ? crumb.url : undefined,
+            }))}
+          />
+        </div>
+      </div>
 
       <ServicePagePhotoStrip
+        id={scrollTargetId}
         media={pageMedia}
         title={photoCopy.title}
         lead={photoCopy.lead}
@@ -162,71 +163,68 @@ export default function ServicePageClient({
             filterWebsites: t.portfolio.filterWebsites,
             filterChatbots: t.portfolio.filterChatbots,
           }}
-          className="border-t border-neutral-100"
         />
       ) : null}
 
-      <section
-        id={!audienceCopy?.items?.length ? 'service-main' : undefined}
-        className={`border-t border-gray-100 bg-white ${SERVICE_SECTION_Y} ${SITE_PX}`}
-      >
-        <div className="mx-auto w-full max-w-[90rem]">
+      {audienceCopy && audienceCopy.items.length > 0 ? (
+        <ServiceAudienceSection copy={audienceCopy} />
+      ) : null}
+
+      {outcomesCopy ? <ServiceOutcomesSection copy={outcomesCopy} /> : null}
+
+      <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+        <div className={SITE_INNER_WIDE}>
           <ServicePageFeaturePhoto src={pageMedia.feature} alt={photoCopy.featureAlt}>
             {serviceExtended.descriptionSectionTitle ? (
               <div className="mb-6 md:mb-8">
                 <h2
-                  className={`max-w-4xl text-neutral-900 ${TYPE_DISPLAY_H2}`}
-                  style={{ fontFamily: 'var(--font-display)' }}
+                  className="max-w-4xl text-[clamp(2rem,5vw,3.5rem)] font-black leading-[1.05] tracking-tight text-neutral-900"
+                  style={display}
                 >
                   {serviceExtended.descriptionSectionTitle}
                 </h2>
-                <p
-                  className="mt-4 max-w-3xl text-base leading-relaxed text-neutral-600 md:text-lg"
-                  style={{ fontFamily: 'var(--font-sans)' }}
-                >
-                  {service.subtitle}
-                </p>
+                {service.subtitle ? (
+                  <p className="mt-4 max-w-3xl text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                    {service.subtitle}
+                  </p>
+                ) : null}
               </div>
             ) : null}
             {longForm ? (
               <div className="space-y-5 md:space-y-6">
                 {longForm.aboutParagraphs.map((paragraph) => (
-                  <p
-                    key={paragraph.slice(0, 40)}
-                    className="text-base font-normal leading-relaxed text-neutral-700 md:text-lg"
-                    style={{ fontFamily: 'var(--font-sans)' }}
-                  >
+                  <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
                     {paragraph}
                   </p>
                 ))}
               </div>
             ) : (
-              <p
-                className="text-base font-normal leading-relaxed text-neutral-700 md:text-lg"
-                style={{ fontFamily: 'var(--font-sans)' }}
-              >
+              <p className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
                 {service.description}
               </p>
             )}
 
             {!longForm && serviceStructure ? (
-              <div className="mt-10 space-y-6">
-                <h2 className="text-2xl font-semibold leading-tight tracking-tight text-black sm:text-4xl lg:text-5xl">
+              <div className="mt-10 space-y-4">
+                <h2
+                  className="text-[clamp(1.5rem,3.2vw,2.15rem)] font-black leading-[1.08] tracking-tight text-neutral-900"
+                  style={display}
+                >
                   {serviceStructure.mainTitle}
                 </h2>
                 <div className="space-y-3">
-                  <h2 className="text-lg font-semibold leading-tight tracking-tight text-black sm:text-2xl">
+                  <h3 className="text-lg font-semibold leading-tight tracking-tight text-neutral-900 sm:text-2xl">
                     {serviceStructure.leadGenTitle}
-                  </h2>
-                  <h2 className="text-lg font-semibold leading-tight tracking-tight text-black sm:text-2xl">
+                  </h3>
+                  <h3 className="text-lg font-semibold leading-tight tracking-tight text-neutral-900 sm:text-2xl">
                     {serviceStructure.supportTitle}
-                  </h2>
-                  <h2 className="text-lg font-semibold leading-tight tracking-tight text-black sm:text-2xl">
+                  </h3>
+                  <h3 className="text-lg font-semibold leading-tight tracking-tight text-neutral-900 sm:text-2xl">
                     {serviceStructure.salesTitle}
-                  </h2>
-                  <h2 className="text-lg font-semibold leading-tight tracking-tight text-black sm:text-2xl">
+                  </h3>
+                  <h3 className="text-lg font-semibold leading-tight tracking-tight text-neutral-900 sm:text-2xl">
                     {serviceStructure.crmTitle}
-                  </h2>
+                  </h3>
                 </div>
               </div>
             ) : null}
@@ -236,42 +234,81 @@ export default function ServicePageClient({
 
       {longForm ? <ServiceSeoLongForm copy={longForm} /> : null}
 
-      {blockTitles && blockContent?.whatWeDo?.length ? (
-        <section className={`border-t border-gray-100 bg-white ${SERVICE_SECTION_Y} ${SITE_PX}`}>
-          <div className="mx-auto w-full max-w-[90rem] space-y-10 md:space-y-14">
-            {[
-              { title: blockTitles.whatWeDo, items: blockContent.whatWeDo },
-              { title: blockTitles.terms, items: blockContent.terms || [] },
-              { title: blockTitles.integrations, items: blockContent.integrations || [] },
-            ].map(({ title: groupTitle, items: groupItems }) => (
-              <div key={groupTitle}>
-                <div className="mb-6 sm:mb-8">
-                  <h2
-                    className={`text-neutral-900 ${TYPE_DISPLAY_H2}`}
-                    style={{ fontFamily: 'var(--font-display)' }}
-                  >
-                    {groupTitle}
-                  </h2>
-                </div>
-                <div className={SERVICE_CARD_GRID}>
+      {blockTitles && (blockContent?.whatWeDo?.length || blockContent?.terms?.length) ? (
+        <>
+          {[
+            ...(hideDuplicateBlocks
+              ? []
+              : [{ title: blockTitles.whatWeDo, items: blockContent.whatWeDo || [] }]),
+            { title: blockTitles.terms, items: blockContent.terms || [] },
+            ...(hideDuplicateBlocks
+              ? []
+              : [{ title: blockTitles.integrations, items: blockContent.integrations || [] }]),
+          ]
+            .filter((group) => group.items.length > 0)
+            .map(({ title: groupTitle, items: groupItems }) => (
+              <ServiceSplitSection key={groupTitle} title={groupTitle}>
+                <div className="grid w-full min-w-0 grid-cols-2 gap-3 sm:gap-5 lg:gap-6">
                   {groupItems.map((item, i) => (
-                    <div
-                      key={item}
-                      className={`${SERVICE_CARD_SIZE} ${SERVICE_CARD} transition-colors hover:border-neutral-300 hover:bg-neutral-100/70`}
-                    >
-                      <KeyboardKeyBadge
-                        symbol={KEYBOARD_BENEFIT_SYMBOLS[i % KEYBOARD_BENEFIT_SYMBOLS.length]}
-                        size="md"
-                        className="mb-3 sm:mb-4"
-                      />
-                      <p className={SERVICE_CARD_TITLE} style={{ fontFamily: 'var(--font-display)' }}>
-                        {item}
-                      </p>
-                    </div>
+                    <ServiceHomeCard key={item} number={i + 1} body={item} />
                   ))}
                 </div>
-              </div>
+              </ServiceSplitSection>
             ))}
+        </>
+      ) : null}
+
+      {serviceId === 'chatbots' && lang === 'pl' ? (
+        <section className={`bg-white py-8 ${SITE_PX}`}>
+          <div className={`flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4 ${SITE_INNER_WIDE}`}>
+            <Link
+              href="/pl/pricing"
+              className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+            >
+              Cennik chat botów i stron
+            </Link>
+            <Link
+              href="/pl/solutions/telegram-bot-order-price"
+              className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+            >
+              Koszt bota Telegram na zamówienie
+            </Link>
+            <Link
+              href="/pl/solutions/chatbot-development-price"
+              className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+            >
+              Cena rozwoju chatbotów
+            </Link>
+          </div>
+        </section>
+      ) : null}
+
+      {serviceId === 'crm' && lang !== 'uk' ? (
+        <section className={`bg-white py-8 ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <p className="mb-4 text-sm font-normal lowercase text-neutral-400" style={sans}>
+              {lang === 'pl' ? 'Case’y CRM' : lang === 'ru' ? 'Кейсы CRM' : 'CRM cases'}
+            </p>
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+              <Link
+                href={`/${lang}/portfolio/lumen-crm`}
+                className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+              >
+                Lumen CRM
+              </Link>
+              <Link
+                href={`/${lang}/portfolio/adfocus-crm`}
+                className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+              >
+                AdFocus CRM
+              </Link>
+              <Link
+                href={`/${lang}/portfolio/elf-duck-crm`}
+                className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+              >
+                Elf Duck CRM
+              </Link>
+            </div>
           </div>
         </section>
       ) : null}
@@ -283,7 +320,7 @@ export default function ServicePageClient({
           pricing={t.services[getPricingKey(serviceId)]}
           lang={lang}
           hideCategoryLabel
-          centerHeader
+          homeStyle
         />
       ) : null}
 

@@ -1,4 +1,5 @@
 import { allBlogPosts } from '@/lib/blog/posts';
+import type { SiteLanguage } from '@/lib/site';
 
 /**
  * Стабільні lastmod для sitemap (не «сьогодні» на кожен білд).
@@ -7,9 +8,9 @@ import { allBlogPosts } from '@/lib/blog/posts';
  */
 export const SITE_PAGE_LASTMOD = {
   home: '2026-10-04',
-  about: '2026-10-04',
+  about: '2026-12-26',
   services: '2026-10-04',
-  portfolio: '2026-10-04',
+  portfolio: '2026-12-26',
   contact: '2026-10-04',
   pricing: '2026-10-04',
   offer: '2026-10-04',
@@ -20,13 +21,38 @@ export const SITE_PAGE_LASTMOD = {
   legal: '2026-08-13',
 } as const;
 
+const CHANGED = '2026-12-26';
+
 /** Окремий lastmod для нових/оновлених flagship-кейсів (синхронізуйте з CASE_ARTICLE_MODIFIED у lib/seo.ts). */
 const CASE_STUDY_LASTMOD: Partial<Record<string, string>> = {
   'emaro-autocare': '2026-10-04',
+  'flavus-capital': '2026-12-26',
+  cosmy: CHANGED,
+  flixmarket: CHANGED,
+  'flix-market': CHANGED,
+  'lumen-crm': CHANGED,
+  'elf-duck-crm': CHANGED,
 };
 
 export function getCaseStudyLastmod(caseId: string): string {
   return CASE_STUDY_LASTMOD[caseId] ?? SITE_PAGE_LASTMOD.caseStudy;
+}
+
+export function getPricingLastmod(lang: SiteLanguage): string {
+  return lang === 'pl' ? CHANGED : SITE_PAGE_LASTMOD.pricing;
+}
+
+export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): string {
+  if (serviceId === 'websites' && (lang === 'uk' || lang === 'ru' || lang === 'pl')) return CHANGED;
+  if (serviceId === 'chatbots' && lang === 'pl') return CHANGED;
+  if (serviceId === 'design') return CHANGED;
+  if (serviceId === 'crm' && lang !== 'uk') return CHANGED;
+  return SITE_PAGE_LASTMOD.serviceDetail;
+}
+
+export function getSolutionLastmod(lang: SiteLanguage, slug: string): string {
+  if (lang === 'pl' && slug === 'telegram-bot-order-price') return CHANGED;
+  return SITE_PAGE_LASTMOD.solution;
 }
 
 export function getBlogIndexLastmod(): string {
@@ -35,5 +61,5 @@ export function getBlogIndexLastmod(): string {
     const d = post.updatedAt.slice(0, 10);
     if (d > max) max = d;
   }
-  return max;
+  return max < CHANGED ? CHANGED : max;
 }

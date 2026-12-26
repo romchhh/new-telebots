@@ -14,6 +14,7 @@ type ContactFormSectionProps = {
   serviceName?: string;
   id?: string;
   className?: string;
+  headingLevel?: 'h1' | 'h2';
   onSuccess?: () => void;
 };
 
@@ -23,15 +24,17 @@ export default function ContactFormSection({
   serviceName,
   id = 'contact-form',
   className = '',
+  headingLevel = 'h2',
   onSuccess,
 }: ContactFormSectionProps) {
   const c = t.contact;
   const contact = getLegalContact(lang);
+  const Heading = headingLevel;
 
   return (
     <section id={id} className={`contact-page bg-white ${className}`.trim()}>
       <div className="contact-intro">
-        <h2 className="contact-intro-title">{c.contacts}</h2>
+        <Heading className="contact-intro-title">{c.contacts}</Heading>
         <p className="contact-lead">{c.formEyebrow}</p>
 
         <ul className="contact-channels" aria-label={c.contacts}>

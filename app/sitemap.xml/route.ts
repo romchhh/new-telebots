@@ -4,8 +4,14 @@ import { SERVICE_IDS } from '@/app/[lang]/services/[serviceId]/metadata';
 import { getFlagshipCaseIds } from '@/lib/portfolioCases';
 import { buildHreflangXmlLinks } from '@/lib/seo';
 import { SEO_LANDING_SLUGS } from '@/lib/seoLandings';
-import { SITE_PAGE_LASTMOD, getCaseStudyLastmod } from '@/lib/sitemapDates';
-import { siteUrl as baseUrl, SITE_LANGUAGES } from '@/lib/site';
+import {
+  SITE_PAGE_LASTMOD,
+  getCaseStudyLastmod,
+  getPricingLastmod,
+  getServiceDetailLastmod,
+  getSolutionLastmod,
+} from '@/lib/sitemapDates';
+import { siteUrl as baseUrl, SITE_LANGUAGES, asSiteLang } from '@/lib/site';
 
 function escapeXml(str: string): string {
   return str
@@ -59,10 +65,12 @@ export async function GET() {
     const langsForRoute = route.ukOnly ? ['uk'] : languages;
     for (const lang of langsForRoute) {
       const url = `${baseUrl}/${lang}${route.path}`;
+      const lastmod =
+        route.path === '/pricing' ? getPricingLastmod(asSiteLang(lang)) : route.lastmod;
       lines.push('  <url>');
       lines.push(`    <loc>${escapeXml(url)}</loc>`);
       pushAlternates(route.path, { ukOnly: route.ukOnly });
-      lines.push(`    <lastmod>${route.lastmod}</lastmod>`);
+      lines.push(`    <lastmod>${lastmod}</lastmod>`);
       lines.push(`    <changefreq>${route.changeFrequency}</changefreq>`);
       lines.push(`    <priority>${route.priority}</priority>`);
       lines.push('  </url>');
@@ -75,7 +83,7 @@ export async function GET() {
       lines.push('  <url>');
       lines.push(`    <loc>${escapeXml(url)}</loc>`);
       pushAlternates(`/services/${serviceId}`);
-      lines.push(`    <lastmod>${SITE_PAGE_LASTMOD.serviceDetail}</lastmod>`);
+      lines.push(`    <lastmod>${getServiceDetailLastmod(lang, serviceId)}</lastmod>`);
       lines.push('    <changefreq>weekly</changefreq>');
       lines.push('    <priority>0.85</priority>');
       lines.push('  </url>');
@@ -88,7 +96,7 @@ export async function GET() {
       lines.push('  <url>');
       lines.push(`    <loc>${escapeXml(url)}</loc>`);
       pushAlternates(`/solutions/${slug}`);
-      lines.push(`    <lastmod>${SITE_PAGE_LASTMOD.solution}</lastmod>`);
+      lines.push(`    <lastmod>${getSolutionLastmod(lang, slug)}</lastmod>`);
       lines.push('    <changefreq>weekly</changefreq>');
       lines.push('    <priority>0.8</priority>');
       lines.push('  </url>');

@@ -4,20 +4,26 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
-import { ArrowUpRight } from 'lucide-react';
-import { cases } from './cases';
 import { translations, Language } from './translations';
 import OrderModal from './OrderModal';
 import OrderCtaPill from '@/components/OrderCtaPill';
 import SiteCtaBand from '@/components/SiteCtaBand';
 import SuccessMessage from './SuccessMessage';
+import FullBleedHeroImage from '@/components/FullBleedHeroImage';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import ServiceHomeCard from '@/components/ServiceHomeCard';
+import ServicePrincipleKey from '@/components/ServicePrincipleKey';
+import ServiceSplitSection from '@/components/ServiceSplitSection';
 import PortfolioShowcaseScroller, {
   PortfolioShowcaseHeading,
 } from '@/components/PortfolioShowcaseScroller';
 import { sendToTelegram } from '@/lib/telegram';
-import { SITE_PX } from '@/lib/siteLayout';
+import { SITE_INNER_WIDE, SITE_PX } from '@/lib/siteLayout';
+import { RADIUS_PILL, RADIUS_SHELL, SITE_SECTION_Y } from '@/lib/siteUi';
 import { getCaseStudy, getCaseStudyCopy } from '@/lib/caseStudies';
 import { getPortfolioCards } from '@/lib/portfolioCards';
+import { getCaseData } from '@/lib/portfolioCases';
+import { BREADCRUMB_HOME } from '@/lib/breadcrumbLabels';
 
 interface CasePageProps {
   caseId: string;
@@ -25,12 +31,42 @@ interface CasePageProps {
 
 const display = { fontFamily: 'var(--font-display)' };
 const sans = { fontFamily: 'var(--font-sans)' };
+const montserrat = { fontFamily: 'var(--font-montserrat)' };
 
 function copy(lang: Language, uk: string, en: string, pl: string, ru: string) {
   if (lang === 'en') return en;
   if (lang === 'pl') return pl;
   if (lang === 'ru') return ru;
   return uk;
+}
+
+function splitHighlightPhrases(highlights?: string, tags?: string[]) {
+  const fromHighlights = (highlights || '')
+    .split(/\s*[·•|,]\s*/)
+    .map((item) => item.trim())
+    .filter(Boolean);
+  return [...fromHighlights, ...(tags || [])].filter(
+    (item, index, list) => list.findIndex((other) => other.toLowerCase() === item.toLowerCase()) === index
+  );
+}
+
+function emphasizeText(text: string, phrases: string[]) {
+  const unique = [...new Set(phrases.map((item) => item.trim()).filter((item) => item.length >= 3))].sort(
+    (a, b) => b.length - a.length
+  );
+  if (!unique.length) return text;
+  const escaped = unique.map((item) => item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const parts = text.split(new RegExp(`(${escaped.join('|')})`, 'gi'));
+  return parts.map((part, index) => {
+    const hit = unique.some((phrase) => phrase.toLowerCase() === part.toLowerCase());
+    return hit ? (
+      <strong key={`${part}-${index}`} className="font-semibold text-neutral-900">
+        {part}
+      </strong>
+    ) : (
+      part
+    );
+  });
 }
 
 function caseChallengeHeading(lang: Language, projectName: string) {
@@ -58,11 +94,10 @@ export default function CasePage({ caseId }: CasePageProps) {
   const langParam = params?.lang as string;
   const validLang = (['uk', 'en', 'pl', 'ru'].includes(langParam) ? langParam : 'uk') as Language;
   const t = translations[validLang];
-  const casesData = cases[validLang] || cases.uk;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isSuccessOpen, setIsSuccessOpen] = useState(false);
 
-  const caseData = (casesData as Record<string, any>)[caseId];
+  const caseData = getCaseData(validLang, caseId);
   const study = getCaseStudy(caseId);
   const studyCopy = getCaseStudyCopy(caseId, validLang);
 
@@ -114,226 +149,284 @@ export default function CasePage({ caseId }: CasePageProps) {
 
   const liveUrl = study?.liveUrl || caseData?.liveUrl;
   const mainImage = study?.mainImage || caseData?.mainImage || '/other/about-hero.png';
-  const related = getPortfolioCards(validLang)
+  const relatedLimitIds = new Set(['cosmy', 'flixmarket', 'lumen-crm', 'elf-duck-crm']);
+  const relatedAll = getPortfolioCards(validLang)
     .filter((c) => c.id !== caseId)
     .sort((a, b) => {
       if (a.category === b.category) return 0;
       return a.category === 'websites' ? -1 : 1;
     });
+  const related = relatedLimitIds.has(caseId)
+    ? caseId === 'lumen-crm' || caseId === 'elf-duck-crm'
+      ? relatedAll.filter((c) => c.id.endsWith('-crm')).slice(0, 4)
+      : relatedAll
+          .filter((c) => c.category === (study?.portfolioCategory || 'chatbots'))
+          .slice(0, 4)
+    : relatedAll;
+  const sibling = study?.siblingCaseId
+    ? getPortfolioCards(validLang).find((c) => c.id === study.siblingCaseId)
+    : undefined;
 
   const title = studyCopy?.heroTitle || caseData?.title || caseId;
-  const lead = studyCopy?.heroLead || caseData?.subtitle || caseData?.description || '';
+  const portfolioCard = getPortfolioCards(validLang).find((card) => card.id === caseId);
+  const overview =
+    studyCopy?.heroLead ||
+    caseData?.description ||
+    portfolioCard?.subtitle ||
+    caseData?.subtitle ||
+    '';
+  const highlightPhrases = splitHighlightPhrases(portfolioCard?.highlights, portfolioCard?.tags);
   const crumb = studyCopy?.breadcrumbLabel || caseData?.title || caseId;
+  const visitLabel =
+    studyCopy?.visitSite ||
+    copy(validLang, 'Переглянути проєкт', 'Visit site', 'Zobacz projekt', 'Смотреть проект');
+  const discussLabel = copy(
+    validLang,
+    'Обговорити проєкт',
+    'Discuss a project',
+    'Omówić projekt',
+    'Обсудить проект'
+  );
 
   return (
     <div className="min-h-screen bg-white">
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-[#0a0a0a] text-white">
+      <section className="relative min-h-[100svh] overflow-hidden rounded-b-[28px] bg-black">
+        <FullBleedHeroImage src={mainImage} alt={title} />
+
+        <div className="absolute inset-0 z-10 bg-black/35" aria-hidden />
         <div
-          className="pointer-events-none absolute inset-0"
+          className="absolute inset-0 z-10 bg-gradient-to-t from-black/92 via-black/50 to-black/10"
+          aria-hidden
+        />
+        <div
+          className="absolute inset-0 z-10 bg-gradient-to-r from-black/55 via-black/20 to-transparent md:from-black/50"
+          aria-hidden
+        />
+        <div
+          className="pointer-events-none absolute inset-0 z-[15]"
           style={{
             backgroundImage: `
-              linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px),
-              linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px)
+              linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px),
+              linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px)
             `,
-            backgroundSize: '52px 52px',
+            backgroundSize: '48px 48px',
           }}
           aria-hidden
         />
+
         <div
-          className="pointer-events-none absolute -right-24 top-1/4 h-[min(70vw,520px)] w-[min(70vw,520px)] rounded-full bg-[radial-gradient(circle,rgba(244,114,182,0.22)_0%,transparent_70%)] blur-3xl"
-          aria-hidden
-        />
-
-        <div className={`relative z-10 pt-24 md:pt-28 ${SITE_PX}`}>
-          <nav className="mb-8 flex flex-wrap items-center gap-2 text-sm text-white/50" style={sans}>
-            <Link href={`/${validLang}`} className="transition-colors hover:text-white">
-              {copy(validLang, 'Головна', 'Home', 'Strona główna', 'Главная')}
-            </Link>
-            <span aria-hidden>/</span>
-            <Link href={`/${validLang}/portfolio`} className="transition-colors hover:text-white">
-              {t.nav.portfolio}
-            </Link>
-            <span aria-hidden>/</span>
-            <span className="text-white/80">{crumb}</span>
-          </nav>
-
-          <div className="grid items-center gap-10 pb-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 lg:pb-16">
-            <div>
+          className={`relative z-20 grid min-h-[100svh] w-full pb-8 pt-20 sm:pb-10 sm:pt-24 lg:pt-28 ${SITE_PX}`}
+          style={{ gridTemplateRows: '1fr auto' }}
+        >
+          <div className="flex min-h-0 flex-col justify-center">
+            <div className="min-h-0 w-full max-w-[min(100%,56rem)]">
               <h1
-                className="mb-6 text-[clamp(1.75rem,4.5vw,3.25rem)] font-black uppercase leading-[1.05] tracking-tight text-white"
-                style={display}
+                className="font-black uppercase leading-[0.92] tracking-[-0.02em] text-white text-[clamp(1.85rem,7.4vw,2.65rem)] sm:text-[clamp(2.25rem,5.6vw,3.35rem)] md:text-5xl lg:text-6xl xl:text-[4.5rem] xl:leading-[0.9]"
+                style={montserrat}
               >
                 {title}
               </h1>
-              <p className="mb-8 max-w-xl text-base leading-relaxed text-white/70 md:text-lg" style={sans}>
-                {lead}
-              </p>
-              <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-                {liveUrl ? (
-                  <a
-                    href={liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-black transition-opacity hover:opacity-90"
-                    style={sans}
-                  >
-                    {studyCopy?.visitSite ||
-                      copy(validLang, 'Переглянути проєкт', 'Visit site', 'Zobacz projekt', 'Смотреть проект')}
-                    <ArrowUpRight className="h-4 w-4" strokeWidth={2.25} />
-                  </a>
-                ) : null}
-                <OrderCtaPill
-                  size="sm"
-                  variant="outline"
-                  label={copy(validLang, 'Обговорити проєкт', 'Discuss a project', 'Omówić projekt', 'Обсудить проект')}
-                  onClick={() => setIsModalOpen(true)}
-                  className="w-full sm:w-auto sm:min-w-[14rem]"
-                />
-              </div>
-            </div>
-
-            <div className="relative mx-auto w-full max-w-[22rem] overflow-hidden rounded-2xl sm:max-w-md lg:max-w-lg">
-              <Image
-                src={mainImage}
-                alt={title}
-                width={800}
-                height={600}
-                className="h-auto w-full"
-                sizes="(max-width: 640px) 22rem, (max-width: 1024px) 28rem, 32rem"
-                priority
-                quality={85}
-              />
             </div>
           </div>
 
-          {studyCopy?.stats?.length ? (
-            <div className="border-t border-white/15 pb-10 pt-8 md:pb-14 md:pt-10">
-              <dl className="flex flex-wrap gap-x-8 gap-y-5 sm:gap-x-12 md:gap-x-16">
-                {studyCopy.stats.map((stat) => (
-                  <div key={`${stat.value}-${stat.label}`} className="min-w-[7.5rem] flex-1 sm:min-w-[9rem] sm:flex-none">
-                    <dt className="sr-only">{stat.label}</dt>
-                    <dd>
-                      <p className="text-2xl font-black leading-none text-brand sm:text-3xl md:text-4xl" style={display}>
-                        {stat.value}
-                      </p>
-                      <p className="mt-2 max-w-[12ch] text-sm leading-snug text-white/70 sm:text-base" style={sans}>
-                        {stat.label}
-                      </p>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          ) : null}
-        </div>
-      </section>
-
-      {/* CHALLENGE */}
-      {studyCopy?.challenge ? (
-        <section className={`border-b border-gray-100 bg-white py-10 md:py-14 ${SITE_PX}`}>
-          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
-            <div>
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-gray-400 md:text-sm" style={sans}>
-                {studyCopy.challenge.eyebrow}
-              </p>
-              <h2 className="text-3xl font-black tracking-tight text-black md:text-4xl lg:text-5xl" style={display}>
-                {caseChallengeHeading(validLang, crumb)}
-              </h2>
-            </div>
-            <div>
-              <p className="mb-8 text-lg leading-relaxed text-gray-700 md:text-xl lg:text-2xl lg:leading-relaxed" style={sans}>
-                {studyCopy.challenge.lead}
-              </p>
-              <ul className="space-y-4 md:space-y-5">
-                {studyCopy.challenge.items.map((item) => (
-                  <li
-                    key={item}
-                    className="flex gap-3 text-base leading-relaxed text-gray-800 md:text-lg lg:text-xl lg:leading-relaxed"
-                    style={sans}
-                  >
-                    <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand md:mt-3" aria-hidden />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
-      ) : null}
-
-      {/* SOLUTION */}
-      {studyCopy?.solution ? (
-        <section className={`border-b border-gray-100 bg-white py-10 md:py-14 ${SITE_PX}`}>
-          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
-            <div>
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-gray-400 md:text-sm" style={sans}>
-                {studyCopy.solution.eyebrow}
-              </p>
-              <h2 className="text-3xl font-black tracking-tight text-black md:text-4xl lg:text-5xl" style={display}>
-                {caseSolutionHeading(validLang, crumb)}
-              </h2>
-            </div>
-            <div>
-              <p className="mb-8 text-lg leading-relaxed text-gray-700 md:text-xl lg:text-2xl lg:leading-relaxed" style={sans}>
-                {studyCopy.solution.lead}
-              </p>
-              <ul className="space-y-4 md:space-y-5">
-                {studyCopy.solution.items.map((item) => (
-                  <li
-                    key={item}
-                    className="flex gap-3 text-base leading-relaxed text-gray-800 md:text-lg lg:text-xl lg:leading-relaxed"
-                    style={sans}
-                  >
-                    <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-black md:mt-3" aria-hidden />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-12 max-w-xl overflow-hidden rounded-2xl md:mt-16 md:max-w-2xl">
-            <Image
-              src={mainImage}
-              alt={title}
-              width={900}
-              height={675}
-              className="h-auto w-full"
-              sizes="(max-width: 768px) 36rem, 42rem"
-              quality={85}
-            />
-          </div>
-        </section>
-      ) : null}
-
-      {/* OUTCOME */}
-      {studyCopy?.outcome ? (
-        <section className={`bg-white py-10 md:py-14 ${SITE_PX}`}>
-          <div className="mx-auto max-w-3xl text-center lg:max-w-4xl">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-gray-400 md:text-sm" style={sans}>
-              {studyCopy.outcome.eyebrow}
-            </p>
-            <h2 className="mb-6 text-3xl font-black tracking-tight text-black md:text-4xl lg:text-5xl" style={display}>
-              {studyCopy.outcome.title}
-            </h2>
-            <p className="text-lg leading-relaxed text-gray-700 md:text-xl lg:text-2xl lg:leading-relaxed" style={sans}>
-              {studyCopy.outcome.text}
-            </p>
+          <div className="flex w-full min-w-0 flex-col gap-3 sm:flex-row sm:items-end sm:justify-end sm:gap-4">
             {liveUrl ? (
               <a
                 href={liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-10 inline-flex items-center gap-2 rounded-full border-2 border-black px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-black transition-colors hover:bg-black hover:text-white md:text-base"
+                className={`group inline-flex min-h-[3.25rem] items-center justify-between gap-3 ${RADIUS_PILL} border border-white/75 bg-transparent py-2 pl-5 pr-1.5 text-white transition-colors hover:bg-white/10 sm:min-w-[14rem]`}
                 style={sans}
               >
-                {studyCopy.visitSite}
-                <ArrowUpRight className="h-4 w-4" />
+                <span className="text-sm font-bold sm:text-base">{visitLabel}</span>
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white text-white sm:h-11 sm:w-11">
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
               </a>
             ) : null}
+            <OrderCtaPill
+              size="hero"
+              label={discussLabel}
+              onClick={() => setIsModalOpen(true)}
+              className="w-full max-w-full sm:w-auto"
+            />
           </div>
+        </div>
+      </section>
+
+      <div className={`bg-white pt-8 ${SITE_PX}`}>
+        <div className={SITE_INNER_WIDE}>
+          <Breadcrumbs
+            variant="inline"
+            items={[
+              { name: BREADCRUMB_HOME[validLang], href: `/${validLang}` },
+              { name: t.nav.portfolio, href: `/${validLang}/portfolio` },
+              { name: crumb },
+            ]}
+          />
+          {overview ? (
+            <div className="mt-6 max-w-3xl">
+              <p
+                className="text-lg leading-relaxed text-neutral-600 md:text-xl md:leading-relaxed"
+                style={sans}
+              >
+                {emphasizeText(overview, highlightPhrases)}
+              </p>
+              {highlightPhrases.length ? (
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {highlightPhrases.map((item) => (
+                    <li
+                      key={item}
+                      className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-3.5 py-1.5 text-sm font-semibold text-neutral-900`}
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </div>
+          ) : null}
+        </div>
+      </div>
+
+      {studyCopy?.stats?.length ? (
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <dl className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-4 ${SITE_INNER_WIDE}`}>
+            {studyCopy.stats.map((stat, index) => (
+              <div
+                key={`${stat.value}-${stat.label}`}
+                className={`flex flex-col ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-6 sm:p-7`}
+              >
+                <div className="mb-5">
+                  <ServicePrincipleKey number={index + 1} />
+                </div>
+                <dt className="sr-only">{stat.label}</dt>
+                <dd>
+                  <p
+                    className="text-[clamp(2rem,5vw,3.25rem)] font-black leading-none tracking-tight text-neutral-900"
+                    style={display}
+                  >
+                    {stat.value}
+                  </p>
+                  <p className="mt-3 text-sm leading-snug text-neutral-500 sm:text-base" style={sans}>
+                    {stat.label}
+                  </p>
+                </dd>
+              </div>
+            ))}
+          </dl>
         </section>
+      ) : null}
+
+      {studyCopy?.challenge ? (
+        <ServiceSplitSection eyebrow={studyCopy.challenge.eyebrow} title={caseChallengeHeading(validLang, crumb)}>
+          <p className="mb-6 text-lg leading-relaxed text-neutral-600 md:text-xl" style={sans}>
+            {studyCopy.challenge.lead}
+          </p>
+          <div className="grid w-full min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:gap-6">
+            {studyCopy.challenge.items.map((item, i) => (
+              <ServiceHomeCard key={item} number={i + 1} body={item} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+      ) : null}
+
+      {studyCopy?.technologies ? (
+        <ServiceSplitSection eyebrow={studyCopy.technologies.eyebrow} title={studyCopy.technologies.title}>
+          <p className="mb-6 text-lg leading-relaxed text-neutral-600 md:text-xl" style={sans}>
+            {studyCopy.technologies.lead}
+          </p>
+          <ul className="flex flex-col gap-3 sm:gap-4">
+            {studyCopy.technologies.items.map((item, i) => (
+              <li
+                key={item}
+                className={`flex items-start gap-4 ${RADIUS_SHELL} border border-neutral-200/80 bg-white p-5 sm:items-center sm:gap-5 sm:p-6`}
+              >
+                <span className="mt-0.5 text-sm font-semibold tabular-nums text-neutral-400 sm:mt-0" style={sans}>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <p className="text-base leading-relaxed text-neutral-700 sm:text-lg" style={sans}>
+                  {item}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </ServiceSplitSection>
+      ) : null}
+
+      {studyCopy?.solution ? (
+        <ServiceSplitSection eyebrow={studyCopy.solution.eyebrow} title={caseSolutionHeading(validLang, crumb)}>
+          <p className="mb-6 text-lg leading-relaxed text-neutral-600 md:text-xl" style={sans}>
+            {studyCopy.solution.lead}
+          </p>
+          <div className="grid w-full min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:gap-6">
+            {studyCopy.solution.items.map((item, i) => (
+              <ServiceHomeCard key={item} number={i + 1} body={item} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+      ) : null}
+
+      <section className={`bg-white py-6 sm:py-8 md:py-10 ${SITE_PX}`}>
+        <div className={SITE_INNER_WIDE}>
+          <div className={`overflow-hidden ${RADIUS_SHELL} bg-neutral-100`}>
+            <Image
+              src={mainImage}
+              alt={title}
+              width={1600}
+              height={1000}
+              className="h-auto w-full"
+              sizes="100vw"
+              quality={85}
+            />
+          </div>
+        </div>
+      </section>
+
+      {studyCopy?.outcome ? (
+        <ServiceSplitSection eyebrow={studyCopy.outcome.eyebrow} title={studyCopy.outcome.title}>
+          <p className="text-lg leading-relaxed text-neutral-600 md:text-xl" style={sans}>
+            {studyCopy.outcome.text}
+          </p>
+          {liveUrl ? (
+            <a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`mt-8 inline-flex ${RADIUS_PILL} border-2 border-neutral-900 px-6 py-3.5 text-sm font-bold uppercase tracking-[0.06em] text-neutral-900 transition-colors hover:bg-neutral-900 hover:text-white`}
+              style={sans}
+            >
+              {visitLabel}
+            </a>
+          ) : null}
+          {sibling ? (
+            <p className="mt-6 text-base text-neutral-600" style={sans}>
+              {copy(
+                validLang,
+                caseId === 'flixmarket'
+                  ? 'Окремий продукт того ж бренду — сайт-каталог:'
+                  : 'Окремий продукт того ж бренду — Telegram-бот:',
+                caseId === 'flixmarket'
+                  ? 'A separate product from the same brand — the catalog site:'
+                  : 'A separate product from the same brand — the Telegram bot:',
+                caseId === 'flixmarket'
+                  ? 'Osobny produkt tej samej marki — strona-katalog:'
+                  : 'Osobny produkt tej samej marki — bot Telegram:',
+                caseId === 'flixmarket'
+                  ? 'Отдельный продукт того же бренда — сайт-каталог:'
+                  : 'Отдельный продукт того же бренда — Telegram-бот:'
+              )}{' '}
+              <Link
+                href={`/${validLang}/portfolio/${sibling.id}`}
+                className="font-semibold text-neutral-900 underline-offset-4 hover:underline"
+              >
+                {sibling.title}
+              </Link>
+            </p>
+          ) : null}
+        </ServiceSplitSection>
       ) : null}
 
       {related.length > 0 ? (
@@ -362,7 +455,6 @@ export default function CasePage({ caseId }: CasePageProps) {
             filterWebsites: t.portfolio.filterWebsites,
             filterChatbots: t.portfolio.filterChatbots,
           }}
-          className="border-t border-neutral-100"
         />
       ) : null}
 

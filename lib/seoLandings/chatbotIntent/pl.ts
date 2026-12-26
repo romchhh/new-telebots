@@ -192,10 +192,17 @@ const ORDER_BODY: IntentBody = {
   ],
   sections: [
     {
-      title: 'Ile trwa development na zamówienie',
+      title: 'Trzy przykłady ceny bota Telegram',
       paragraphs: [
-        'Działające MVP z podstawowym scenariuszem i jedną integracją powstaje zwykle w 3–10 dni. Rozwiązania z płatnościami, kontami i synchronizacją z systemem księgowym — 2–4 tygodnie.',
-        'Terminy zależą nie tylko od kodu: najdłużej trwa zwykle uzyskanie dostępów do usług zewnętrznych. Dlatego listę potrzebnych API układamy już na pierwszej rozmowie.',
+        'LITE $100–200 (ok. 400–800 zł): bot FAQ i leadów — powitanie, odpowiedzi na typowe pytania, przycisk do managera. Typowo 1–2 tygodnie.',
+        'PRO $200–300 (ok. 800–1 200 zł): katalog albo zapis, płatność (Stripe / LiqPay / WayForPay / Mono) i zapis do CRM lub Google Sheets. Zwykle 2–4 tygodnie.',
+        'CUSTOM od $300 (ok. 1 200 zł+): role, kalkulacje, konto klienta, kilka integracji. Termin po specyfikacji; złożone wdrożenia często 2–4 tygodnie od uzgodnionego zakresu.',
+      ],
+    },
+    {
+      title: 'Czego ta strona nie obejmuje',
+      paragraphs: [
+        'Nie ma tu cennika landingów, sklepów ani designu — to jest na stronie /pl/pricing. Tu zostaje wyłącznie koszt bota Telegram na zamówienie i przykłady zakresu.',
       ],
     },
   ],
@@ -288,13 +295,13 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
   'telegram-bot-order-price': buildChatbotIntentLanding(
     { ...LABELS, ...ORDER_BODY },
     {
-      metaTitle: 'Chatbot na zamówienie — koszt od $100',
+      metaTitle: 'Cena bota Telegram na zamówienie | od $100',
       metaDescription:
-        'Chatbot na zamówienie: koszt od $100, MVP 3–10 dni. Płatności, CRM, AI. 200+ projektów — TeleBots.',
-      keywords: 'chatbot na zamówienie cena, koszt chatbota, zamów chatbota, TeleBots',
-      h1: 'Chatbot na zamówienie — koszt od $100',
-      intro: 'Chatbot na zamówienie pod Twój biznes — scenariusz prowadzący do leadu lub płatności.',
-      lead: 'Szukasz kosztu chatbota na zamówienie — poniżej czym rozwój bespoke różni się od gotowców, ile trwa i co wpływa na końcową kwotę.',
+        'Ile kosztuje bot Telegram na zamówienie: LITE $100–200, PRO $200–300, CUSTOM od $300. Przykłady zakresu i terminów — TeleBots.',
+      keywords: 'cena bota telegram, bot telegram na zamówienie, koszt bota telegram, TeleBots',
+      h1: 'Cena bota Telegram na zamówienie',
+      intro: 'Tu jest tylko wycena bota Telegram: pakiety, przykłady zakresu i terminy. Pełny cennik stron i sklepów jest na /pl/pricing.',
+      lead: 'Jeśli pytasz „ile kosztuje bot Telegram”, poniżej są trzy poziomy ceny i przykłady, co wchodzi w każdy z nich — bez tabel stron www.',
       breadcrumbLabel: 'Chatbot na zamówienie',
       faqTitle: 'FAQ: chatbot na zamówienie',
       faq: [

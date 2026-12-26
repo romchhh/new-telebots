@@ -177,7 +177,7 @@ export const translations = {
       },
       whyChoose: 'Чому обирають нас?',
       advantages: {
-        experience: 'Досвід: більше 2 років роботи та десятки успішних проєктів.',
+        experience: 'Досвід: понад 4 роки роботи та 200+ реалізованих проєктів.',
         designer: 'В команді є UI/UX дизайнер: лого, фірмовий стиль, дизайн сайтів та мобільних додатків.',
         crm: 'Вміння працювати з СРМ системами, Google сервісами для документування, іншими сервісами які мають API.',
         stores: 'Створюємо різі інтернет магазини для збільшення продаж.',
@@ -721,7 +721,7 @@ export const translations = {
       },
       pricingCrm: {
         categoryLabel: 'Кастомні CRM',
-        title: 'Тарифи на кастомні CRM під компанію',
+        title: 'Тарифні плани на кастомні CRM',
         subtitle: 'Оцінка від обсягу кастомних модулів, ролей і інтеграцій під ваше ТЗ',
         popularBadge: 'Popular',
         featuresLabel: 'Що входить',
@@ -1128,7 +1128,7 @@ export const translations = {
       },
       whyChoose: 'Why choose us?',
       advantages: {
-        experience: 'Experience: more than 2 years of work and dozens of successful projects.',
+        experience: 'Experience: 4+ years and 200+ delivered projects.',
         designer: 'Our team includes a UI/UX designer: logos, brand identity, website and mobile app design.',
         crm: 'Ability to work with CRM systems, Google services for documentation, and other services that have API.',
         stores: 'We create various online stores to increase sales.',
@@ -1605,7 +1605,7 @@ export const translations = {
       },
       pricingCrm: {
         categoryLabel: 'Custom CRMs',
-        title: 'Pricing for custom CRM per company',
+        title: 'Pricing plans for custom CRM',
         subtitle: 'Quote based on custom modules, roles and integrations in your spec',
         popularBadge: 'POPULAR',
         featuresLabel: "What's included",
@@ -2012,7 +2012,7 @@ export const translations = {
       },
       whyChoose: 'Dlaczego wybierają nas?',
       advantages: {
-        experience: 'Doświadczenie: ponad 2 lata pracy i dziesiątki udanych projektów.',
+        experience: 'Doświadczenie: ponad 4 lata pracy i 200+ zrealizowanych projektów.',
         designer: 'W zespole mamy projektanta UI/UX: logo, identyfikacja wizualna, projektowanie stron i aplikacji mobilnych.',
         crm: 'Umiejętność pracy z systemami CRM, usługami Google do dokumentacji i innymi serwisami, które mają API.',
         stores: 'Tworzymy różne sklepy internetowe, aby zwiększyć sprzedaż.',
@@ -2138,7 +2138,7 @@ export const translations = {
           title: 'Strony internetowe pod klucz',
           subtitle: '',
           intro:
-            'Landing od $150. Panel, płatność i strony, które normalnie otwierają się w telefonie.',
+            'Landing od $150 (ok. 600 zł). Panel, płatność i strony, które normalnie otwierają się w telefonie.',
           ctaQuestion: 'Omówimy Twój cel bez zobowiązań?',
           ctaQuestionShort: 'Konsultacja gratis',
           startDate: { label: 'szybki start', value: 'od 1 tygodnia' },
@@ -2313,7 +2313,7 @@ export const translations = {
         subtitle:
           'Tworzenie customowych CRM pod proces konkretnej firmy: moduły, role, metryki i integracje według Twojego TZ.',
         description:
-          'Budujemy customowe CRM dla odrębnych firm z unikalnymi wymaganiami — nie szablonowy SaaS. Zamykamy niestandardowe zapytania: osobne strefy (farm + sprzedaż), katalog + kolejka leadów, KPI sales/marketing, ACL pod strukturę organizacji, API i migracja z arkuszy. Kase: Lumen, AdFocus, Elf Duck.',
+          'Budujemy customowe CRM dla odrębnych firm z unikalnymi wymaganiami — nie szablonowy SaaS. Zamykamy niestandardowe zapytania: osobne strefy (farm + sprzedaż), katalog + kolejka leadów, KPI sales/marketing, ACL pod strukturę organizacji, API i migracja z arkuszy. Case’y: Lumen, AdFocus, Elf Duck.',
         button: 'Zamów customowe CRM',
         serviceHero: {
           tagline:
@@ -2402,9 +2402,9 @@ export const translations = {
         contactLink: 'Skontaktuj się z nami',
         contactSuffix: 'w celu konsultacji',
         plans: [
-          { name: 'LITE', price: '100-200', description: 'Idealny dla małych firm, ekspertów lub kawiarni. Bot zastępuje landing lub menedżera na pierwszym etapie.', features: ['Wiadomość powitalna', 'Odpowiedzi na częste pytania', 'Przycisk «Skontaktuj się z menedżerem»', 'Zbieranie zapytań w chacie'], forWhom: 'Biznes lokalny, infobiznes (lejki leczenia)' },
-          { name: 'PRO', price: '200-300', popular: true, description: 'Pełnoprawny instrument roboczy automatyzujący rutynę. Chatbot sprzedaje, przyjmuje płatności i wprowadza dane do bazy.', features: ['Koszyk produktów', 'Integracja z systemami płatności', 'Automatyczne powiadomienie o nowym zamówieniu', 'Baza klientów w Google Sheets'], forWhom: 'E-commerce, salony piękności, dostawa jedzenia' },
-          { name: 'CUSTOM', price: 'Indywidualnie', description: 'Nie ma tutaj standardów, bo każdy projekt jest unikalny. Rozwój „pod klucz” ze złożoną architekturą.', features: ['GPT-4 do inteligentnych odpowiedzi', 'Wielojęzyczność', 'Głęboka analityka działań użytkowników', 'Praca z dużymi bazami danych'], forWhom: 'Korporacje, startupy, złożone usługi (np. boty do wyszukiwania nieruchomości lub ofert pracy)' }
+          { name: 'LITE', price: '$100–200 · ok. 400–800 zł', description: 'Idealny dla małych firm, ekspertów lub kawiarni. Bot zastępuje landing lub menedżera na pierwszym etapie.', features: ['Wiadomość powitalna', 'Odpowiedzi na częste pytania', 'Przycisk «Skontaktuj się z menedżerem»', 'Zbieranie zapytań w chacie'], forWhom: 'Biznes lokalny, infobiznes (lejki leczenia)' },
+          { name: 'PRO', price: '$200–300 · ok. 800–1 200 zł', popular: true, description: 'Pełnoprawny instrument roboczy automatyzujący rutynę. Chatbot sprzedaje, przyjmuje płatności i wprowadza dane do bazy.', features: ['Koszyk produktów', 'Integracja z systemami płatności', 'Automatyczne powiadomienie o nowym zamówieniu', 'Baza klientów w Google Sheets'], forWhom: 'E-commerce, salony piękności, dostawa jedzenia' },
+          { name: 'CUSTOM', price: 'od $300 · ok. 1 200 zł+', description: 'Nie ma tutaj standardów, bo każdy projekt jest unikalny. Rozwój „pod klucz” ze złożoną architekturą.', features: ['GPT-4 do inteligentnych odpowiedzi', 'Wielojęzyczność', 'Głęboka analityka działań użytkowników', 'Praca z dużymi bazami danych'], forWhom: 'Korporacje, startupy, złożone usługi (np. boty do wyszukiwania nieruchomości lub ofert pracy)' }
         ]
       },
       pricingWebsites: {
@@ -2418,9 +2418,9 @@ export const translations = {
         contactLink: 'Skontaktuj się z nami',
         contactSuffix: 'w celu omówienia projektu',
         plans: [
-          { name: 'LANDING', price: '150-300', description: 'Jednostronicowa strona do prezentacji produktu lub usługi. Szybki start i maksymalna konwersja.', features: ['Responsywny design', 'Formularz kontaktowy', 'Optymalizacja prędkości', 'Podstawowe SEO', 'Integracja z Google Analytics'], forWhom: 'Startupy, biznes lokalny, promocja usług' },
-          { name: 'BUSINESS', price: '500-800', popular: true, description: 'Wielostronicowa strona korporacyjna z rozszerzonym funkcjonalnością. Pełna obecność online Twojego biznesu.', features: ['Do 10 stron', 'CMS do zarządzania treścią', 'Zaawansowane SEO', 'Integracja z social media', 'Formularze i kalkulatory', 'Wielojęzyczność'], forWhom: 'Średni biznes, agencje, firmy z szerokim asortymentem' },
-          { name: 'E-COMMERCE', price: '400+', description: 'Pełnoprawny sklep internetowy z systemem płatności, katalogiem produktów i kontem osobistym.', features: ['Katalog produktów z filtrami', 'Koszyk i realizacja zamówienia', 'Integracja systemów płatności', 'Konto osobiste', 'System rabatów i kodów promocyjnych', 'Panel administracyjny'], forWhom: 'Sklepy online, projekty e-commerce, sprzedaż detaliczna' }
+          { name: 'LANDING', price: '$150–300 · ok. 600–1 200 zł', description: 'Jednostronicowa strona do prezentacji produktu lub usługi. Start w 1–2 tygodnie, formularz i podstawowe SEO.', features: ['Responsywny design', 'Formularz kontaktowy', 'Optymalizacja prędkości', 'Podstawowe SEO', 'Integracja z Google Analytics'], forWhom: 'Startupy, biznes lokalny, promocja usług' },
+          { name: 'BUSINESS', price: '$500–800 · ok. 2 000–3 200 zł', popular: true, description: 'Wielostronicowa strona korporacyjna z rozszerzonym funkcjonalnością. Pełna obecność online Twojego biznesu.', features: ['Do 10 stron', 'CMS do zarządzania treścią', 'Zaawansowane SEO', 'Integracja z social media', 'Formularze i kalkulatory', 'Wielojęzyczność'], forWhom: 'Średni biznes, agencje, firmy z szerokim asortymentem' },
+          { name: 'E-COMMERCE', price: 'od $400 · ok. 1 600 zł+', description: 'Pełnoprawny sklep internetowy z systemem płatności, katalogiem produktów i kontem osobistym.', features: ['Katalog produktów z filtrami', 'Koszyk i realizacja zamówienia', 'Integracja systemów płatności', 'Konto osobiste', 'System rabatów i kodów promocyjnych', 'Panel administracyjny'], forWhom: 'Sklepy online, projekty e-commerce, sprzedaż detaliczna' }
         ]
       },
       pricingParsers: {
@@ -2450,9 +2450,9 @@ export const translations = {
         contactLink: 'Skontaktuj się z nami',
         contactSuffix: 'do omówienia',
         plans: [
-          { name: 'LOGO', price: '150-300', description: 'Logo i podstawowa identyfikacja: znak główny, kolory, font. Pliki do druku i web.', features: ['Logo (2–3 warianty)', 'Paleta kolorów', 'Rekomendacje fontów', 'Pliki PNG, SVG, PDF'], forWhom: 'Startupy, freelancerzy, biznes lokalny' },
-          { name: 'BRAND', price: '300-600', popular: true, description: 'Pełna identyfikacja wizualna: logo, wizytówki, papier firmowy, social media. Księga znaku lub styl guide.', features: ['Wszystko z LOGO', 'Wizytówka, papier firmowy, koperta', 'Opackowanie social media', 'Księga znaku / styl guide'], forWhom: 'Średni biznes, marki, agencje' },
-          { name: 'UI/UX', price: '500+', description: 'Design interfejsów: prototypy w Figma, makety strony lub aplikacji, responsywność, przekazanie do rozwoju.', features: ['Prototypy w Figma', 'Makety kluczowych ekranów', 'Responsywność (desktop + mobile)', 'Specyfikacja dla deweloperów'], forWhom: 'Startupy z produktem, strony i aplikacje pod klucz' }
+          { name: 'LOGO', price: '$150–300 · ok. 600–1 200 zł', description: 'Logo i podstawowa identyfikacja: znak główny, kolory, font. Pliki do druku i web.', features: ['Logo (2–3 warianty)', 'Paleta kolorów', 'Rekomendacje fontów', 'Pliki PNG, SVG, PDF'], forWhom: 'Startupy, freelancerzy, biznes lokalny' },
+          { name: 'BRAND', price: '$300–600 · ok. 1 200–2 400 zł', popular: true, description: 'Pełna identyfikacja wizualna: logo, wizytówki, papier firmowy, social media. Księga znaku lub styl guide.', features: ['Wszystko z LOGO', 'Wizytówka, papier firmowy, koperta', 'Opackowanie social media', 'Księga znaku / styl guide'], forWhom: 'Średni biznes, marki, agencje' },
+          { name: 'UI/UX', price: 'od $500 · ok. 2 000 zł+', description: 'Design interfejsów: prototypy w Figma, makety strony lub aplikacji, responsywność, przekazanie do rozwoju.', features: ['Prototypy w Figma', 'Makety kluczowych ekranów', 'Responsywność (desktop + mobile)', 'Specyfikacja dla deweloperów'], forWhom: 'Startupy z produktem, strony i aplikacje pod klucz' }
         ]
       },
       pricingApps: {
@@ -2489,7 +2489,7 @@ export const translations = {
       },
       pricingCrm: {
         categoryLabel: 'Customowe CRM',
-        title: 'Taryfy customowych CRM pod firmę',
+        title: 'Plany cenowe na customowe CRM',
         subtitle: 'Wycena od zakresu customowych modułów, ról i integracji według Twojego TZ',
         popularBadge: 'POPULAR',
         featuresLabel: 'Co zawiera',
@@ -2896,7 +2896,7 @@ export const translations = {
       },
       whyChoose: 'Почему выбирают нас?',
       advantages: {
-        experience: 'Опыт: более 2 лет работы и десятки успешных проектов.',
+        experience: 'Опыт: более 4 лет работы и 200+ реализованных проектов.',
         designer: 'В команде есть UI/UX дизайнер: логотипы, фирменный стиль, дизайн сайтов и мобильных приложений.',
         crm: 'Умение работать с CRM системами, Google сервисами для документирования, другими сервисами которые имеют API.',
         stores: 'Создаем различные интернет магазины для увеличения продаж.',
@@ -3373,7 +3373,7 @@ export const translations = {
       },
       pricingCrm: {
         categoryLabel: 'Кастомные CRM',
-        title: 'Тарифы на кастомные CRM под компанию',
+        title: 'Тарифные планы на кастомные CRM',
         subtitle: 'Оценка от объёма кастомных модулей, ролей и интеграций по вашему ТЗ',
         popularBadge: 'POPULAR',
         featuresLabel: 'Что входит',

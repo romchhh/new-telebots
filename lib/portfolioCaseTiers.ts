@@ -5,6 +5,7 @@
 
 /** Активні кейси з картками на хабі — окремі URL /portfolio/[slug]. */
 export const LIVE_CASE_IDS = [
+  'flavus-capital',
   'flix-market',
   'emaro-autocare',
   'royal-glow',

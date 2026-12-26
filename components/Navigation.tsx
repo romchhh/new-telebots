@@ -147,6 +147,18 @@ export default function Navigation({
                 currentLang={currentLanguage}
               />
             ) : null}
+            {onConsultClick ? (
+              <button
+                type="button"
+                className="header-consult"
+                onClick={() => {
+                  closeSiteMenu();
+                  onConsultClick();
+                }}
+              >
+                {t.nav.consultation}
+              </button>
+            ) : null}
             <button
               aria-controls="site-navigation"
               aria-expanded="false"
@@ -180,6 +192,7 @@ export default function Navigation({
           {onConsultClick ? (
             <button
               type="button"
+              className="nav-consult"
               style={{ ['--menu-index' as string]: nav.length }}
               onClick={() => {
                 closeSiteMenu();

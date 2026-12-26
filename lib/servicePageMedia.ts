@@ -30,13 +30,13 @@ export const SERVICE_PAGE_MEDIA: Record<ServiceId, ServicePageMedia> = {
     wide: '/other/workspace-laptop-phone.jpg',
   },
   design: {
-    feature: '/other/workspace-laptop-code.jpg',
+    feature: '/portfolio/portfolio-emaro-autocare.jpg',
     strip: [
-      '/services/services-design.jpg',
-      '/other/workspace-laptop-rocks-cinematic.jpg',
-      '/other/portfolio-hero.jpg',
+      '/portfolio/portfolio-royal-glow.jpg',
+      '/portfolio/portfolio-zavadska.jpg',
+      '/portfolio/portfolio-dente.jpg',
     ],
-    wide: '/other/about-hero.png',
+    wide: '/portfolio/portfolio-royal-glow.jpg',
   },
   apps: {
     feature: '/other/workspace-laptop-code.jpg',

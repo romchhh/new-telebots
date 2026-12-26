@@ -1,26 +1,33 @@
-import type { ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import Breadcrumbs from '@/components/Breadcrumbs';
 import ContactFormSection from '@/components/ContactFormSection';
+import FaqAccordion from '@/components/FaqAccordion';
+import FullBleedHeroImage from '@/components/FullBleedHeroImage';
 import OrderCtaPill from '@/components/OrderCtaPill';
+import PricingTable from '@/components/PricingTable';
+import ServiceHomeCard from '@/components/ServiceHomeCard';
+import ServiceSplitSection from '@/components/ServiceSplitSection';
+import SiteCtaBand from '@/components/SiteCtaBand';
 import StructuredData from '@/components/StructuredData';
 import { translations, type Language } from '@/components/translations';
-import { pricingPageCopy } from '@/lib/pricingPageCopy';
-import { siteUrl } from '@/lib/site';
-import PricingTable from '@/components/PricingTable';
-import SiteCtaBand from '@/components/SiteCtaBand';
-import FaqAccordion from '@/components/FaqAccordion';
 import { getPricingKey } from '@/app/[lang]/services/[serviceId]/metadata';
 import type { ServiceId } from '@/app/[lang]/services/[serviceId]/metadata';
-import { SITE_PX, SITE_INNER } from '@/lib/siteLayout';
 import { BREADCRUMB_HOME } from '@/lib/breadcrumbLabels';
+import { pricingPageCopy } from '@/lib/pricingPageCopy';
 import {
   PRICING_GALLERY_IMAGES,
   PRICING_HERO_IMAGE,
   PRICING_SECTION_IMAGES,
 } from '@/lib/pricingPageMedia';
+import { siteUrl } from '@/lib/site';
+import { SITE_INNER_WIDE, SITE_PX } from '@/lib/siteLayout';
+import { BTN_OUTLINE, RADIUS_PILL, RADIUS_SHELL, SITE_SECTION_Y } from '@/lib/siteUi';
 
 const display = { fontFamily: 'var(--font-display)' };
+const sans = { fontFamily: 'var(--font-sans)' };
+const montserrat = { fontFamily: 'var(--font-montserrat)' };
+const cardGrid = 'grid w-full min-w-0 grid-cols-2 gap-3 sm:gap-5 lg:gap-6';
 
 function PricingImage({
   src,
@@ -38,7 +45,7 @@ function PricingImage({
   sizes?: string;
 }) {
   return (
-    <div className={`relative overflow-hidden rounded-2xl bg-zinc-100 ${aspectClass} ${className}`}>
+    <div className={`relative overflow-hidden ${RADIUS_SHELL} bg-neutral-100 ${aspectClass} ${className}`}>
       <Image
         src={src}
         alt={alt}
@@ -49,49 +56,6 @@ function PricingImage({
         sizes={sizes}
         quality={85}
       />
-    </div>
-  );
-}
-
-function CtaCluster({
-  lang,
-  p,
-  className = '',
-}: {
-  lang: Language;
-  p: (typeof pricingPageCopy)['uk'];
-  className?: string;
-}) {
-  return (
-    <div className={`flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 ${className}`}>
-      <Link
-        href={`/${lang}/services`}
-        className="inline-flex items-center justify-center px-6 py-3.5 rounded-full border-2 border-black text-black font-bold uppercase text-sm tracking-wide hover:bg-black hover:text-white transition-colors text-center"
-      >
-        {p.linkAllServices}
-      </Link>
-      <OrderCtaPill
-        size="sm"
-        variant="brand"
-        label={p.btnConsult}
-        elevated
-        className="w-full sm:w-auto sm:min-w-[14rem]"
-      />
-    </div>
-  );
-}
-
-function SeoBlock({
-  title,
-  children,
-}: {
-  title: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className="mb-14 md:mb-16">
-      <h2 className="text-xl md:text-2xl font-black text-black tracking-tight mb-5">{title}</h2>
-      {children}
     </div>
   );
 }
@@ -120,228 +84,314 @@ export default function PricingPageClient({ lang }: { lang: Language }) {
         serviceUrl={`${siteUrl}/${lang}/pricing`}
       />
       <main id="main-content">
-          <section className={`relative overflow-hidden border-b border-gray-100 bg-white pt-24 md:pt-28 ${SITE_PX}`}>
-            <div
-              className="pointer-events-none absolute inset-0 z-0"
-              style={{
-                backgroundImage: `
-                  linear-gradient(90deg, rgba(0,0,0,0.055) 1px, transparent 1px),
-                  linear-gradient(rgba(0,0,0,0.055) 1px, transparent 1px)
-                `,
-                backgroundSize: '52px 52px',
-              }}
-              aria-hidden
-            />
-            <div
-              className="pointer-events-none absolute -right-24 top-1/4 z-0 h-[min(60vw,420px)] w-[min(60vw,420px)] rounded-full bg-[radial-gradient(circle,rgba(244,114,182,0.12)_0%,transparent_70%)] blur-3xl"
-              aria-hidden
-            />
-            <article className={`relative z-10 ${SITE_INNER} pb-12 md:pb-16`}>
-              <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
-                <div>
-                  <h1
-                    className="mb-6 text-4xl font-black leading-tight text-black lg:text-5xl xl:text-6xl"
-                    style={display}
-                  >
-                    {p.h1}
-                  </h1>
-                  <p className="mb-8 max-w-3xl text-xl font-semibold leading-snug text-gray-800 md:text-2xl">
-                    {p.subtitle}
-                  </p>
-                  <CtaCluster lang={lang} p={p} />
-                </div>
-                <PricingImage src={PRICING_HERO_IMAGE} alt={p.h1} priority aspectClass="aspect-[4/3] lg:aspect-[5/4]" />
+        <section className="relative min-h-[100svh] overflow-hidden rounded-b-[28px] bg-black">
+          <FullBleedHeroImage src={PRICING_HERO_IMAGE} alt={p.h1} />
+          <div className="absolute inset-0 z-10 bg-black/35" aria-hidden />
+          <div
+            className="absolute inset-0 z-10 bg-gradient-to-t from-black/92 via-black/50 to-black/10"
+            aria-hidden
+          />
+          <div
+            className="absolute inset-0 z-10 bg-gradient-to-r from-black/55 via-black/20 to-transparent md:from-black/50"
+            aria-hidden
+          />
+          <div
+            className="pointer-events-none absolute inset-0 z-[15]"
+            style={{
+              backgroundImage: `
+                linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px),
+                linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px)
+              `,
+              backgroundSize: '48px 48px',
+            }}
+            aria-hidden
+          />
+
+          <div
+            className={`relative z-20 grid min-h-[100svh] w-full pb-8 pt-20 sm:pb-10 sm:pt-24 lg:pt-28 ${SITE_PX}`}
+            style={{ gridTemplateRows: '1fr auto' }}
+          >
+            <div className="flex min-h-0 flex-col justify-center">
+              <div className="min-h-0 w-full max-w-[min(100%,56rem)]">
+                <h1
+                  className="font-black uppercase leading-[0.92] tracking-[-0.02em] text-white text-[clamp(1.85rem,7.4vw,2.65rem)] sm:text-[clamp(2.25rem,5.6vw,3.35rem)] md:text-5xl lg:text-6xl xl:text-[4.5rem] xl:leading-[0.9]"
+                  style={montserrat}
+                >
+                  {p.h1}
+                </h1>
+                <p
+                  className="mt-4 max-w-3xl text-sm leading-relaxed text-white/85 sm:mt-5 sm:text-base md:mt-6 md:text-lg lg:text-xl"
+                  style={montserrat}
+                >
+                  {p.subtitle}
+                </p>
               </div>
-            </article>
-          </section>
+            </div>
 
-          <section className={`pb-16 md:pb-24 bg-white ${SITE_PX}`}>
-            <article className={SITE_INNER}>
-              <p className="text-lg text-gray-800 leading-relaxed font-semibold mb-6">{p.intro}</p>
-              <p className="text-lg text-gray-700 leading-relaxed mb-10">{p.introSecondary}</p>
+            <div className="flex w-full min-w-0 flex-col gap-3 sm:flex-row sm:items-end sm:justify-end sm:gap-4">
+              <Link
+                href={`/${lang}/services`}
+                className={`group inline-flex min-h-[3.25rem] items-center justify-between gap-3 ${RADIUS_PILL} border border-white/75 bg-transparent py-2 pl-5 pr-1.5 text-white transition-colors hover:bg-white/10 sm:min-w-[14rem]`}
+                style={sans}
+              >
+                <span className="text-sm font-bold sm:text-base">{p.linkAllServices}</span>
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white text-white sm:h-11 sm:w-11">
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </Link>
+              <OrderCtaPill size="hero" label={p.btnConsult} className="w-full max-w-full sm:w-auto" />
+            </div>
+          </div>
+        </section>
 
-              <div className="mb-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
-                {PRICING_GALLERY_IMAGES.map((src, index) => {
-                  const section = p.sections[index];
-                  const label = section
-                    ? t.services[getPricingKey(section.id as ServiceId)].categoryLabel
-                    : p.h1;
-                  return (
-                    <PricingImage
-                      key={src}
+        <section className={`bg-white pt-8 ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <Breadcrumbs
+              variant="inline"
+              items={[
+                { name: BREADCRUMB_HOME[lang], href: `/${lang}` },
+                { name: t.footer.pricing },
+              ]}
+            />
+          </div>
+        </section>
+
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <h2
+              className="mb-8 max-w-xl text-balance text-[clamp(2rem,5vw,3.5rem)] font-black leading-[1.02] tracking-tight text-neutral-900 sm:mb-10 lg:mb-12"
+              style={display}
+            >
+              {t.footer.pricing}
+            </h2>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-4 md:gap-5">
+              {PRICING_GALLERY_IMAGES.slice(0, 3).map((src, index) => {
+                const section = p.sections[index];
+                const label = section
+                  ? t.services[getPricingKey(section.id as ServiceId)].categoryLabel
+                  : p.h1;
+                return (
+                  <a
+                    key={src}
+                    href={section ? `#${section.id}` : undefined}
+                    className={`group relative block aspect-[4/3] overflow-hidden ${RADIUS_SHELL} bg-neutral-100 ${
+                      index === 1 ? 'sm:translate-y-3 md:translate-y-4' : ''
+                    }`}
+                  >
+                    <Image
                       src={src}
                       alt={label}
-                      aspectClass="aspect-[16/10]"
+                      fill
+                      className="object-cover transition duration-500 group-hover:scale-[1.03]"
                       sizes="(max-width: 640px) 100vw, 33vw"
+                      quality={85}
                     />
-                  );
-                })}
-              </div>
-
-              <p className="text-base text-gray-700 leading-relaxed mb-14 border-l-4 border-brand pl-6 py-2">
-                {p.paymentAndEstimate}
-              </p>
-
-              <SeoBlock title={p.factorsTitle}>
-                <ul className="list-disc pl-6 space-y-3 text-gray-800 leading-relaxed mb-6">
-                  {p.factorsItems.map((item, i) => (
-                    <li key={i}>{item}</li>
-                  ))}
-                </ul>
-                <p className="text-gray-700 leading-relaxed">{p.factorsClosing}</p>
-              </SeoBlock>
-
-              <SeoBlock title={p.timelineTitle}>
-                {p.timelineParagraphs.map((para, i) => (
-                  <p key={i} className="text-gray-700 leading-relaxed mb-4 last:mb-0">
-                    {para}
-                  </p>
-                ))}
-              </SeoBlock>
-
-              <SeoBlock title={p.supportTitle}>
-                {p.supportParagraphs.map((para, i) => (
-                  <p key={i} className="text-gray-700 leading-relaxed mb-4 last:mb-0">
-                    {para}
-                  </p>
-                ))}
-              </SeoBlock>
-
-              <SeoBlock title={p.techStackTitle}>
-                {p.techStackParagraphs.map((para, i) => (
-                  <p key={i} className="text-gray-700 leading-relaxed mb-4 last:mb-0">
-                    {para}
-                  </p>
-                ))}
-              </SeoBlock>
-
-              <div className="mb-14 md:mb-16 rounded-2xl border border-gray-200 bg-gray-50 p-6 md:p-8 lg:p-10">
-                <h2 className="text-2xl md:text-3xl font-black text-black tracking-tight mb-4">{p.plansBlockTitle}</h2>
-                <p className="text-lg text-gray-800 leading-relaxed mb-6 max-w-3xl">{p.plansBlockIntro}</p>
-                <ul className="list-disc pl-6 space-y-2.5 text-gray-700 leading-relaxed">
-                  {p.plansBlockItems.map((item, i) => (
-                    <li key={i}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-
-              {p.sections.map((section, sectionIndex) => {
-                const pricingData = t.services[getPricingKey(section.id as ServiceId)];
-                const media = PRICING_SECTION_IMAGES[section.id];
-                const imageLeft = sectionIndex % 2 === 0;
-                return (
-                  <section
-                    key={section.id}
-                    id={section.id}
-                    className="mb-16 md:mb-24 pb-16 border-b border-gray-200 last:border-b-0"
-                  >
-                    <div
-                      className={`mb-10 grid items-start gap-8 lg:grid-cols-2 lg:gap-12 ${
-                        imageLeft ? '' : 'lg:[&>*:first-child]:order-2 lg:[&>*:last-child]:order-1'
-                      }`}
+                    <span
+                      className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-5 pb-4 pt-10 text-sm font-semibold text-white sm:text-base"
+                      style={sans}
                     >
-                      <PricingImage
-                        src={media.primary}
-                        alt={pricingData.categoryLabel}
-                        aspectClass="aspect-[4/3] lg:aspect-[5/4]"
-                      />
-                      <div>
-                        <h2 className="mb-4 text-2xl font-black tracking-tight text-black md:text-3xl" style={display}>
-                          {pricingData.categoryLabel}
-                        </h2>
-                        <p className="text-lg font-medium leading-relaxed text-gray-800">{section.plansNote}</p>
-                      </div>
-                    </div>
-                    <PricingTable
-                      pricing={pricingData}
-                      lang={lang}
-                      embedded
-                      hideCategoryLabel
-                    />
-                    <div className="mt-10 md:mt-12">
-                      <ul className="list-disc pl-6 space-y-2 text-gray-800 mb-8 font-medium">
-                        {section.bullets.map((item, i) => (
-                          <li key={i}>{item}</li>
-                        ))}
-                      </ul>
-                      <PricingImage
-                        src={media.secondary}
-                        alt={pricingData.categoryLabel}
-                        aspectClass="aspect-[21/9] md:aspect-[2.4/1]"
-                        sizes="100vw"
-                        className="mb-8"
-                      />
-                      {section.paragraphs.map((para, i) => (
-                        <p key={i} className="text-gray-700 leading-relaxed mb-4 last:mb-0">
-                          {para}
-                        </p>
-                      ))}
-                    </div>
-                    <div className="mt-10 flex flex-col sm:flex-row flex-wrap gap-3">
-                      <Link
-                        href={`/${lang}/services/${section.id}`}
-                        className="inline-flex items-center justify-center px-5 py-3 rounded-full border-2 border-brand text-brand font-bold text-sm uppercase tracking-wide hover:bg-brand hover:text-neutral-900 transition-colors"
-                      >
-                        {p.btnServicePage}
-                      </Link>
-                      <OrderCtaPill
-                        size="sm"
-                        variant="brand"
-                        label={p.btnConsult}
-                        elevated
-                        className="w-full sm:w-auto sm:min-w-[12rem]"
-                      />
-                    </div>
-                  </section>
+                      {label}
+                    </span>
+                  </a>
                 );
               })}
+            </div>
 
-              <p className="text-gray-700 leading-relaxed text-lg mb-8">{p.closingSeo}</p>
+            <div className="mt-12 max-w-3xl space-y-5 sm:mt-16">
+              <p className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {p.intro}
+              </p>
+              <p className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {p.introSecondary}
+              </p>
+              <p className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {p.paymentAndEstimate}
+              </p>
+            </div>
+          </div>
+        </section>
 
-              <nav
-                aria-label={p.resourceLinksTitle}
-                className="my-10 rounded-2xl border border-gray-200 bg-gray-50 p-6 md:p-8"
-              >
-                <h2 className="text-xl font-black text-black mb-4">{p.resourceLinksTitle}</h2>
-                <ul className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4">
-                  {p.resourceLinks.map((link) => (
-                    <li key={link.href}>
-                      <Link
-                        href={link.href}
-                        className="inline-flex items-center text-sm font-semibold text-black underline-offset-4 hover:underline"
-                      >
-                        {link.label}
+        <ServiceSplitSection title={p.factorsTitle}>
+          <div className={cardGrid}>
+            {p.factorsItems.map((item, i) => (
+              <ServiceHomeCard key={item} number={i + 1} body={item} />
+            ))}
+          </div>
+          <p className="mt-6 text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+            {p.factorsClosing}
+          </p>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={p.timelineTitle}>
+          <div className="space-y-5">
+            {p.timelineParagraphs.map((para) => (
+              <p key={para} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {para}
+              </p>
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={p.supportTitle}>
+          <div className="space-y-5">
+            {p.supportParagraphs.map((para) => (
+              <p key={para} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {para}
+              </p>
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={p.techStackTitle}>
+          <div className="space-y-5">
+            {p.techStackParagraphs.map((para) => (
+              <p key={para} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                {para}
+              </p>
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={p.plansBlockTitle}>
+          <p className="mb-6 text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+            {p.plansBlockIntro}
+          </p>
+          <div className={cardGrid}>
+            {p.plansBlockItems.map((item, i) => (
+              <ServiceHomeCard key={item} number={i + 1} body={item} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        {p.sections.map((section, sectionIndex) => {
+          const pricingData = t.services[getPricingKey(section.id as ServiceId)];
+          const media = PRICING_SECTION_IMAGES[section.id];
+          const imageLeft = sectionIndex % 2 === 0;
+          return (
+            <section key={section.id} id={section.id} className={`scroll-mt-24 bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+              <div className={SITE_INNER_WIDE}>
+                <div
+                  className={`mb-8 grid items-start gap-8 lg:grid-cols-2 lg:gap-12 ${
+                    imageLeft ? '' : 'lg:[&>*:first-child]:order-2 lg:[&>*:last-child]:order-1'
+                  }`}
+                >
+                  <PricingImage
+                    src={media.primary}
+                    alt={pricingData.categoryLabel}
+                    aspectClass="aspect-[5/4]"
+                  />
+                  <div>
+                    <h2
+                      className="text-[clamp(2rem,5vw,3.5rem)] font-black leading-[1.05] tracking-tight text-neutral-900"
+                      style={display}
+                    >
+                      {pricingData.categoryLabel}
+                    </h2>
+                    <p className="mt-4 text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                      {section.plansNote}
+                    </p>
+                    <div className="mt-6">
+                      <Link href={`/${lang}/services/${section.id}`} className={BTN_OUTLINE}>
+                        {p.btnServicePage}
                       </Link>
-                    </li>
+                    </div>
+                  </div>
+                </div>
+
+                <PricingTable pricing={pricingData} lang={lang} embedded hideCategoryLabel homeStyle />
+
+                <div className={`mt-8 ${cardGrid}`}>
+                  {section.bullets.map((item, i) => (
+                    <ServiceHomeCard key={item} number={i + 1} body={item} />
                   ))}
-                </ul>
-              </nav>
+                </div>
 
-              <p className="text-sm text-gray-500 leading-relaxed border-t border-gray-200 pt-8">{p.disclaimer}</p>
-            </article>
-          </section>
+                <PricingImage
+                  src={media.secondary}
+                  alt={pricingData.categoryLabel}
+                  aspectClass="aspect-[21/9] md:aspect-[2.4/1]"
+                  sizes="100vw"
+                  className="mt-8"
+                />
 
-          <FaqAccordion title={p.faqTitle} items={p.faqItems} sectionClassName={SITE_PX} />
+                <div className="mt-8 max-w-3xl space-y-4">
+                  {section.paragraphs.map((para) => (
+                    <p key={para} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+                      {para}
+                    </p>
+                  ))}
+                </div>
 
-          <SiteCtaBand
-            title={t.about.homeCta.title}
-            text={t.about.homeCta.text}
-            contactLabel={t.about.homeCta.contactLabel}
-            pricingLabel={p.linkAllServices}
-            portfolioLabel={t.about.homeCta.portfolioLabel}
-            pricingHref={`/${lang}/services`}
-            portfolioHref={`/${lang}/portfolio`}
-            className="pt-10 md:pt-12"
-          />
+                <div className="mt-8">
+                  <OrderCtaPill
+                    size="sm"
+                    label={p.btnConsult}
+                    elevated
+                    className="w-full sm:w-auto sm:min-w-[12rem]"
+                  />
+                </div>
+              </div>
+            </section>
+          );
+        })}
 
-          <ContactFormSection
-            t={t}
-            lang={lang}
-            serviceName={p.metaTitle}
-            id="pricing-contact"
-            className="border-t border-gray-100 bg-white"
-          />
-        </main>
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <p className="max-w-3xl text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+              {p.closingSeo}
+            </p>
+
+            <nav aria-label={p.resourceLinksTitle} className="mt-10">
+              <h2
+                className="mb-5 text-[clamp(1.5rem,3.2vw,2.15rem)] font-black leading-[1.08] tracking-tight text-neutral-900"
+                style={display}
+              >
+                {p.resourceLinksTitle}
+              </h2>
+              <ul className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-3">
+                {p.resourceLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className={`${RADIUS_PILL} inline-flex border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <p className="mt-10 text-sm leading-relaxed text-neutral-400" style={sans}>
+              {p.disclaimer}
+            </p>
+          </div>
+        </section>
+
+        <FaqAccordion title={p.faqTitle} items={p.faqItems} sectionClassName={SITE_PX} />
+
+        <SiteCtaBand
+          title={t.about.homeCta.title}
+          text={t.about.homeCta.text}
+          contactLabel={t.about.homeCta.contactLabel}
+          pricingLabel={p.linkAllServices}
+          portfolioLabel={t.about.homeCta.portfolioLabel}
+          pricingHref={`/${lang}/services`}
+          portfolioHref={`/${lang}/portfolio`}
+          className="pt-10 md:pt-12"
+        />
+
+        <ContactFormSection
+          t={t}
+          lang={lang}
+          serviceName={p.metaTitle}
+          id="pricing-contact"
+          className="bg-white"
+        />
+      </main>
     </>
   );
 }

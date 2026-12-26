@@ -818,6 +818,7 @@ const vevyne: CaseStudyDefinition = {
 const flixMarketWeb: CaseStudyDefinition = {
   id: 'flix-market',
   liveUrl: 'https://flix-market.com/',
+  siblingCaseId: 'flixmarket',
   mainImage: '/portfolio/portfolio-flix-market.jpg',
   portfolioCategory: 'websites',
   copy: withRelated({

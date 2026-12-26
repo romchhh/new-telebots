@@ -26,6 +26,12 @@ export type CaseStudyCopy = {
   relatedTitle: string;
   relatedCta: string;
   stats: CaseStudyStat[];
+  technologies?: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    items: string[];
+  };
 };
 
 export type CaseStudyDefinition = {
@@ -33,6 +39,8 @@ export type CaseStudyDefinition = {
   liveUrl?: string;
   mainImage: string;
   portfolioCategory: 'chatbots' | 'websites';
+  /** Посилання на пов’язаний продукт (наприклад бот ↔ сайт того ж бренду). */
+  siblingCaseId?: string;
   copy: Record<Language, CaseStudyCopy>;
 };
 
@@ -1062,6 +1070,7 @@ const applum: CaseStudyDefinition = {
 const flixmarket: CaseStudyDefinition = {
   id: 'flixmarket',
   liveUrl: 'https://t.me/FlixMarketBot',
+  siblingCaseId: 'flix-market',
   mainImage: '/portfolio/portfolio-flixmarket.jpg',
   portfolioCategory: 'chatbots',
   copy: withRelated({
@@ -1070,7 +1079,7 @@ const flixmarket: CaseStudyDefinition = {
       seoTitle: 'Кейс Flix Market: бот для продажу підписок',
       heroTitle: 'Flix Market — бот для оформлення підписок на сервіси',
       heroLead:
-        'Онлайн-магазин у Telegram, де можна купити підписки на кіно, музику, VPN та інші сервіси швидко, просто й вигідно. Кілька натискань у боті — і замовлення оформлене з оплатою через Monobank.',
+        'Flix Market Bot — окремий продукт від сайту flix-market.com. У Telegram клієнт обирає підписку на кіно, музику, VPN чи інший сервіс, оплачує через Monobank і отримує оформлене замовлення без дзвінка менеджеру. Каталог, кошик сценарію й адмінка товарів живуть у боті.',
       visitSite: 'Відкрити бота',
       stats: [
         { value: '1', label: 'оплата через Monobank' },
@@ -1082,13 +1091,13 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ CHALLENGE',
         title: 'Завдання проєкту Flix Market',
         lead:
-          'Продаж підписок на цифрові сервіси потребував швидкого сценарію всередині Telegram: каталог, оплата й підтримка без зайвих кроків і ручної видачі.',
+          'Flix Market продає цифрові підписки людям, які вже сидять у Telegram. Потрібен був короткий шлях: побачити сервіс, ціну й строк, оплатити й не чекати, поки менеджер вручну видасть доступ. Сайт з’явився пізніше як окремий каталог — бот лишився каналом для тих, хто купує в месенджері.',
         items: [
           'Клієнт мав оформити підписку кількома натисканнями в боті',
-          'Потрібен каталог популярних сервісів із вигідними тарифами',
+          'Потрібен каталог популярних сервісів із тарифами',
           'Оплата мала йти через Monobank',
           'Команді потрібна адмін-панель для товарів і замовлень',
-          'Підключення й підтримка мали бути оперативними на всіх етапах',
+          'Підключення й підтримка мали бути оперативними після оплати',
           'Процес не мав залежати від ручної видачі доступу менеджером',
         ],
       },
@@ -1096,13 +1105,13 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ SOLUTION',
         title: 'Розробка рішення для Flix Market',
         lead:
-          'Зібрали бота-магазин підписок: від вибору сервісу до оплати й керування замовленнями в адмінці.',
+          'Зібрали бота-магазин: каталог сервісів, оформлення в чаті, рахунок Monobank і адмінка замовлень. Сайт flix-market.com закриває інший сценарій — каталог і кабінет у браузері — і не замінює бота.',
         items: [
           'Каталог підписок: кіно, музика, VPN та інші сервіси',
           'Повний сценарій оформлення прямо в Telegram',
           'Оплата через Monobank',
-          'Адмін-панель для управління товарами та замовленнями',
-          'Оперативне підключення після оплати',
+          'Адмін-панель для товарів і замовлень',
+          'Підключення після оплати без ручної видачі менеджером',
           'Підтримка клієнта на всіх етапах сценарію',
         ],
       },
@@ -1110,7 +1119,19 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ OUTCOME',
         title: 'Результат',
         text:
-          'Зручний канал продажів підписок у Telegram: швидке оформлення, Monobank, адмінка для команди й сервіс, який працює без зайвої ручної рутини.',
+          'Flix Market Bot став каналом продажів підписок у Telegram: оформлення без менеджера, Monobank і адмінка для команди. Клієнт проходить каталог у чаті, а команда бачить замовлення в панелі. Веб-каталог того ж бренду описаний в окремому кейсі сайту flix-market.com — це інший продукт, зі своїм кабінетом у браузері. Скріншот бота є на цій сторінці; живий бот відкривається кнопкою.',
+      },
+      technologies: {
+        eyebrow: '/ STACK',
+        title: 'Технології бота Flix Market',
+        lead: 'Стек під продаж підписок у месенджері, окремо від сайту-каталогу.',
+        items: [
+          'Telegram Bot API — каталог, оформлення, статуси',
+          'Monobank — оплата замовлення',
+          'Адмін-панель товарів і замовлень',
+          'Автоматична видача доступу після оплати',
+          'Окремий від сайту flix-market.com канал продажів у месенджері',
+        ],
       },
     },
     en: {
@@ -1118,7 +1139,7 @@ const flixmarket: CaseStudyDefinition = {
       seoTitle: 'Flix Market case: Telegram bot for subscriptions',
       heroTitle: 'Flix Market — bot for digital subscription checkout',
       heroLead:
-        'A Telegram store where people buy movie, music, VPN and other subscriptions quickly and at better rates. A few taps in the bot — and checkout completes with Monobank payment.',
+        'Flix Market Bot is a separate product from the flix-market.com website. In Telegram the customer picks a movie, music, VPN or other subscription, pays with Monobank and gets the order without calling a manager. Catalog, checkout flow and product admin live in the bot.',
       visitSite: 'Open bot',
       stats: [
         { value: '1', label: 'Monobank payments' },
@@ -1130,13 +1151,13 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ CHALLENGE',
         title: 'Project challenge: Flix Market',
         lead:
-          'Selling digital subscriptions needed a fast path inside Telegram: catalog, payment and support without extra steps or manual fulfillment.',
+          'Flix Market sells digital subscriptions to people already in Telegram. The path had to stay short: see the service, price and term, pay, and not wait for a manager to issue access by hand. The website came later as a separate catalog — the bot stayed the messenger channel.',
         items: [
           'Clients had to subscribe in a few taps inside the bot',
-          'A catalog of popular services with better rates was required',
+          'A catalog of popular services with rates was required',
           'Payments had to run through Monobank',
           'The team needed an admin for products and orders',
-          'Activation and support had to stay fast at every step',
+          'Activation and support had to stay fast after payment',
           'Fulfillment could not depend on a manager issuing access by hand',
         ],
       },
@@ -1144,7 +1165,7 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ SOLUTION',
         title: 'Solution built for Flix Market',
         lead:
-          'We built a subscription store bot: from picking a service to payment and order management in the admin panel.',
+          'We built a store bot: service catalog, in-chat checkout, Monobank invoice and order admin. The flix-market.com site covers a different flow — catalog and cabinet in the browser — and does not replace the bot.',
         items: [
           'Subscription catalog: movies, music, VPN and more',
           'Full checkout flow inside Telegram',
@@ -1158,7 +1179,18 @@ const flixmarket: CaseStudyDefinition = {
         eyebrow: '/ OUTCOME',
         title: 'Result',
         text:
-          'A clean subscription sales channel in Telegram: fast checkout, Monobank, an admin for the team, and a service that runs without unnecessary manual routine.',
+          'Flix Market Bot became the Telegram sales channel for subscriptions: checkout without a manager, Monobank, and an admin for the team. The brand’s web catalog is documented in a separate website case — the products are not merged.',
+      },
+      technologies: {
+        eyebrow: '/ STACK',
+        title: 'Flix Market bot technologies',
+        lead: 'Stack for selling subscriptions in the messenger, separate from the catalog website.',
+        items: [
+          'Telegram Bot API — catalog, checkout, statuses',
+          'Monobank — order payment',
+          'Admin panel for products and orders',
+          'Access delivery after payment',
+        ],
       },
     },
     pl: {
@@ -1666,6 +1698,7 @@ import { MORE_CASE_STUDIES } from '@/lib/caseStudiesMore';
 import { BATCH3_CASE_STUDIES } from '@/lib/caseStudiesBatch3';
 import { BATCH4_CASE_STUDIES } from '@/lib/caseStudiesBatch4';
 import { CRM_CASE_STUDIES } from '@/lib/caseStudiesCrm';
+import { FLAVUS_CASE_STUDIES } from '@/lib/caseStudiesFlavus';
 
 const STUDIES: Record<string, CaseStudyDefinition> = {
   [tradeground.id]: tradeground,
@@ -1680,6 +1713,7 @@ const STUDIES: Record<string, CaseStudyDefinition> = {
   ...BATCH3_CASE_STUDIES,
   ...BATCH4_CASE_STUDIES,
   ...CRM_CASE_STUDIES,
+  ...FLAVUS_CASE_STUDIES,
 };
 
 export function getCaseStudy(caseId: string): CaseStudyDefinition | undefined {

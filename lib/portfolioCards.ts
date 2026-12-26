@@ -51,6 +51,27 @@ const t = (
 /** Активні картки хабу /portfolio — порядок відображення. */
 export const PORTFOLIO_CARDS: PortfolioCard[] = [
   {
+    id: 'flavus-capital',
+    image: '/portfolio/portfolio-flavus-capital.jpg',
+    category: 'websites',
+    liveUrl: 'https://flavus-capital-site.vercel.app/',
+    copy: t(
+      'FLAVUS CAPITAL',
+      'Сайт агенції нерухомості в ОАЕ: buy, sell, rent, Health Check',
+      'UAE real estate agency site: buy, sell, rent, Health Check',
+      ['Real estate', 'UAE', 'Landing'],
+      ['Real estate', 'UAE', 'Landing'],
+      'Buy · Sell · Rent • Health Check • WhatsApp',
+      'Buy · Sell · Rent • Health Check • WhatsApp',
+      'Strona agencji nieruchomości w ZEA: buy, sell, rent, Health Check',
+      'Сайт агентства недвижимости в ОАЭ: buy, sell, rent, Health Check',
+      ['Nieruchomości', 'ZEA', 'Landing'],
+      ['Недвижимость', 'ОАЭ', 'Лендинг'],
+      'Buy · Sell · Rent • Health Check • WhatsApp',
+      'Buy · Sell · Rent • Health Check • WhatsApp'
+    ),
+  },
+  {
     id: 'flix-market',
     image: '/portfolio/portfolio-flix-market.jpg',
     category: 'websites',
@@ -206,7 +227,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Підписки • Рекурентні платежі • Адмінка • Excel-звіти',
       'Subscriptions • Recurring payments • Admin • Excel reports',
       'Automatyzacja subskrypcji i dostępu do społeczności',
-      'Автоматизация подписок и доступа к комьюнити'
+      'Автоматизация подписок и доступа к комьюнити',
+      ['Telegram', 'Subskrypcje', 'WayForPay'],
+      ['Telegram', 'Подписки', 'WayForPay'],
+      'Subskrypcje • Płatności cykliczne • Panel • Raporty Excel',
+      'Подписки • Рекуррентные платежи • Админка • Excel-отчёты'
     ),
   },
   {
@@ -240,7 +265,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Trade-In • Ремонт • Реферали • +40% конверсії',
       'Trade-In • Repairs • Referrals • +40% conversion',
       'Automatyzacja serwisu Apple',
-      'Автоматизация Apple-сервиса'
+      'Автоматизация Apple-сервиса',
+      ['Telegram', 'Automatyzacja', 'CRM'],
+      ['Telegram', 'Автоматизация', 'CRM'],
+      'Trade-In • Naprawy • Polecenia • +40% konwersji',
+      'Trade-In • Ремонт • Рефералы • +40% конверсии'
     ),
   },
   {
@@ -257,7 +286,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Каталог сервісів • Monobank • Адмінка замовлень',
       'Service catalog • Monobank • Orders admin',
       'Bot do subskrypcji usług',
-      'Бот оформления подписок'
+      'Бот оформления подписок',
+      ['Telegram', 'Subskrypcje', 'Monobank'],
+      ['Telegram', 'Подписки', 'Monobank'],
+      'Katalog usług • Monobank • Panel zamówień',
+      'Каталог сервисов • Monobank • Админка заказов'
     ),
   },
   {
@@ -291,7 +324,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Онбординг • Monopay • Миттєва видача контенту',
       'Onboarding • Monopay • Instant content delivery',
       'Bot EdTech: sprzedaż i wydanie kursu',
-      'EdTech-бот: продажа и выдача курса'
+      'EdTech-бот: продажа и выдача курса',
+      ['Telegram', 'EdTech', 'Monopay'],
+      ['Telegram', 'EdTech', 'Monopay'],
+      'Onboarding • Monopay • Natychmiastowy dostęp',
+      'Онбординг • Monopay • Мгновенная выдача контента'
     ),
   },
   {
@@ -308,7 +345,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       '400+ клієнтів • +40% зацікавленості • Історія замовлень',
       '400+ clients • +40% engagement • Order history',
       'Bot sklepu: zamówienia, support, opinie',
-      'Бот интернет-магазина: заказы, поддержка, отзывы'
+      'Бот интернет-магазина: заказы, поддержка, отзывы',
+      ['Telegram', 'E-commerce', 'Google Sheets'],
+      ['Telegram', 'E-commerce', 'Google Sheets'],
+      '400+ klientów • +40% zaangażowania • Historia zamówień',
+      '400+ клиентов • +40% вовлечённости • История заказов'
     ),
   },
   {
@@ -325,7 +366,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Copart • IAAI • Автоліди • 2 кліки до заявки',
       'Copart • IAAI • Auto leads • 2 taps to request',
       'Dobór aut z aukcji USA w 30 sekund',
-      'Подбор авто на аукционах США за 30 секунд'
+      'Подбор авто на аукционах США за 30 секунд',
+      ['Telegram', 'Auto', 'Aukcje'],
+      ['Telegram', 'Авто', 'Аукционы'],
+      'Copart • IAAI • Leady auto • 2 kliknięcia do zapytania',
+      'Copart • IAAI • Автолиды • 2 клика до заявки'
     ),
   },
   {
@@ -594,7 +639,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Оплата → доступ → 7 днів навчання в боті',
       'Pay → access → 7 days of lessons in the bot',
       'Kurs + płatność + bot dostępu',
-      'Сайт курса + оплата + бот доступа'
+      'Сайт курса + оплата + бот доступа',
+      ['Kurs', 'WayForPay', 'Telegram'],
+      ['Курс', 'WayForPay', 'Telegram'],
+      'Płatność → dostęp → 7 dni lekcji w bocie',
+      'Оплата → доступ → 7 дней обучения в боте'
     ),
   },
   {
@@ -611,7 +660,11 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       'Перевірка профілів • Геолокація • Щоденні рекомендації',
       'Profile checks • Geolocation • Daily recommendations',
       'Bot randkowy: KYC, zainteresowania, DateRadar',
-      'Telegram-бот знакомств: KYC, интересы, DateRadar'
+      'Telegram-бот знакомств: KYC, интересы, DateRadar',
+      ['Telegram', 'Randki', 'KYC'],
+      ['Telegram', 'Знакомства', 'KYC'],
+      'Weryfikacja profili • Geolokalizacja • Codzienne rekomendacje',
+      'Проверка профилей • Геолокация • Ежедневные рекомендации'
     ),
   },
   {
