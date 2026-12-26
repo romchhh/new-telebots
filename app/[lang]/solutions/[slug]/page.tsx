@@ -16,7 +16,7 @@ export default async function SolutionPage({
   const page = getSeoLanding(lang, slug);
   const t = translations[lang];
   return (
-    <SitePageShell initialLang={lang} t={t} solidHeader modalServiceName={page?.h1}>
+    <SitePageShell initialLang={lang} t={t} modalServiceName={page?.h1}>
       <SolutionPageClient lang={lang} slug={slug} />
     </SitePageShell>
   );

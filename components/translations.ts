@@ -323,7 +323,7 @@ export const translations = {
             'Готові інвестувати в рішення, яке можна масштабувати та розвивати після релізу',
           ],
         },
-        descriptionSectionTitle: 'Що входить у розробку сайтів від TeleBots',
+        descriptionSectionTitle: 'Розробка сайтів',
         structure: {
           mainTitle: 'Розробка сайтів для бізнесу',
           leadGenTitle: 'Лендинги та посадкові сторінки',
@@ -339,7 +339,7 @@ export const translations = {
         subtitle: 'Бот у Telegram приймає заявку, оплату й передає замовлення менеджеру.',
         description:
           'Клієнт пише боту, обирає послугу чи товар, платить через Mono, WayForPay або LiqPay. Замовлення падає в CRM або таблицю, вам не треба переписувати чат руками. Якщо сценарій короткий — прототип за добу.',
-        button: 'Замовити розробку',
+        button: 'Замовити телеграм-бота',
         serviceHero: {
           tagline: 'Бот відповідає на типові питання й приймає замовлення, поки ви не в чаті.',
           title: 'Чат-боти в Telegram від $100',
@@ -365,7 +365,7 @@ export const translations = {
             'Розглядаєте співпрацю як для власного бізнесу, так і white-label для клієнтів',
           ],
         },
-        descriptionSectionTitle: 'Що входить у послугу розробки чат-ботів',
+        descriptionSectionTitle: 'Чат-бот для бізнесу',
         structure: {
           mainTitle: 'Телеграм-боти для бізнесу',
           leadGenTitle: 'Боти для генерації лідів',
@@ -420,7 +420,7 @@ export const translations = {
             'Шукаєте дизайнера, який розуміє обмеження верстки та співпрацює з розробниками',
           ],
         },
-        descriptionSectionTitle: 'Особливості UI/UX дизайну від TeleBots',
+        descriptionSectionTitle: 'Дизайн сайту та розробка логотипу',
         structure: {
           mainTitle: 'Брендинг та UI/UX дизайн для бізнесу',
           leadGenTitle: 'Розробка логотипу та айдентики',
@@ -462,7 +462,7 @@ export const translations = {
             'Готові розвивати продукт після запуску — оновлення, нові екрани, A/B',
           ],
         },
-        descriptionSectionTitle: 'Що входить у розробку додатків від TeleBots',
+        descriptionSectionTitle: 'Розробка мобільних додатків',
         structure: {
           mainTitle: 'Мобільна розробка для бізнесу',
           leadGenTitle: 'MVP і продуктові додатки',
@@ -504,7 +504,7 @@ export const translations = {
             'Код і дані мають бути вашими: розвиток модулів без vendor lock-in',
           ],
         },
-        descriptionSectionTitle: 'Які кастомні запити ми закриваємо',
+        descriptionSectionTitle: 'Розробка CRM для бізнесу',
         structure: {
           mainTitle: 'Кастомна CRM під компанію',
           leadGenTitle: 'Свої модулі й сутності під ТЗ',
@@ -1316,7 +1316,7 @@ export const translations = {
             'You may use it for your own business or as a white-label offer for clients',
           ],
         },
-        descriptionSectionTitle: 'What’s included in chatbot development',
+        descriptionSectionTitle: 'Buy Telegram bots built for your business',
         structure: {
           mainTitle: 'Telegram Bots for Business',
           leadGenTitle: 'Lead Generation Bots',
@@ -3042,7 +3042,7 @@ export const translations = {
             'Готовы инвестировать в решение, которое можно масштабировать и развивать после релиза',
           ],
         },
-        descriptionSectionTitle: 'Что входит в разработку сайтов от TeleBots',
+        descriptionSectionTitle: 'Создание сайтов',
         structure: {
           mainTitle: 'Разработка сайтов для бизнеса',
           leadGenTitle: 'Лендинги и одностраничные сайты',
@@ -3084,7 +3084,7 @@ export const translations = {
             'Рассматриваете сотрудничество для своего бизнеса или white-label для клиентов',
           ],
         },
-        descriptionSectionTitle: 'Что входит в услугу разработки чат-ботов',
+        descriptionSectionTitle: 'Заказать Телеграм-бота для бизнеса',
         structure: {
           mainTitle: 'Телеграм-боты для бизнеса',
           leadGenTitle: 'Боты для генерации лидов',
@@ -3139,7 +3139,7 @@ export const translations = {
             'Ищете дизайнера, который понимает ограничения вёрстки и работает с разработчиками',
           ],
         },
-        descriptionSectionTitle: 'Особенности UI/UX дизайна от TeleBots',
+        descriptionSectionTitle: 'Дизайн сайта и разработка логотипа',
         structure: {
           mainTitle: 'Брендинг и UI/UX дизайн для бизнеса',
           leadGenTitle: 'Разработка логотипа и фирменного стиля',
@@ -3181,7 +3181,7 @@ export const translations = {
             'Готовы развивать продукт после запуска — обновления, новые экраны, A/B',
           ],
         },
-        descriptionSectionTitle: 'Что входит в разработку приложений от TeleBots',
+        descriptionSectionTitle: 'Разработка мобильных приложений',
         structure: {
           mainTitle: 'Мобильная разработка для бизнеса',
           leadGenTitle: 'MVP и продуктовые приложения',
@@ -3223,7 +3223,7 @@ export const translations = {
             'Код и данные должны быть вашими: развитие модулей без vendor lock-in',
           ],
         },
-        descriptionSectionTitle: 'Какие кастомные запросы мы закрываем',
+        descriptionSectionTitle: 'Разработка CRM для бизнеса',
         structure: {
           mainTitle: 'Кастомная CRM под компанию',
           leadGenTitle: 'Свои модули и сущности по ТЗ',

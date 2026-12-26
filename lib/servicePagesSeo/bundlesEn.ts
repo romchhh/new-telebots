@@ -86,6 +86,16 @@ export const EN_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         answer:
           'Yes. Buttons, forms, and UTMs can route leads into the bot and onward to CRM or your database automatically.',
       },
+      {
+        question: 'Is a Telegram bot for sale as a ready product?',
+        answer:
+          'Ready flows live in the catalog. A custom bot is built around your process; a Telegram bot for sale as a template is a different starting point from a tailored build.',
+      },
+      {
+        question: 'What is a typical Telegram bot price?',
+        answer:
+          'A Telegram bot price starts at $100 for a short lead or booking flow. Payments, CRM, and a catalog raise the quote after we read the brief.',
+      },
     ],
   },
   websites: {

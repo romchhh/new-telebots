@@ -1704,7 +1704,7 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
 
 .header-consult {
   min-height: 44px;
-  padding: 0 16px;
+  padding: 4px 4px 4px 16px;
   border: 1px solid currentColor;
   border-radius: 999px;
   background: transparent;
@@ -1716,11 +1716,41 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
   text-transform: uppercase;
   white-space: nowrap;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   transition: background-color .2s ease, color .2s ease, border-color .2s ease, opacity .2s ease;
 }
 
 .header-consult:hover {
-  opacity: .82;
+  opacity: .92;
+}
+
+.header-consult-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.header-consult-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 5, 5, 0.38);
+}
+
+.header-consult-badge svg {
+  position: relative;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
 }
 
 .navigation-controls[data-header-solid=false] .site-header:not(.site-header--menu) .header-consult {
@@ -1770,9 +1800,7 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
   }
 
   .header-consult {
-    min-height: 40px;
-    padding: 0 12px;
-    font-size: 11px;
+    display: none;
   }
 
   .navigation-links .nav-consult {
@@ -1784,7 +1812,13 @@ html[data-finale-active] .site-page-content .living-button[data-ready=true] {
 
 @media (min-width:768px) {
   .header-consult {
-    padding: 0 20px;
+    min-height: 48px;
+    padding: 4px 4px 4px 18px;
     font-size: 13px;
+  }
+
+  .header-consult-badge {
+    width: 38px;
+    height: 38px;
   }
 }

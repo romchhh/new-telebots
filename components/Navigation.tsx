@@ -2,9 +2,10 @@
 
 import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { X } from 'lucide-react';
+import { ArrowUpRight, X } from 'lucide-react';
 import LanguageSelector from './LanguageSelector';
 import OrderCtaPill from '@/components/OrderCtaPill';
 import { Language } from './translations';
@@ -150,13 +151,23 @@ export default function Navigation({
             {onConsultClick ? (
               <button
                 type="button"
-                className="header-consult"
+                className="header-consult group"
                 onClick={() => {
                   closeSiteMenu();
                   onConsultClick();
                 }}
               >
-                {t.nav.consultation}
+                <span className="header-consult-label">{t.nav.consultation}</span>
+                <span className="header-consult-badge" aria-hidden="true">
+                  <Image
+                    src="/other/hero-background.webp"
+                    alt=""
+                    fill
+                    className="object-cover"
+                    sizes="40px"
+                  />
+                  <ArrowUpRight strokeWidth={2.25} />
+                </span>
               </button>
             ) : null}
             <button

@@ -34,7 +34,7 @@ export const SEO_UK_PAGE_AUDIT: Record<SeoRegistryPageId, SeoPageAuditUk> = {
   },
   services: {
     path: '/uk/services',
-    primaryKeyword: 'послуги telegram-боти та сайти',
+    primaryKeyword: 'послуги веб-студії',
     h1Source: 'Services hub — translations; деталі: lib/servicePageSeoMeta.ts',
   },
   portfolio: {
@@ -125,13 +125,13 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
   },
   services: {
     titles: {
-      uk: 'Послуги: боти, сайти та дизайн',
+      uk: 'Послуги веб-студії: сайти, чат-боти, дизайн, CRM',
       en: 'Services: bots, websites, and design',
       pl: 'Usługi: boty, strony i design',
-      ru: 'Услуги: боты, сайты и дизайн',
+      ru: 'Услуги веб-студии: сайты, чат-боты, дизайн, CRM',
     },
     descriptions: {
-      uk: 'Три напрями: Telegram-бот від $100, сайт від $150, логотип і макети в Figma. Оберіть сторінку або напишіть, що саме треба зібрати.',
+      uk: 'TeleBots — веб-студія: сайти, чат-боти, дизайн, додатки та CRM. Бот від $100, сайт і логотип від $150.',
       en: 'Three lines of work: a Telegram bot from $100, a site from $150, a logo and layouts in Figma. Open a page or tell us what you need built.',
       pl: 'Trzy kierunki: bot Telegram od $100, strona od $150, logo i makiety w Figma. Wybierz stronę albo napisz, co trzeba złożyć.',
       ru: 'Три направления: Telegram-бот от $100, сайт от $150, логотип и макеты в Figma. Откройте страницу или напишите, что нужно собрать.',

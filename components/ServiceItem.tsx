@@ -1,11 +1,13 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import { useScrollAnimation } from './useScrollAnimation';
 import { Language } from './translations';
 import OrderCtaPill from '@/components/OrderCtaPill';
 import { SITE_PX } from '@/lib/siteLayout';
 import { CARD_MEDIA } from '@/lib/siteUi';
+import type { ServicesHubItemCopy } from '@/lib/servicesHubCopy';
 
 const SERVICE_SLUG: Record<
   'websitesPage' | 'chatbotsPage' | 'designPage' | 'appsPage' | 'crmPage',
@@ -24,12 +26,14 @@ interface ServiceItemProps {
   imagePosition: 'left' | 'right';
   lang: Language;
   t: typeof import('./translations').translations.uk;
+  copy?: ServicesHubItemCopy;
   onOrderClick?: (serviceName: string) => void;
 }
 
-export default function ServiceItem({ serviceKey, image, imagePosition, lang, t, onOrderClick }: ServiceItemProps) {
+export default function ServiceItem({ serviceKey, image, imagePosition, lang, t, copy, onOrderClick }: ServiceItemProps) {
   const service = t.services[serviceKey];
   const slug = SERVICE_SLUG[serviceKey];
+  const paragraphs = copy?.paragraphs ?? [service.subtitle, service.description];
   const [contentRef, isContentVisible] = useScrollAnimation();
   const [imageRef, isImageVisible] = useScrollAnimation();
   const animationClass = imagePosition === 'left' ? 'scroll-animate-right' : 'scroll-animate-left';
@@ -54,9 +58,18 @@ export default function ServiceItem({ serviceKey, image, imagePosition, lang, t,
           >
             {service.title}
           </h2>
+          {copy ? (
+            <h3 className="mb-4 text-lg font-semibold tracking-tight text-neutral-900 md:text-xl">
+              <Link href={`/${lang}/services/${slug}`} className="underline-offset-2 hover:underline">
+                {copy.linkLabel}
+              </Link>
+              <span className="ml-2 font-normal text-neutral-500">{copy.price}</span>
+            </h3>
+          ) : null}
           <div className="mb-8 space-y-3 text-lg font-normal leading-relaxed text-gray-600 md:space-y-4 md:text-xl">
-            <p>{service.subtitle}</p>
-            <p>{service.description}</p>
+            {paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
           </div>
 
           <div className="flex w-full max-w-xl flex-col gap-4 sm:flex-row">

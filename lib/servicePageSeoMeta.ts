@@ -30,7 +30,7 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'Заявки, оплата й CRM у Telegram. Простий сценарій збираємо за добу, складніший — після брифу.',
     },
     websites: {
-      title: 'Розробка сайтів під ключ від $150',
+      title: 'Розробка та створення сайтів під ключ від $150',
       description:
         'Розробка сайтів під ключ на Next.js: лендінг від $150, інтернет-магазин від $400. Адмінка, оплата і сторінки, які нормально відкриваються з телефону.',
       keywords:
@@ -40,7 +40,7 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'Лендінг, корпоративний сайт або магазин. Після короткого брифу кажемо бюджет і термін.',
     },
     design: {
-      title: 'Дизайн логотипу та UI/UX у Figma',
+      title: 'Дизайн сайтів і розробка логотипу, UI/UX у Figma',
       description:
         'Дизайн логотипу і макетів сайту в Figma: файли під верстку й друк, не картинка для сторіс. Два-три кола правок у межах завдання.',
       keywords:
@@ -186,7 +186,7 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'Заявки, оплата и CRM в Telegram. Простой сценарий собираем за сутки.',
     },
     websites: {
-      title: 'Разработка сайтов под ключ от $150',
+      title: 'Создание и разработка сайтов под ключ от $150',
       description:
         'Сайты под ключ на Next.js: лендинг от $150, интернет-магазин от $400. Админка, оплата и страницы, которые нормально открываются с телефона.',
       keywords:

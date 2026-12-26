@@ -16,6 +16,8 @@ import {
 import SiteCtaBand from '@/components/SiteCtaBand';
 import ContactFormSection from '@/components/ContactFormSection';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import LinkedText from '@/components/LinkedText';
+import PageHeroOverview from '@/components/PageHeroOverview';
 import ServiceSeoLongForm from '@/components/ServiceSeoLongForm';
 import Link from 'next/link';
 import PricingTable from '@/components/PricingTable';
@@ -33,6 +35,7 @@ import {
   type ServiceId,
 } from './metadata';
 import { getServiceOutcomesCopy } from '@/lib/serviceOutcomesCopy';
+import { getServicePageOverview } from '@/lib/servicePageOverview';
 
 type ServicePageViewProps = {
   lang: Language;
@@ -90,6 +93,7 @@ export default function ServicePageClient({
     serviceId === 'design';
   const pageMedia = getServicePageMedia(serviceId);
   const photoCopy = getServicePagePhotoCopy(lang, serviceId);
+  const overview = getServicePageOverview(lang, serviceId);
   const scrollTargetId = 'service-main';
 
   const breadcrumbs = [
@@ -132,6 +136,7 @@ export default function ServicePageClient({
               href: index < breadcrumbs.length - 1 ? crumb.url : undefined,
             }))}
           />
+          <PageHeroOverview text={overview} />
         </div>
       </div>
 
@@ -194,7 +199,7 @@ export default function ServicePageClient({
               <div className="space-y-5 md:space-y-6">
                 {longForm.aboutParagraphs.map((paragraph) => (
                   <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
-                    {paragraph}
+                    <LinkedText text={paragraph} />
                   </p>
                 ))}
               </div>
