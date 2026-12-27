@@ -4,7 +4,7 @@ import type { CaseStudyCopy, CaseStudyDefinition } from '@/lib/caseStudies';
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie case’y' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -123,10 +123,10 @@ const carbit: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Carbit',
-      seoTitle: 'Case Carbit: monitoring ogłoszeń auto',
+      seoTitle: 'Serwis monitoringu ogłoszeń motoryzacyjnych Carbit',
       heroTitle: 'Carbit — SaaS monitoringu ogłoszeń AUTO.RIA, OLX i Telegram',
       heroLead:
-        'Webserwis monitorujący ogłoszenia aut: AUTO.RIA, OLX i Telegram w jednym wyszukiwaniu. Szybki start, filtry, taryfy i natychmiastowe alerty.',
+        'Serwis internetowy monitorujący ogłoszenia samochodowe: AUTO.RIA, OLX i Telegram w jednym wyszukiwaniu. Szybki start, filtry, taryfy i natychmiastowe alerty.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '3', label: 'źródła: AUTO.RIA, OLX, Telegram' },
@@ -135,37 +135,37 @@ const carbit: CaseStudyDefinition = {
         { value: '↑', label: 'natychmiastowe alerty' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Carbit',
         lead:
           'Pośrednikom i odsprzedawcom potrzebne było jedno narzędzie zamiast ręcznego monitoringu wielu platform.',
         items: [
           'Wyszukiwanie AUTO.RIA, OLX i Telegram razem',
           'Szybkie, jasne filtry',
-          'Start monitoringu w kilka kliknięć',
+          'Uruchomienie monitoringu w kilka kliknięć',
           'Natychmiastowe alerty o nowych ogłoszeniach',
           'Przejrzyste taryfy',
-          'Pierwszy ekran pokazuje wartość SaaS',
+          'Pierwszy ekran pokazuje zalety serwisu',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Carbit',
-        lead: 'Nowoczesny SaaS monitoringu rynku aut: jedno wyszukiwanie, filtry, taryfy i konwersja w subskrypcję.',
+        lead: 'Nowoczesny serwis do monitoringu rynku aut: jedno wyszukiwanie, filtry, taryfy i droga do subskrypcji.',
         items: [
           'Jedno wyszukiwanie po AUTO.RIA, OLX i Telegram',
           'Wygodne ustawianie filtrów',
           'Szybki start monitoringu',
           'Natychmiastowe powiadomienia',
           'Jasna prezentacja taryf',
-          'UI pod konwersję w płatnych użytkowników',
+          'Interfejs zachęcający do płatnej subskrypcji',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Carbit dostał produkt SaaS, który pokazuje wartość od pierwszego ekranu, upraszcza poszukiwanie aut i konwertuje odwiedzających w płatną subskrypcję.',
+          'Carbit dostał produkt SaaS, który pokazuje wartość od pierwszego ekranu, upraszcza poszukiwanie aut i zamienia odwiedzających w płacących subskrybentów.',
       },
     },
     ru: {
@@ -322,8 +322,8 @@ const thirteenPm: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: '13PM Tactic',
-      seoTitle: 'Case 13PM Tactic: sklep odzieży taktycznej',
-      heroTitle: '13PM Tactic — e-commerce marki odzieży taktycznej',
+      seoTitle: 'Sklep internetowy z odzieżą taktyczną 13PM Tactic',
+      heroTitle: '13PM Tactic — sklep internetowy marki odzieży taktycznej',
       heroLead:
         'Sklep internetowy ukraińskiej marki odzieży taktycznej: szybki wybór, katalog, linie produktów i proste zamówienie na każdym urządzeniu.',
       visitSite: 'Otwórz stronę',
@@ -334,37 +334,37 @@ const thirteenPm: CaseStudyDefinition = {
         { value: '1', label: 'pełna responsywność' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu 13PM Tactic',
         lead:
-          'Marce odzieży taktycznej potrzebny był sklep, który szybko prowadzi od katalogu do zakupu i buduje zaufanie do własnej produkcji.',
+          'Marka odzieży taktycznej potrzebowała sklepu, który szybko prowadzi od katalogu do zakupu i buduje zaufanie do własnej produkcji.',
         items: [
           'Szybkie znajdowanie produktów',
           'Jasna prezentacja linii',
           'Proste zamówienie na każdym urządzeniu',
           'Widoczne przewagi marki',
           'Hitowe produkty i promocje',
-          'Konwersja odwiedzających w kupujących',
+          'Zamiana odwiedzających w kupujących',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla 13PM Tactic',
-        lead: 'E-commerce pod markę taktyczną: katalog, linie, promocje i krótka ścieżka do zamówienia.',
+        lead: 'Sklep dla marki odzieży taktycznej: katalog, linie, promocje i krótka ścieżka do zamówienia.',
         items: [
           'Wygodny katalog',
           'Prezentacja linii produktów',
-          'Bloki przewag marki i produkcji',
+          'Sekcje o zaletach marki i produkcji',
           'Hity i promocje',
           'Proste zamówienie',
           'Pełna responsywność i szybkość',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          '13PM Tactic dostało sklep, który profesjonalnie prezentuje produkcję, wzmacnia zaufanie i skuteczniej konwertuje odwiedzających w kupujących.',
+          '13PM Tactic dostało sklep, który profesjonalnie prezentuje produkcję, wzmacnia zaufanie i skuteczniej zamienia odwiedzających w kupujących.',
       },
     },
     ru: {
@@ -521,49 +521,49 @@ const newStudyLine: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'New Study Line',
-      seoTitle: 'Case New Study Line: szkoła angielskiego',
-      heroTitle: 'New Study Line — strona szkoły angielskiego pod lead gen',
+      seoTitle: 'Strona dla szkoły angielskiego New Study Line',
+      heroTitle: 'New Study Line — strona szkoły angielskiego, która pozyskuje uczniów',
       heroLead:
-        'Pełne narzędzie lead generation dla szkoły angielskiego: formularze lekcji próbnych, test poziomu, blog SEO i czysty kod bez kreatorów.',
+        'Narzędzie do pozyskiwania uczniów dla szkoły angielskiego: formularze lekcji próbnych, test poziomu, blog SEO i czysty kod bez kreatorów.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '↑', label: 'formularze lekcji próbnych' },
-        { value: '1', label: 'online-test poziomu' },
+        { value: '1', label: 'test poziomu online' },
         { value: '1', label: 'blog SEO' },
         { value: '↑', label: 'czysty kod, bez kreatorów' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu New Study Line',
         lead:
-          'Szkole potrzebna była strona jako kanał leadów z Google Ads i organiki — z formularzami, testem i SEO, nie szablonem z kreatora.',
+          'Szkoła potrzebowała strony pozyskującej zgłoszenia z Google Ads i wyszukiwarki — z formularzami, testem i SEO zamiast szablonu z kreatora.',
         items: [
           'Formularze lekcji próbnych',
-          'Online-test poziomu angielskiego',
-          'Blog SEO pod ruch organiczny',
-          'Struktura SEO pod promocję',
+          'Test poziomu angielskiego online',
+          'Blog SEO pod ruch z wyszukiwarki',
+          'Struktura przygotowana pod pozycjonowanie',
           'Maksymalna szybkość bez kreatorów',
-          'Unikalny design, nie jak typowe szablony szkół',
+          'Unikalny projekt, inny niż typowe szablony szkół',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla New Study Line',
-        lead: 'Strona szkoły jako narzędzie konwersji: reklama, organika i jasne wejścia do nauki.',
+        lead: 'Strona szkoły jako narzędzie konwersji: reklama, wyszukiwarka i jasne wejścia do nauki.',
         items: [
           'Formularze lekcji próbnych',
           'Integracja testu poziomu',
           'Blog SEO i struktura pod Google',
-          'Lead gen z Ads i organiki',
+          'Zgłoszenia z reklam i wyszukiwarki',
           'Czysty kod bez kreatorów',
-          'Indywidualny design z klientem',
+          'Indywidualny projekt tworzony z klientem',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Szkoła dostała szybką, unikalną stronę pod lead gen: lekcje próbne, test poziomu i bazę SEO pod Ads oraz organiczny wzrost.',
+          'Szkoła dostała szybką, unikalną stronę do pozyskiwania uczniów: lekcje próbne, test poziomu i podstawy SEO pod reklamy i ruch z wyszukiwarki.',
       },
     },
     ru: {
@@ -720,10 +720,10 @@ const vevyne: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Vevene',
-      seoTitle: 'Case Vevene: bot randkowy w Telegram',
-      heroTitle: 'Vevene — bot randkowy w Telegram bez zbędnych aplikacji',
+      seoTitle: 'Bot randkowy na Telegramie — Vevene',
+      heroTitle: 'Vevene — bot randkowy na Telegramie bez osobnej aplikacji',
       heroLead:
-        'Pomysł klienta: poznawać się w Telegram. Zbudowaliśmy Vevene — bota zamiast klasycznych aplikacji: KYC, dopasowanie po zainteresowaniach, DateRadar i codzienne rekomendacje.',
+        'Pomysł klienta: poznawać się na Telegramie. Zbudowaliśmy Vevene — bota zamiast klasycznych aplikacji: KYC, dopasowanie po zainteresowaniach, DateRadar i codzienne rekomendacje.',
       visitSite: 'Otwórz bota',
       stats: [
         { value: '1', label: 'weryfikacja KYC profili' },
@@ -732,37 +732,37 @@ const vevyne: CaseStudyDefinition = {
         { value: '↑', label: 'codzienne rekomendacje' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Vevene',
         lead:
-          'Użytkownicy zmęczyli się osobnymi aplikacjami randkowymi. Potrzebny był nowoczesny serwis w Telegram — szybki, prosty i bezpieczniejszy.',
+          'Użytkownicy zmęczyli się osobnymi aplikacjami randkowymi. Potrzebny był nowoczesny serwis na Telegramie — szybki, prosty i bezpieczniejszy.',
         items: [
           'Randki bez zbędnych aplikacji',
-          'Weryfikacja profili przeciw botom i fake’om',
+          'Weryfikacja profili przeciw botom i fałszywym kontom',
           'Dopasowanie po zainteresowaniach',
           'Randki w pobliżu przez geolokalizację',
-          'Codzienne personalne rekomendacje',
-          'Cała ścieżka wewnątrz Telegram',
+          'Codzienne spersonalizowane rekomendacje',
+          'Cała ścieżka na Telegramie',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Vevene',
-        lead: 'Pełny produkt dating w Telegram: bezpieczeństwo, trafny matching i scenariusze geo.',
+        lead: 'Kompletny serwis randkowy na Telegramie: bezpieczeństwo, trafne dopasowanie i funkcje lokalizacji.',
         items: [
-          'KYC profili przeciw botom i fake’om',
+          'KYC profili przeciw botom i fałszywym kontom',
           'Dobór pary po zainteresowaniach',
           'DateRadar — geolokalizacja',
           'Codzienne rekomendacje',
-          'Pełny scenariusz w Telegram',
+          'Pełny scenariusz na Telegramie',
           'Szybszy, prostszy, bezpieczniejszy UX',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Nowoczesny wygodny serwis randkowy w Telegram: zweryfikowane profile, trafny matching, geolokalizacja i codzienne rekomendacje — bez osobnych aplikacji.',
+          'Nowoczesny wygodny serwis randkowy na Telegramie: zweryfikowane profile, trafne dopasowanie, geolokalizacja i codzienne rekomendacje — bez osobnych aplikacji.',
       },
     },
     ru: {
@@ -920,19 +920,19 @@ const flixMarketWeb: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Flix Market',
-      seoTitle: 'Case Flix Market: katalog subskrypcji cyfrowych',
+      seoTitle: 'Sklep z subskrypcjami cyfrowymi Flix Market',
       heroTitle: 'Flix Market — strona katalogu subskrypcji z płatnością i panelem',
       heroLead:
-        'Zrobiliśmy katalog webowy dla serwisu subskrypcji cyfrowych: Netflix, TV, AI i więcej. Cel — wygodna ścieżka obok bota Telegram: wybór planu, płatność Monobank i dostęp w panelu w kilka minut.',
+        'Zrobiliśmy katalog internetowy dla serwisu subskrypcji cyfrowych: Netflix, TV, AI i więcej. Cel — wygodna ścieżka obok bota Telegram: wybór planu, płatność Monobank i dostęp w panelu w kilka minut.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '2 min', label: 'od płatności do dostępu' },
         { value: '1', label: 'katalog + panel klienta' },
         { value: '↑', label: 'płatności Monobank' },
-        { value: '↑', label: 'autowydanie zamówień' },
+        { value: '↑', label: 'automatyczna realizacja zamówień' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Flix Market',
         lead:
           'Część klientów chce kupować na zwykłej stronie, nie tylko w bocie. Trzeba było zachować szybkość „zapłać → otrzymaj” i nie stracić zaufania.',
@@ -942,28 +942,28 @@ const flixMarketWeb: CaseStudyDefinition = {
           'Płatność kartą przez Monobank w kilka kliknięć',
           'Panel z subskrypcjami, terminami i kodami 2FA',
           'Powiązanie z botem dla stałych klientów',
-          'Mobile pod szybkie zamówienie z telefonu',
+          'Wygodne, szybkie zamówienie z telefonu',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Flix Market',
         lead:
-          'Zebraliśmy lekki e-commerce pod towar cyfrowy: katalog, checkout, panel i wsparcie obok bota.',
+          'Stworzyliśmy lekki sklep z produktami cyfrowymi: katalog, koszyk, panel i wsparcie obok bota.',
         items: [
           'Katalog subskrypcji z kartami ofert i CTA „Zamów”',
           'Kategorie: promocje, kino, TV, AI',
           '3 kroki: wybierz → zapłać → wejdź do panelu',
           'Panel klienta: statusy, daty, kody potwierdzenia',
-          'Blok zaufania: opinie, wymiana przy awarii, żywy chat',
+          'Blok zaufania: opinie, wymiana przy awarii, czat na żywo',
           'Responsywność i link do bota Telegram / oferty VPN',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Strona, na której subskrypcję bierzesz bez zbędnych ruchów: widać cenę, jest płatność i panel z dostępami. Kanał sprzedaży wyszedł poza bota — bez utraty szybkości wydania.',
+          'Strona, na której subskrypcję bierzesz bez zbędnych ruchów: widać cenę, jest płatność i panel z dostępami. Kanał sprzedaży wyszedł poza bota — bez utraty szybkości realizacji.',
       },
     },
     ru: {
@@ -1121,10 +1121,10 @@ const royalGlow: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Royal Glow',
-      seoTitle: 'Case Royal Glow: strona sprzątania w New Jersey',
+      seoTitle: 'Strona dla firmy sprzątającej w New Jersey',
       heroTitle: 'Royal Glow — strona premium sprzątania domów w New Jersey',
       heroLead:
-        'Zrobiliśmy stronę dla serwisu sprzątania domów w Monmouth, Ocean, Mercer i Burlington Counties. Cel: premium odbiór marki, czytelne typy usług i ceny oraz booking w kilka minut — ZIP, usługa, kontakt.',
+        'Zrobiliśmy stronę dla serwisu sprzątania domów w Monmouth, Ocean, Mercer i Burlington Counties. Cel: premium odbiór marki, czytelne typy usług i ceny oraz rezerwacja w kilka minut — ZIP, usługa, kontakt.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '4', label: 'typy sprzątania' },
@@ -1133,38 +1133,38 @@ const royalGlow: CaseStudyDefinition = {
         { value: '↑', label: 'przejrzyste ceny startowe' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Royal Glow',
         lead:
-          'Lokalne sprzątanie w NJ konkuruje z dziesiątkami generycznych stron. Potrzebna była strona, która sprzedaje zaufanie: kto przyjedzie, ile kosztuje, jakie tereny obsługujemy — i gdzie kliknąć, by zarezerwować.',
+          'Lokalne sprzątanie w NJ konkuruje z dziesiątkami podobnych stron. Potrzebna była strona, która sprzedaje zaufanie: kto przyjedzie, ile kosztuje, jakie tereny obsługujemy — i gdzie kliknąć, by zarezerwować.',
         items: [
-          'Premium ton bez wrażenia „taniego sprzątania”',
+          'Ton premium bez wrażenia „taniego sprzątania”',
           'Jasna różnica między Standard, Deep, Move-In/Out i Laundry',
           'Przejrzyste ceny startowe wg wielkości domu',
-          'Obszar usług po counties i miastach bez chaosu',
-          'Szybki lead: ZIP + usługa + kontakt',
-          'Mobile pod telefon i rezerwację',
+          'Obszar usług według hrabstw i miast bez chaosu',
+          'Szybkie zgłoszenie: kod ZIP + usługa + kontakt',
+          'Wygoda na telefonie i szybka rezerwacja',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Royal Glow',
         lead:
-          'Zebraliśmy stronę sprzedażową pod lokalny serwis: oferta, usługi, cennik, obszar, FAQ i formularz bookingu.',
+          'Stworzyliśmy stronę sprzedażową dla lokalnej firmy: oferta, usługi, cennik, obszar, FAQ i formularz rezerwacji.',
         items: [
-          'Hero z jasną ofertą i CTA Book / Free quote',
+          'Pierwszy ekran z jasną ofertą i przyciskami Book / Free quote',
           'Karty usług ze szczegółami i cenami startowymi',
-          'How it works — 3 kroki do czystego domu',
-          'Cennik wg wielkości domu + add-ony',
-          'Service area po counties z sprawdzeniem ZIP',
+          'Sekcja „How it works” — 3 kroki do czystego domu',
+          'Cennik wg wielkości domu + usługi dodatkowe',
+          'Obszar działania według hrabstw ze sprawdzaniem kodu ZIP',
           'Formularz, opinie, FAQ i kontakty pod konwersję',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Strona, która wygląda jak premium lokalna marka i realnie zbiera leady: klient rozumie usługę, cenę i obszar — i zostawia zapytanie albo dzwoni bez zbędnych kroków.',
+          'Strona, która wygląda jak premium lokalna marka i realnie zbiera zapytania: klient rozumie usługę, cenę i obszar — i zostawia zapytanie albo dzwoni bez zbędnych kroków.',
       },
     },
     ru: {
@@ -1321,10 +1321,10 @@ const twelveFeet: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: '12 FEET',
-      seoTitle: 'Case 12 FEET: strona klubu bilardowego w Bratysławie',
+      seoTitle: 'Strona dla klubu bilardowego w Bratysławie',
       heroTitle: '12 FEET — strona premium klubu bilardowego w Bratysławie',
       heroLead:
-        'Zrobiliśmy stronę dla klubu bilardowego i gentlemen’s lounge, który łączy przytulność, jakość wypoczynku i styl. Celem było przenieść stonowaną estetykę lokalu na ekran, dać poczucie elitarnego klubu i uprościć rezerwację stołów oraz przegląd menu.',
+        'Zrobiliśmy stronę dla klubu bilardowego i klubu dla dżentelmenów, który łączy przytulność, jakość wypoczynku i styl. Celem było przenieść stonowaną estetykę lokalu na ekran, dać poczucie elitarnego klubu i uprościć rezerwację stołów oraz przegląd menu.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '1', label: 'rezerwacja stołów online' },
@@ -1333,27 +1333,27 @@ const twelveFeet: CaseStudyDefinition = {
         { value: '100%', label: 'wersja mobilna' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu 12 FEET',
         lead:
-          'Lokal miał brzmieć jak zamknięty gentlemen’s club, a nie zwykła biliardówka. Strona miała od razu budować atmosferę i prowadzić do rezerwacji bez zbędnych kroków.',
+          'Lokal miał kojarzyć się z zamkniętym klubem dla dżentelmenów, a nie zwykła biliardówka. Strona miała od razu budować atmosferę i prowadzić do rezerwacji bez zbędnych kroków.',
         items: [
           'Wizual miał być ciemny, stonowany i premium',
           'Rezerwacja stołów — prosta i widoczna',
           'Usługi, ceny i menu — uporządkowane',
           'Trzeba było podkreślić stoły 12-stopowe',
-          'Mobile kluczowy przy szybkiej rezerwacji',
+          'Wygoda na telefonie przy szybkiej rezerwacji',
           'Ton i design miały pasować do klimatu klubu',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla 12 FEET',
         lead:
-          'Zebraliśmy elegancką stronę pod doświadczenie klubowe: atmosfera, rezerwacje i czytelne informacje o lokalu.',
+          'Stworzyliśmy elegancką stronę pod doświadczenie klubowe: atmosfera, rezerwacje i czytelne informacje o lokalu.',
         items: [
-          'Elegancki design w ciemnej gamie i klasycznej estetyce',
-          'Wygodny blok rezerwacji online (Book a Table)',
+          'Elegancki projekt w ciemnej gamie i klasycznej estetyce',
+          'Wygodny blok rezerwacji online',
           'Struktura usług, cen i menu',
           'Akcent na stoły 12-stopowe do piramidy',
           'Pełna adaptacja mobilna',
@@ -1361,10 +1361,10 @@ const twelveFeet: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Stylowa strona premium, która zanurza w atmosferę gentlemen’s club i pomaga zamieniać odwiedzających stronę w gości lokalu.',
+          'Stylowa strona premium, która zanurza w atmosferę klubu dla dżentelmenów i pomaga zamieniać odwiedzających stronę w gości lokalu.',
       },
     },
     ru: {
@@ -1522,10 +1522,10 @@ const filoEstate: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Filo Estate',
-      seoTitle: 'Case Filo Estate: strona nieruchomości w Antalyi',
+      seoTitle: 'Strona agencji nieruchomości w Antalyi — Filo Estate',
       heroTitle: 'Filo Estate — strona agencji nieruchomości w Antalyi',
       heroLead:
-        'Zrobiliśmy stronę dla agencji pracującej z nowymi inwestycjami i obiektami inwestycyjnymi. Celem nie był kolejny katalog mieszkań, lecz poziom marki i szybka orientacja w ofercie.',
+        'Zrobiliśmy stronę dla agencji pracującej z nowymi inwestycjami i obiektami inwestycyjnymi. Celem nie był kolejny katalog mieszkań, lecz prestiż marki i szybka orientacja w ofercie.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '1', label: 'katalog z filtrami' },
@@ -1534,7 +1534,7 @@ const filoEstate: CaseStudyDefinition = {
         { value: '100%', label: 'wersja mobilna' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Filo Estate',
         lead:
           'Rynek Antalyi jest pełen szablonowych katalogów. Potrzebna była strona premium, która prowadzi międzynarodowego kupującego od przeglądania do zapytania bez chaosu.',
@@ -1543,26 +1543,26 @@ const filoEstate: CaseStudyDefinition = {
           'Filtry i karty obiektów do szybkiego wyboru',
           'Krótka ścieżka od podglądu do kontaktu',
           'Bloki o dzielnicach i rynku dla orientacji',
-          'Mobile kluczowy dla ruchu z telefonu',
+          'Wygoda dla użytkowników telefonów',
           'Wizual i ton miały pasować do poziomu agencji',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Filo Estate',
         lead:
-          'Zebraliśmy nowoczesną stronę pod sprzedaż nowych inwestycji: struktura, katalog i konwersja w zapytania.',
+          'Stworzyliśmy nowoczesną stronę pod sprzedaż nowych inwestycji: struktura, katalog i droga do zapytania.',
         items: [
           'Czytelny katalog nieruchomości',
           'Filtry i szczegółowe strony obiektów',
           'Scenariusz od przeglądania do zapytania',
           'Bloki o dzielnicach i rynku',
           'Pełna adaptacja mobilna',
-          'Design i UX pod premium odbiór marki',
+          'Projekt i UX budujące wizerunek premium',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Nowoczesna strona, która wygląda jak marka nieruchomości premium i realnie pomaga sprzedawać obiekty: klient szybciej się orientuje i łatwiej zostawia zapytanie.',
@@ -1723,10 +1723,10 @@ const emaroAutocare: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Emaro Auto Care',
-      seoTitle: 'Case Emaro Premium Auto Care: mobilny detailing w Warszawie',
-      heroTitle: 'Emaro Premium Auto Care — strona mobilnego detailingu premium',
+      seoTitle: 'Strona dla mobilnego auto detailingu w Warszawie',
+      heroTitle: 'Emaro Premium Auto Care — strona mobilnego auto detailingu premium',
       heroLead:
-        'Zrobiliśmy wielojęzyczną stronę mobilnego detailingu w Warszawie i okolicach: auta osobowe, busy i ciężarówki, usługi z cenami, galeria przed/po, opinie i formularz z wyborem usługi.',
+        'Zrobiliśmy wielojęzyczną stronę mobilnego auto detailingu w Warszawie i okolicach: auta osobowe, busy i ciężarówki, usługi z cenami, galeria przed/po, opinie i formularz z wyborem usługi.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '3', label: 'kategorie pojazdów' },
@@ -1735,26 +1735,26 @@ const emaroAutocare: CaseStudyDefinition = {
         { value: '↑', label: 'galeria i przed/po' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Emaro',
         lead:
           'Młoda marka detailingu musiała wyglądać premium i od razu tłumaczyć, że ekipa przyjeżdża do klienta — z osobnym cennikiem dla aut, busów i kabin ciężarówek.',
         items: [
-          'Premium ton bez wrażenia „myjni garażowej”',
+          'Ton premium bez wrażenia „myjni garażowej”',
           'Czytelne usługi: salon, fotele, mycie zewnętrzne',
           'Osobne ceny dla aut, busów i ciężarówek',
           'Galeria i przed/po dla zaufania',
-          'Szybki lead: imię, telefon, usługa',
+          'Szybkie zgłoszenie: imię, telefon, usługa',
           'UA / PL / EN dla klientów z Warszawy',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Emaro',
         lead:
-          'Zebraliśmy stronę sprzedażową mobilnego serwisu: hero z dojazdem, usługi, ceny, galeria, opinie i kontakt.',
+          'Stworzyliśmy stronę sprzedażową mobilnej usługi: pierwszy ekran z informacją o dojeździe, usługi, ceny, galeria, opinie i kontakt.',
         items: [
-          'Hero z ofertą detailingu premium i CTA',
+          'Pierwszy ekran z ofertą detailingu premium i przyciskiem kontaktu',
           'Karty usług wg typu auta z cenami „od”',
           'Blok przed/po z porównaniem',
           'Galeria efektów pracy',
@@ -1763,10 +1763,10 @@ const emaroAutocare: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Strona, która sprzedaje mobilny detailing jako usługę premium: klient widzi usługi, ceny i realne efekty — i zostawia zapytanie lub dzwoni bez tarcia.',
+          'Strona, która sprzedaje mobilny detailing jako usługę premium: klient widzi usługi, ceny i realne efekty — i zostawia zapytanie lub dzwoni bez przeszkód.',
       },
     },
     ru: {
