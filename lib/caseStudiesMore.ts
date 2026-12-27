@@ -4,7 +4,7 @@ import type { CaseStudyCopy, CaseStudyDefinition } from '@/lib/caseStudies';
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie case’y' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -134,10 +134,10 @@ const cosmy: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Cosmy',
-      seoTitle: 'Case Cosmy: bot Telegram dla sklepu',
+      seoTitle: 'Bot Telegram dla sklepu internetowego Cosmy',
       heroTitle: 'Cosmy — bot Telegram dla sklepu internetowego',
       heroLead:
-        'Cosmy Assistant pomaga klientom zarządzać zamówieniami w Telegram: historia, wsparcie, oceny i opinie. Automatyzacja Google Sheets — 400+ klientów i +40% zaangażowania.',
+        'Cosmy Assistant pomaga klientom zarządzać zamówieniami na Telegramie: historia, wsparcie, oceny i opinie. Automatyzacja w Google Sheets — 400+ klientów i +40% zaangażowania.',
       visitSite: 'Otwórz bota',
       stats: [
         { value: '400+', label: 'klientów' },
@@ -146,26 +146,26 @@ const cosmy: CaseStudyDefinition = {
         { value: '5★', label: 'oceny i opinie' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Cosmy',
         lead:
-          'Sklepowi potrzebny był kanał po zakupie: status, wsparcie i feedback bez ręcznej rutyny w komunikatorach.',
+          'Sklep potrzebował kanału obsługi po zakupie: statusy, pomoc i opinie bez ręcznej pracy w komunikatorach.',
         items: [
           'Historia i szczegóły zamówień w bocie',
-          'Bezpośrednie zgłoszenia do supportu',
+          'Bezpośrednie zgłoszenia do obsługi klienta',
           'Oceny i opinie w jednym miejscu',
           'Automatyczny zapis do Google Sheets',
           'Szybkie odpowiedzi w godzinach pracy',
-          'Automatyzacja bez wzrostu zespołu',
+          'Automatyzacja bez powiększania zespołu',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Cosmy',
-        lead: 'Cosmy Assistant jako warstwa serwisu wokół zamówień — od statusu do opinii — w Telegram.',
+        lead: 'Cosmy Assistant jako obsługa zamówień — od statusu do opinii — na Telegramie.',
         items: [
           'Historia zamówień: produkt, status, kwota',
-          'Zgłoszenia do supportu w bocie',
+          'Zgłoszenia do obsługi klienta w bocie',
           'Oceny i opinie po usłudze',
           'Integracja Google Sheets',
           'Szybkie odpowiedzi w godzinach pracy',
@@ -173,10 +173,10 @@ const cosmy: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          '400+ klientów i o 40% wyższe zaangażowanie dzięki wygodnemu zarządzaniu zamówieniami i wsparciu w Telegram.',
+          '400+ klientów i o 40% wyższe zaangażowanie dzięki wygodnemu zarządzaniu zamówieniami i wsparciu na Telegramie.',
       },
     },
     ru: {
@@ -332,46 +332,46 @@ const dente: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Denté',
-      seoTitle: 'Case Denté: strona kliniki stomatologicznej',
-      heroTitle: 'Denté — strona kliniki stomatologicznej pod zaufanie i zapis',
+      seoTitle: 'Strona dla kliniki stomatologicznej Denté',
+      heroTitle: 'Denté — strona kliniki stomatologicznej z zapisem na wizytę',
       heroLead:
-        'Nowoczesna strona kliniki z naciskiem na zaufanie i konwersję: premium design, jasna struktura, wygodny zapis, responsywność i szybkie ładowanie.',
+        'Nowoczesna strona kliniki z naciskiem na zaufanie i konwersję: projekt premium, jasna struktura, wygodny zapis, responsywność i szybkie ładowanie.',
       visitSite: 'Omów podobny projekt',
       stats: [
-        { value: '1', label: 'fokus na zaufaniu' },
+        { value: '1', label: 'nacisk na zaufanie' },
         { value: '↑', label: 'ścieżka do zapisu' },
         { value: '1', label: 'pełna responsywność' },
         { value: '↑', label: 'szybkie ładowanie' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Denté',
         lead:
-          'Klinice potrzebna była strona, która od razu pokazuje profesjonalizm i prowadzi do zapisu — bez chaosu w strukturze.',
+          'Klinika potrzebowała strony, która od razu pokazuje profesjonalizm i prowadzi do zapisu — bez chaosu w strukturze.',
         items: [
-          'Premium design budujący zaufanie',
+          'Projekt premium budujący zaufanie',
           'Logiczna struktura strony',
           'Prosty zapis na konsultację',
           'Pełna responsywność',
-          'Szybkość bez hamowania konwersji',
+          'Szybkie działanie bez utraty konwersji',
           'Każdy blok prowadzi do pierwszej wizyty',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Denté',
         lead: 'Strona kliniki jako narzędzie pozyskania pacjentów: wizerunek, usługi, lekarze i jasne CTA.',
         items: [
-          'Czysty premium design',
+          'Czysty projekt premium',
           'Struktura: usługi, zespół, zapis',
           'Wygodne CTA / formularz',
           'Pełna responsywność',
           'Optymalizacja szybkości',
-          'Bloki od poznania kliniki do zgłoszenia',
+          'Sekcje prowadzące od poznania kliniki do zapisu',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Klinika dostała stronę, która wzmacnia wizerunek, pokazuje profesjonalizm zespołu i skuteczniej zamienia odwiedzających w pacjentów.',
@@ -530,10 +530,10 @@ const royalAcademy: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Royal Academy',
-      seoTitle: 'Case Royal Academy: strona szkoły',
-      heroTitle: 'Royal Academy School — strona szkoły z mocnym hero',
+      seoTitle: 'Strona internetowa dla szkoły Royal Academy',
+      heroTitle: 'Royal Academy School — strona internetowa dla szkoły',
       heroLead:
-        'Strona szkoły pod pierwsze wrażenie: wyrazisty design, jasna struktura, CTA, responsywność i szybkość. Każdy blok prowadzi do informacji i zgłoszenia.',
+        'Strona szkoły, która robi dobre pierwsze wrażenie: wyrazisty projekt, jasna struktura, CTA, responsywność i szybkość. Każda sekcja prowadzi do informacji i zgłoszenia.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '↑', label: 'mocny pierwszy ekran' },
@@ -542,34 +542,34 @@ const royalAcademy: CaseStudyDefinition = {
         { value: '↑', label: 'szybkie strony' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Royal Academy',
         lead:
-          'Szkole potrzebna była cyfrowa wizytówka, która buduje zaufanie i motywuje do rejestracji — bez chaosu w programach.',
+          'Szkoła potrzebowała strony wizytówki, która buduje zaufanie i zachęca do zapisu — bez chaosu w programach.',
         items: [
           'Pierwszy ekran na poziomie marki',
           'Szybki dostęp do kluczowych informacji',
           'Wyraźne CTA',
-          'Dobre mobile UX',
+          'Wygoda na telefonie',
           'Szybkość bez odpychania użytkowników',
           'Przekonująca prezentacja programu',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Royal Academy',
-        lead: 'Strona szkoły jako lejek zaufania: od pierwszego wrażenia do zgłoszenia.',
+        lead: 'Strona szkoły jako ścieżka budująca zaufanie: od pierwszego wrażenia do zgłoszenia.',
         items: [
-          'Wyrazisty design',
+          'Wyrazisty projekt graficzny',
           'Jasna struktura programów',
-          'CTA na kluczowych poziomach',
+          'Wezwania do działania w kluczowych miejscach',
           'Pełna responsywność',
           'Optymalizacja szybkości',
-          'Bloki prowadzące do rejestracji',
+          'Sekcje prowadzące do zapisu',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Szkoła dostała stronę, która wzmacnia zaufanie, pokazuje program i motywuje do zostawienia zgłoszenia.',
@@ -728,7 +728,7 @@ const kreona: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'KREONA',
-      seoTitle: 'Case KREONA: dobór i dostawa aut',
+      seoTitle: 'Strona dla firmy sprowadzającej auta — KREONA',
       heroTitle: 'KREONA — strona doboru i dostawy aut ze świata',
       heroLead:
         'Nowoczesna strona firmy, która dobiera i dostarcza auta z USA, Kanady, Europy i Korei. Jasna ścieżka: od poznania firmy do zgłoszenia na dobór.',
@@ -736,14 +736,14 @@ const kreona: CaseStudyDefinition = {
       stats: [
         { value: '4', label: 'rynki: USA, CA, EU, Korea' },
         { value: '1', label: 'katalog aut' },
-        { value: '↑', label: 'formularze leadów' },
+        { value: '↑', label: 'formularze zapytań' },
         { value: '1', label: 'szybka responsywna strona' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu KREONA',
         lead:
-          'Firmie z międzynarodowego doboru aut potrzebna była strona, która tłumaczy proces i obniża barierę zgłoszenia.',
+          'Firma sprowadzająca auta z zagranicy potrzebowała strony, która tłumaczy proces i ułatwia wysłanie zapytania.',
         items: [
           'Szybkie zrozumienie oferty',
           'Katalog i szczegółowe karty aut',
@@ -754,11 +754,11 @@ const kreona: CaseStudyDefinition = {
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla KREONA',
-        lead: 'Szybka strona z katalogiem, szczegółowymi kartami i punktami przejmowania leadów.',
+        lead: 'Szybka strona z katalogiem, szczegółowymi kartami i formularzami zapytań.',
         items: [
-          'Pozycjonowanie międzynarodowego doboru',
+          'Prezentacja oferty sprowadzania aut z zagranicy',
           'Katalog i karty aut',
           'Formularze na kluczowych etapach',
           'Jasna struktura ścieżki klienta',
@@ -767,7 +767,7 @@ const kreona: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Szybka responsywna strona z katalogiem i formularzami — jasna ścieżka od wizyty do zgłoszenia na dobór auta.',
@@ -927,46 +927,46 @@ const zavadska: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Anastasiia Zavadska',
-      seoTitle: 'Case Zavadska: strona psycholożki',
+      seoTitle: 'Strona internetowa dla psycholożki',
       heroTitle: 'Anastasiia Zavadska — strona psycholożki: zaufanie i zapis',
       heroLead:
-        'Nowoczesna strona psycholożki, która buduje zaufanie przed pierwszą konsultacją: spokojny design, jasna nawigacja, eksperckość i online-zapis.',
+        'Nowoczesna strona psycholożki, która buduje zaufanie przed pierwszą konsultacją: spokojny projekt, jasna nawigacja, kompetencje i zapis online.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '1', label: 'marka osobista ekspertki' },
         { value: '↑', label: 'ścieżka do pierwszej sesji' },
-        { value: '1', label: 'online-zapis' },
+        { value: '1', label: 'zapis online' },
         { value: '↑', label: 'responsywność i szybkość' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Anastasiia Zavadska',
         lead:
-          'Praktyce potrzebna była przestrzeń, gdzie klient widzi podejście i eksperckość przed rozmową — i spokojnie zapisuje się na sesję.',
+          'Gabinet potrzebował strony, na której klient poznaje podejście i kompetencje jeszcze przed rozmową — i spokojnie zapisuje się na sesję.',
         items: [
-          'Spokojny, profesjonalny design',
-          'Podkreślenie eksperckości i podejścia',
-          'Nawigacja do zapisu bez tarcia',
-          'Wygodny online-zapis',
+          'Spokojny, profesjonalny projekt',
+          'Pokazanie kompetencji i podejścia',
+          'Prosta droga do zapisu',
+          'Wygodny zapis online',
           'Działanie na każdym urządzeniu',
           'Spójna marka osobista',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Anastasiia Zavadska',
-        lead: 'Strona praktyki jako narzędzie zaufania: eksperckość, formaty i jasna ścieżka do sesji.',
+        lead: 'Strona praktyki jako narzędzie zaufania: kompetencje, formy współpracy i jasna ścieżka do sesji.',
         items: [
-          'Spokojny minimalistyczny design',
-          'Akcent na eksperckość i praktykę',
+          'Spokojny, minimalistyczny projekt',
+          'Nacisk na kompetencje i praktykę',
           'Wygodna nawigacja',
-          'Online-zapis na konsultację',
+          'Zapis online na konsultację',
           'Pełna responsywność i szybkość',
           'Prezentacja podejścia do terapii',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Anastasiia dostała stronę, która profesjonalnie prezentuje praktykę, wzmacnia markę osobistą i motywuje do pierwszej sesji.',
@@ -1126,46 +1126,46 @@ const wesauto: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'West Auto',
-      seoTitle: 'Case West Auto: import aut z USA',
+      seoTitle: 'Strona dla importera aut z USA',
       heroTitle: 'West Auto Shipping — strona sprowadzania aut z USA',
       heroLead:
-        'Strona firmy sprowadzającej auta z USA z główną przewagą: 70% płatności dopiero po przyjeździe auta do Ukrainy. Proces, case’y, video-opinie i formularze.',
+        'Strona firmy sprowadzającej auta z USA z główną przewagą: 70% płatności dopiero po przyjeździe auta do Ukrainy. Proces, przykłady sprowadzonych aut, opinie wideo i formularze.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '70%', label: 'płatności po przyjeździe do UA' },
-        { value: '↑', label: 'case’y i video-opinie' },
-        { value: '1', label: 'formularze leadów' },
+        { value: '↑', label: 'realizacje i opinie wideo' },
+        { value: '1', label: 'formularze zapytań' },
         { value: '↑', label: 'przejrzysta ścieżka klienta' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu West Auto',
         lead:
-          'W niszy sprowadzania aut z USA zaufanie decyduje o wszystkim. Potrzebna była strona, która od razu tłumaczy przewagę i prowadzi przez transparentny proces.',
+          'W branży sprowadzania aut z USA zaufanie decyduje o wszystkim. Potrzebna była strona, która od razu tłumaczy przewagę i prowadzi przez transparentny proces.',
         items: [
           '70% po przyjeździe w centrum przekazu',
           'Etapy współpracy czytelne po kolei',
-          'Prawdziwe case’y i video-opinie',
+          'Prawdziwe przykłady i opinie wideo',
           'Formularze na właściwych krokach',
           'Szybkość i responsywność',
           'Proces zakupu bezpieczny i przejrzysty',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla West Auto',
         lead: 'Strona jako narzędzie zaufania: przewaga, proces, dowody i ścieżka do zgłoszenia.',
         items: [
           'Akcent na 70% po przyjeździe do Ukrainy',
           'Struktura etapów współpracy',
-          'Bloki z realnymi case’ami',
-          'Video-opinie klientów',
-          'Formularze przejmowania leadów',
+          'Sekcje z prawdziwymi przykładami',
+          'Opinie wideo klientów',
+          'Formularze zapytań',
           'Pełna responsywność i szybkość',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Firma dostała stronę, która wzmacnia zaufanie, pokazuje przejrzystość procesu i motywuje do zgłoszenia na dobór auta.',
@@ -1325,49 +1325,49 @@ const normalnoauto: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Normalno Auto',
-      seoTitle: 'Bot doboru aut Normalno Auto',
+      seoTitle: 'Bot Telegram do wyszukiwania aut z USA',
       heroTitle: 'Normalno Auto — bot doboru aut z aukcji USA',
       heroLead:
-        'AutoSearchBot znajduje auto na Copart i IAAI w Telegram: parametry → natychmiastowy dobór → lead do managera w dwa kliknięcia.',
+        'AutoSearchBot znajduje auto na Copart i IAAI na Telegramie: parametry → natychmiastowy dobór → zapytanie do handlowca w dwa kliknięcia.',
       visitSite: 'Otwórz bota',
       stats: [
         { value: '30s', label: 'na dobór zamiast godzin' },
         { value: '2', label: 'aukcje: Copart, IAAI' },
         { value: '2', label: 'kliknięcia do zgłoszenia' },
-        { value: '↑', label: 'autokwalifikacja leadów' },
+        { value: '↑', label: 'automatyczna kwalifikacja zapytań' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Normalno Auto',
         lead:
-          'Szukanie aut na aukcjach USA zajmuje godziny. Potrzebny był kanał, który daje trafne opcje w sekundy i przekazuje gorące leady managerowi.',
+          'Szukanie aut na aukcjach USA zajmuje godziny. Potrzebny był kanał, który daje trafne opcje w sekundy i przekazuje gotowych do zakupu klientów do handlowca.',
         items: [
           'Klient bez godzin ręcznego przeglądania',
           'Szybki start: marka, model, rok, przebieg, budżet',
           'Analiza bazy Copart i IAAI',
           'Opcje ze zdjęciami, parametrami i historią',
           'Automatyczne przekazanie zgłoszenia',
-          'Kwalifikacja leadów bez utraty zapytań',
+          'Kwalifikacja klientów bez utraty zapytań',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Normalno Auto',
-        lead: 'Bot Telegram do doboru: od parametrów wyszukiwania po automatyczny handoff do managera.',
+        lead: 'Bot Telegram do doboru: od parametrów wyszukiwania po automatyczne przekazanie do handlowca.',
         items: [
           'Szybki start z parametrami auta',
           'Natychmiastowy dobór z aukcji USA',
           'Karty opcji ze zdjęciami i historią',
           'Zgłoszenie w dwa kliknięcia',
-          'Auto-przekazanie do managera',
-          'Feedback dla klienta w ciągu minuty',
+          'Automatyczne przekazanie do handlowca',
+          'Odpowiedź dla klienta w ciągu minuty',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Zamiast godzinnego szukania — 30 sekund na wybór. Zamiast utraconego zapytania — automatyczny lead gotowy do zakupu.',
+          'Zamiast godzinnego szukania — 30 sekund na wybór. Zamiast utraconego zapytania — automatycznie przekazany klient gotowy do zakupu.',
       },
     },
     ru: {
@@ -1524,46 +1524,46 @@ const litunEdu: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'TURBO EDUCATION',
-      seoTitle: 'Case TURBO EDUCATION: ekosystem edukacyjny',
+      seoTitle: 'Strona marki osobistej i szkoleń TURBO EDUCATION',
       heroTitle: 'TURBO EDUCATION — strona Illi Lituna i edukacji',
       heroLead:
-        'Strona marki osobistej Illi Lituna i TURBO EDUCATION z naciskiem na eksperckość, social proof i jasne formaty współpracy.',
+        'Strona marki osobistej Illi Lituna i TURBO EDUCATION z naciskiem na kompetencje, opinie i osiągnięcia oraz jasne formaty współpracy.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '1', label: 'marka osobista + EdTech' },
-        { value: '↑', label: 'social proof' },
+        { value: '↑', label: 'dowody zaufania' },
         { value: '1', label: 'formaty współpracy' },
         { value: '↑', label: 'ścieżka do konsultacji' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu TURBO EDUCATION',
         lead:
-          'Marce edukacyjnej potrzebna była strona, która od razu pokazuje skalę i eksperckość — i prowadzi do konsultacji lub wyboru formatu.',
+          'Marka edukacyjna potrzebowała strony, która od razu pokazuje skalę i kompetencje — i prowadzi do konsultacji lub wyboru formatu.',
         items: [
           'Wzmocnienie marki osobistej eksperta',
-          'Widoczne osiągnięcia i social proof',
+          'Widoczne osiągnięcia i opinie',
           'Jasne formaty współpracy',
-          'Minimalistyczny, skupiony design',
+          'Minimalistyczny, przejrzysty projekt',
           'Responsywność i szybkość',
           'Główna akcja: zapis na konsultację',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla TURBO EDUCATION',
-        lead: 'Strona jako witryna eksperckości i ekosystemu edukacyjnego z jasną ścieżką do kontaktu.',
+        lead: 'Strona jako wizytówka kompetencji i oferty edukacyjnej z jasną ścieżką do kontaktu.',
         items: [
           'Silne pozycjonowanie Illi Lituna i TURBO EDUCATION',
-          'Bloki social proof i osiągnięć',
+          'Sekcje z opiniami i osiągnięciami',
           'Jasna prezentacja formatów współpracy',
-          'Minimalistyczny design',
+          'Minimalistyczny projekt',
           'Responsywność i szybkie ładowanie',
           'CTA na konsultację i wybór formatu',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'TURBO EDUCATION dostało stronę, która wzmacnia markę osobistą, pokazuje skalę projektu i motywuje do konsultacji.',

@@ -4,7 +4,7 @@ import type { CaseStudyCopy, CaseStudyDefinition } from '@/lib/caseStudies';
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie case’y' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -123,25 +123,25 @@ const movnaTest: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Level Up Test',
-      seoTitle: 'Case Level Up: test poziomu angielskiego',
+      seoTitle: 'Test poziomu angielskiego online dla szkoły',
       heroTitle: 'Level Up — interaktywny test poziomu angielskiego',
       heroLead:
-        'Online-test poziomu angielskiego: jasny przebieg, nowoczesny design, scenariusz krok po kroku i automatyczna rekomendacja poziomu. Pełna responsywność.',
+        'Test poziomu angielskiego online: jasny przebieg, nowoczesny projekt, scenariusz krok po kroku i automatyczna rekomendacja poziomu. Pełna responsywność.',
       visitSite: 'Rozpocznij test',
       stats: [
-        { value: '1', label: 'interaktywny placement-test' },
-        { value: '↑', label: 'auto-rekomendacja poziomu' },
+        { value: '1', label: 'interaktywny test poziomujący' },
+        { value: '↑', label: 'automatyczna ocena poziomu' },
         { value: '1', label: 'scenariusz krok po kroku' },
         { value: '↑', label: 'pełna responsywność' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Level Up Test',
         lead:
-          'Szkole potrzebne było narzędzie wstępnej oceny bez ręcznego rozdzielania studentów i z wygodnym UX.',
+          'Szkoła potrzebowała wygodnego narzędzia do wstępnej oceny, bez ręcznego przydzielania uczniów do grup.',
         items: [
-          'Test zrozumiały bez managera',
-          'Nowoczesny design i scenariusz krok po kroku',
+          'Test zrozumiały bez pomocy pracownika',
+          'Nowoczesny projekt i scenariusz krok po kroku',
           'Automatyczne określenie poziomu',
           'Pełna responsywność',
           'Wsparcie pozyskania nowych uczniów',
@@ -149,9 +149,9 @@ const movnaTest: CaseStudyDefinition = {
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Level Up Test',
-        lead: 'Interaktywny placement-test jako pierwszy krok w lejku szkoły.',
+        lead: 'Interaktywny test poziomujący jako pierwszy krok do zapisu.',
         items: [
           'Scenariusz krok po kroku',
           'Nowoczesny interfejs',
@@ -162,10 +162,10 @@ const movnaTest: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Szkoła dostała wygodne narzędzie wstępnej oceny: automatyczny podział na poziomy, lepszy UX i silniejszy start nowych uczniów.',
+          'Szkoła dostała wygodne narzędzie wstępnej oceny: automatyczny podział na poziomy, większa wygoda i lepszy start nowych uczniów.',
       },
     },
     ru: {
@@ -321,49 +321,49 @@ const kls: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'KLS',
-      seoTitle: 'Case KLS: logistyka z Chin',
+      seoTitle: 'Strona dla firmy logistycznej KLS',
       heroTitle: 'KLS — strona logistyki: Chiny → Ukraina i świat',
       heroLead:
         'Strona firmy logistycznej z jasnym pozycjonowaniem: dostawa z Chin do Ukrainy i na świat. Od pierwszego ekranu do kontaktu i wyceny — bez zbędnej złożoności.',
       visitSite: 'Omów podobny projekt',
       stats: [
-        { value: '1', label: 'fokus: Chiny → UA / świat' },
+        { value: '1', label: 'kierunek: Chiny → UA / świat' },
         { value: '↑', label: 'ścieżka do wyceny' },
-        { value: '1', label: 'mobile-first hero' },
-        { value: '↑', label: 'zaufanie B2B do logistyki' },
+        { value: '1', label: 'wygoda na telefonie' },
+        { value: '↑', label: 'zaufanie klientów B2B' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu KLS',
         lead:
-          'Firmie logistycznej potrzebna była strona, która od razu tłumaczy geografię i usługę oraz obniża barierę zapytania.',
+          'Firma logistyczna potrzebowała strony, która od razu wyjaśnia kierunki i usługę oraz ułatwia wysłanie zapytania.',
         items: [
           'Pierwszy ekran: Chiny → Ukraina / świat',
           'Logistyka bez zbędnych komplikacji',
           'CTA: kontakt i wycena',
-          'Kluczowe mobile UX',
-          'Wizual skali międzynarodowych przewozów',
+          'Wygoda na telefonie',
+          'Grafika pokazująca skalę przewozów',
           'Krótka ścieżka do zgłoszenia',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla KLS',
-        lead: 'Landing/strona logistyki jako narzędzie pozyskania: mocny hero i dwie główne akcje.',
+        lead: 'Strona logistyczna do pozyskiwania klientów: mocny pierwszy ekran i dwa główne działania.',
         items: [
-          'Hero z pozycjonowaniem Chiny → UA / świat',
-          'Tekst zdejmujący strach przed złożoną logistyką',
+          'Pierwszy ekran z przekazem Chiny → UA / świat',
+          'Tekst, który oswaja złożoną logistykę',
           'CTA kontakt i wycena',
-          'Responsywny mobile-first UI',
-          'Wizual międzynarodowych przewozów',
+          'Interfejs projektowany najpierw na telefon',
+          'Grafiki międzynarodowych przewozów',
           'Struktura od poznania do zgłoszenia',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Firma dostała jasny cyfrowy fasad logistyki: geografia usługi, prostota i dwie krótkie ścieżki do kontaktu lub wyceny.',
+          'Firma dostała czytelną wizytówkę firmy logistycznej w sieci: geografia usługi, prostota i dwie krótkie ścieżki do kontaktu lub wyceny.',
       },
     },
     ru: {
@@ -520,46 +520,46 @@ const wayOfProcessing: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'WayOfProcessing',
-      seoTitle: 'Case WayOfProcessing: processing płatności',
-      heroTitle: 'WayOfProcessing — strona processingu płatności',
+      seoTitle: 'Strona dla firmy obsługującej płatności online',
+      heroTitle: 'WayOfProcessing — strona firmy obsługującej płatności',
       heroLead:
-        'Nowoczesna strona serwisu processingu płatności przez Stripe. Eksperckość, zaufanie i jasna prezentacja usług: podłączenie, korzyści, case’y i ścieżka do konsultacji.',
+        'Nowoczesna strona serwisu obsługi płatności przez Stripe. Kompetencje, zaufanie i jasna prezentacja usług: podłączenie, korzyści, przykłady wdrożeń i droga do konsultacji.',
       visitSite: 'Otwórz stronę',
       stats: [
-        { value: '1', label: 'fokus na Stripe processing' },
+        { value: '1', label: 'płatności przez Stripe' },
         { value: '↑', label: 'zaufanie przez liczby i korzyści' },
-        { value: '1', label: 'case’y dla różnych nisz' },
+        { value: '1', label: 'przykłady z różnych branż' },
         { value: '↑', label: 'ścieżka do konsultacji' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu WayOfProcessing',
         lead:
-          'Serwisowi płatności potrzebna była strona, która tłumaczy złożony produkt prosto i buduje zaufanie z jasną ścieżką do zgłoszenia.',
+          'Serwis płatności potrzebował strony, która prosto tłumaczy złożony produkt i buduje zaufanie z jasną ścieżką do zgłoszenia.',
         items: [
-          'Podkreślenie eksperckości',
+          'Pokazanie kompetencji',
           'Zrozumiały proces podłączenia',
           'Konkretne korzyści',
-          'Case’y dla różnych nisz',
+          'Przykłady dla różnych branż',
           'Zaufanie przez liczby i komunikację',
           'Główna akcja: konsultacja',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla WayOfProcessing',
-        lead: 'Strona B2B processingu jako lejek zaufania: usługi, proces, case’y i konsultacja.',
+        lead: 'Strona B2B budująca zaufanie: usługi, proces, przykłady i konsultacja.',
         items: [
-          'Pozycjonowanie processingu przez Stripe',
+          'Prezentacja obsługi płatności przez Stripe',
           'Struktura z wyjaśnieniem podłączenia',
           'Bloki korzyści i dowodów',
-          'Case’y dla różnych nisz',
+          'Przykłady dla różnych branż',
           'Pełna responsywność i szybkość',
           'CTA na konsultację',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'WayOfProcessing dostało stronę, która profesjonalnie prezentuje usługi, wzmacnia zaufanie i skuteczniej zamienia odwiedzających w zgłoszenia.',
@@ -719,49 +719,49 @@ const emviDigital: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'EMVI Digital',
-      seoTitle: 'Case EMVI Digital: strona agencji',
-      heroTitle: 'EMVI Digital — strona agencji content i e-commerce',
+      seoTitle: 'Strona internetowa dla agencji EMVI Digital',
+      heroTitle: 'EMVI Digital — strona agencji contentowej i e-commerce',
       heroLead:
-        'Nowoczesna strona agencji digital: stylowa wizualizacja, jasne usługi, case’y i pakiety współpracy. Struktura, responsywność i szybkość prowadzą do zgłoszenia.',
+        'Nowoczesna strona agencji marketingu internetowego: stylowa oprawa, jasne usługi, realizacje i pakiety współpracy. Struktura, responsywność i szybkość prowadzą do zgłoszenia.',
       visitSite: 'Otwórz stronę',
       stats: [
-        { value: '3', label: 'obszary: content, brand, e-com' },
+        { value: '3', label: 'obszary: treści, marka, e-commerce' },
         { value: '↑', label: 'stylowa prezentacja wizualna' },
         { value: '1', label: 'pakiety współpracy' },
         { value: '↑', label: 'ścieżka do zgłoszenia' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu EMVI Digital',
         lead:
-          'Agencji potrzebna była strona na poziomie usług, która szybko tłumaczy, z czym można przyjść.',
+          'Agencja potrzebowała strony na poziomie swoich usług, która szybko wyjaśnia, w czym pomaga.',
         items: [
-          'Wizual wzmacniający eksperckość',
+          'Oprawa graficzna podkreślająca kompetencje',
           'Usługi czytelne od razu',
-          'Case’y i pakiety współpracy',
+          'Realizacje i pakiety współpracy',
           'Struktura bez szumu',
           'Responsywność i szybkość',
           'Główna akcja: zgłoszenie',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla EMVI Digital',
-        lead: 'Strona agencji jako witryna eksperckości: usługi, case’y, pakiety i CTA.',
+        lead: 'Strona agencji jako wizytówka kompetencji: usługi, realizacje, pakiety i CTA.',
         items: [
           'Stylowy system wizualny',
           'Jasna prezentacja usług',
-          'Bloki case’ów i pakietów',
+          'Sekcje z realizacjami i pakietami',
           'Przemyślana struktura',
           'Responsywność i szybkie ładowanie',
           'Ścieżka od poznania agencji do zgłoszenia',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'EMVI Digital dostało stronę, która wzmacnia eksperckość, profesjonalnie prezentuje usługi i skuteczniej konwertuje odwiedzających.',
+          'EMVI Digital dostało stronę, która podkreśla kompetencje, profesjonalnie prezentuje usługi i skuteczniej zamienia odwiedzających w klientów.',
       },
     },
     ru: {
@@ -917,24 +917,24 @@ const topTrendShop: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'TopTrendShop',
-      seoTitle: 'Case TopTrendShop: e-commerce pod oferty',
-      heroTitle: 'TopTrendShop — e-commerce pod oferty i skalę',
+      seoTitle: 'Sklep internetowy pod reklamy — TopTrendShop',
+      heroTitle: 'TopTrendShop — sklep internetowy gotowy na rozwój',
       heroLead:
-        'Pełny sklep internetowy pod biznes produktowy: szybki start ofert, testy kreacji i stabilny plus. Wygodny panel, kategorie, wyszukiwanie i ulubione.',
+        'Pełny sklep internetowy dla firmy sprzedającej produkty: szybkie uruchamianie ofert, testy reklam i stabilna praca. Wygodny panel, kategorie, wyszukiwanie i ulubione.',
       visitSite: 'Omów podobny projekt',
       stats: [
         { value: '↑', label: 'szybki start ofert' },
-        { value: '1', label: 'panel pod ruch z reklam' },
-        { value: '↑', label: 'kategorie pod nisze i lejki' },
+        { value: '1', label: 'panel do obsługi reklam' },
+        { value: '↑', label: 'kategorie dla różnych branż' },
         { value: '1', label: 'wyszukiwanie + ulubione' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu TopTrendShop',
         lead:
-          'Biznesowi produktowemu potrzebny był sklep odporny na ruch z reklam i pozwalający szybko zmieniać oferty, ceny i kreacje.',
+          'Firma potrzebowała sklepu odpornego na ruch z reklam, który pozwala szybko zmieniać oferty, ceny i kreacje.',
         items: [
-          'Szybki start i test powiązań reklamowych',
+          'Szybki start i testy zestawów reklamowych',
           'Panel: produkty, ceny, kreacje w minuty',
           'Kolejność produktów pod ruch z reklam',
           'Logiczne kategorie pod różne nisze',
@@ -943,23 +943,23 @@ const topTrendShop: CaseStudyDefinition = {
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla TopTrendShop',
-        lead: 'E-commerce pod szybkość operacyjną: od panelu po strukturę katalogu.',
+        lead: 'Sklep nastawiony na szybką obsługę: od panelu po strukturę katalogu.',
         items: [
           'Pełny sklep pod skalowanie ofert',
           'Panel admina: produkty, ceny, kreacje, kolejność',
-          'Kategorie pod nisze, lejki i hipotezy',
+          'Kategorie pod nisze, lejki i testy',
           'Wbudowane wyszukiwanie',
-          'Ulubione do dociśnięcia zakupu',
+          'Ulubione, które pomagają wrócić do zakupu',
           'Architektura gotowa na piki ruchu',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Sklep wytrzymuje ruch z reklam, nie traci leadów i jest gotowy skalować skuteczne powiązania.',
+          'Sklep wytrzymuje ruch z reklam, nie gubi zamówień i jest gotowy na zwiększanie skutecznych kampanii.',
       },
     },
     ru: {
@@ -1116,10 +1116,10 @@ const journeyZavadska: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Journey Course',
-      seoTitle: 'Case Journey: strona kursu + bot Telegram',
+      seoTitle: 'Sprzedaż kursu online: strona i bot Telegram',
       heroTitle: 'Journey — strona kursu + WayForPay + bot dostępu',
       heroLead:
-        'Start kursu online bez technicznego bólu głowy: strona, płatność WayForPay i bot Telegram, który daje dostęp i codziennie wysyła materiały.',
+        'Uruchomienie kursu online bez problemów technicznych: strona, płatność WayForPay i bot Telegram, który daje dostęp i codziennie wysyła materiały.',
       visitSite: 'Otwórz projekt',
       stats: [
         { value: '3', label: 'warstwy: strona + płatność + bot' },
@@ -1128,23 +1128,23 @@ const journeyZavadska: CaseStudyDefinition = {
         { value: '↑', label: 'automatyczny dostęp' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu Journey Course',
         lead:
-          'Ekspertce potrzebny był start kursu bez ręcznego wydawania dostępu i materiałów — jeden kontur od płatności do codziennej nauki.',
+          'Ekspertka potrzebowała uruchomić kurs bez ręcznego wydawania dostępu i materiałów — jeden proces od płatności do codziennej nauki.',
         items: [
           'Strona sprzedaje kurs i prowadzi do płatności',
           'Płatność przez WayForPay',
           'Automatyczny dostęp po płatności',
-          'Codzienne materiały w Telegram',
-          '7 dni nauki bez managera',
+          'Codzienne materiały na Telegramie',
+          '7 dni nauki bez udziału obsługi',
           'Start bez technicznej rutyny',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla Journey Course',
-        lead: 'Połączenie strona + płatność + bot: od zakupu do codziennej dostawy treści.',
+        lead: 'Połączenie strona + płatność + bot: od zakupu do codziennego wysyłania materiałów.',
         items: [
           'Strona kursu jako punkt sprzedaży',
           'Integracja WayForPay',
@@ -1155,10 +1155,10 @@ const journeyZavadska: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Gotowy kontur startu kursu: płatność → dostęp → 7 dni nauki w bocie. Ekspertka sprzedaje bez technicznej rutyny przy każdym uczniu.',
+          'Gotowy proces sprzedaży kursu: płatność → dostęp → 7 dni nauki w bocie. Ekspertka sprzedaje bez technicznej rutyny przy każdym uczniu.',
       },
     },
     ru: {
@@ -1315,49 +1315,49 @@ const butenkoFit: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'ButenkoFit',
-      seoTitle: 'Case ButenkoFit: strona trenerki pilates',
+      seoTitle: 'Strona internetowa dla trenerki pilates',
       heroTitle: 'ButenkoFit — strona certyfikowanej trenerki pilates',
       heroLead:
-        'Strona dla Julii ButenkoFit, która oddaje vibe ekspertki: zamiast jednego długiego landingu — osobne strony programów, powietrze, jakościowe zdjęcia i bloki odpowiadające na pytania przed zapisem.',
+        'Strona dla Julii ButenkoFit, która oddaje styl trenerki: zamiast jednej długiej strony — osobne strony programów, przestrzeń, dobre zdjęcia i sekcje odpowiadające na pytania przed zapisem.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '↑', label: 'osobne strony programów' },
         { value: '1', label: 'minimum wizualnego szumu' },
         { value: '24/7', label: 'autonomiczna sprzedaż kursów' },
-        { value: '↑', label: 'przeniesiony vibe marki' },
+        { value: '↑', label: 'zachowany styl marki' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: 'Wyzwanie projektu ButenkoFit',
         lead:
-          'Głównym wyzwaniem było nie tylko napisać kod, lecz oddać vibe Julii: eksperckość, spokój i jasny wybór programu.',
+          'Głównym wyzwaniem było nie tylko napisać kod, lecz oddać styl Julii: kompetencje, spokój i jasny wybór programu.',
         items: [
-          'Jeden długi landing gubił programy',
-          'Potrzebna jasna struktura pod każdy request',
-          'Wizual z powietrzem i jakościowymi zdjęciami',
-          'Bloki zamykające pytania przed zapisem',
+          'Na jednej długiej stronie programy ginęły',
+          'Potrzebna jasna struktura dla każdej potrzeby',
+          'Lekka oprawa i dobre zdjęcia',
+          'Sekcje odpowiadające na pytania przed zapisem',
           'Autonomiczna sprzedaż kursów',
           'Spójna marka osobista trenerki',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Rozwiązanie dla ButenkoFit',
-        lead: 'Wielo-stronicowa strona marki pilates: programy, eksperckość i spokojna sprzedaż 24/7.',
+        lead: 'Wielostronicowa strona marki pilates: programy, kompetencje i spokojna sprzedaż 24/7.',
         items: [
           'Osobne strony pod każdy program',
-          'Minimum szumu, powietrze i zdjęcia',
-          'Treściowe bloki pod typowe pytania',
-          'Struktura pomagająca wybrać request',
-          'Autonomiczne narzędzie prezentacji eksperckości',
+          'Minimum zbędnych elementów, przestrzeń i zdjęcia',
+          'Treści odpowiadające na typowe pytania',
+          'Struktura pomagająca wybrać właściwy program',
+          'Autonomiczne narzędzie prezentujące kompetencje',
           'Krótka ścieżka do zapisu / zakupu kursu',
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
-          'Autonomiczne narzędzie, które prezentuje eksperckość Julii i sprzedaje kursy 24/7 — z jasną strukturą programów i mocnym feelingiem marki.',
+          'Autonomiczne narzędzie, które prezentuje kompetencje Julii i sprzedaje kursy 24/7 — z jasną strukturą programów i wyraźnym charakterem marki.',
       },
     },
     ru: {
