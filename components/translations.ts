@@ -208,7 +208,7 @@ export const translations = {
         items: [
           {
             question: 'Як почати роботу над проектом?',
-            answer: 'Надішліть нам заявку через форму на сайті або зв\'яжіться з нами в Telegram/WhatsApp. Ми проведимо безкоштовну консультацію для визначення найкращого рішення для вашого бізнесу.'
+            answer: 'Надішліть нам заявку через форму на сайті або зв\'яжіться з нами в Telegram/WhatsApp. Ми проведемо безкоштовну консультацію для визначення найкращого рішення для вашого бізнесу.'
           },
           {
             question: 'Скільки часу займає розробка?',
@@ -2016,7 +2016,7 @@ export const translations = {
         designer: 'W zespole mamy projektanta UI/UX: logo, identyfikacja wizualna, projektowanie stron i aplikacji mobilnych.',
         crm: 'Umiejętność pracy z systemami CRM, usługami Google do dokumentacji i innymi serwisami, które mają API.',
         stores: 'Tworzymy różne sklepy internetowe, aby zwiększyć sprzedaż.',
-        payments: 'Mamy doświadczenie w pracy z różnymi serwisami płatniczymi, takimi jak Przelewy24, MonoPay, LiqPay, WayForPay, i możemy zintegrować płatności kryptowalutowe w Twoim serwisie.',
+        payments: 'Mamy doświadczenie w pracy z różnymi serwisami płatniczymi, takimi jak Stripe, Przelewy24, MonoPay, LiqPay, WayForPay, i możemy zintegrować płatności kryptowalutowe w Twoim serwisie.',
         speed: 'Szybkość: wykonujemy zadania szybko bez utraty jakości.',
         individual: 'Indywidualne podejście: dostosowujemy każdy projekt do Twoich potrzeb.'
       },
@@ -2063,7 +2063,7 @@ export const translations = {
           },
           {
             question: 'Czy można zintegrować z istniejącymi systemami?',
-            answer: 'Tak, mamy doświadczenie w integracji z systemami CRM, serwisami płatniczymi (Przelewy24, Monobank, LiqPay, WayForPay), usługami Google i innymi API. Możemy dostosować rozwiązania do Twoich istniejących narzędzi.'
+            answer: 'Tak, mamy doświadczenie w integracji z systemami CRM, serwisami płatniczymi (Stripe, Przelewy24, Monobank, LiqPay, WayForPay), usługami Google i innymi API. Możemy dostosować rozwiązania do Twoich istniejących narzędzi.'
           },
           {
             question: 'Czy pracujecie z zagranicznymi klientami?',

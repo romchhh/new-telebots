@@ -1125,7 +1125,7 @@ const journeyZavadska: CaseStudyDefinition = {
         { value: '3', label: 'warstwy: strona + płatność + bot' },
         { value: '1', label: 'płatność WayForPay' },
         { value: '7', label: 'dni nauki w bocie' },
-        { value: '↑', label: 'autowyadanie dostępu' },
+        { value: '↑', label: 'automatyczny dostęp' },
       ],
       challenge: {
         eyebrow: '/ CHALLENGE',
@@ -1148,7 +1148,7 @@ const journeyZavadska: CaseStudyDefinition = {
         items: [
           'Strona kursu jako punkt sprzedaży',
           'Integracja WayForPay',
-          'Bot z autowyadaniem dostępu',
+          'Bot z automatycznym dostępem',
           'Codzienna wysyłka materiałów',
           'Scenariusz 7 dni nauki',
           'Autonomiczny cykl bez ręcznej obsługi',

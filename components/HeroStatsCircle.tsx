@@ -43,13 +43,13 @@ export default function HeroStatsCircle({ startDate, duration }: HeroStatsCircle
                 style={montserrat}
               >
                 {startDate.label}
-              </span>
+              </span>{' '}
               <span
                 className="max-w-full text-[11px] font-semibold uppercase leading-[1.15] text-white sm:text-sm md:text-lg lg:text-xl xl:text-2xl"
                 style={montserrat}
               >
                 {startDate.value}
-              </span>
+              </span>{' '}
             </div>
 
             {/* Нижній лівий кут — подалі від центру (pt + pr) */}
@@ -59,13 +59,13 @@ export default function HeroStatsCircle({ startDate, duration }: HeroStatsCircle
                 style={montserrat}
               >
                 {duration.label}
-              </span>
+              </span>{' '}
               <span
                 className="max-w-full text-[11px] font-semibold uppercase leading-[1.15] text-white sm:text-sm md:text-lg lg:text-xl xl:text-2xl"
                 style={montserrat}
               >
                 {duration.value}
-              </span>
+              </span>{' '}
             </div>
 
             <div aria-hidden />

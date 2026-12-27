@@ -135,12 +135,12 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         question: 'Ile trwa rozwój?',
         answer:
-          'MVP często jest gotowy w 3–10 dni. Złożone integracje i customowy admin — 2–4 tygodnie. Start rozmowy — w ciągu 24 godzin.',
+          'MVP często jest gotowy w 3–10 dni. Złożone integracje i dedykowany panel — 2–4 tygodnie. Start rozmowy — w ciągu 24 godzin.',
       },
       {
         question: 'Czy można podłączyć płatności i CRM?',
         answer:
-          'Tak. Podłączamy systemy płatności oraz CRM/arkusze pod Twój proces sprzedaży. Jeśli potrzebna jest customowa integracja — też ją robimy.',
+          'Tak. Podłączamy systemy płatności oraz CRM/arkusze pod Twój proces sprzedaży. Jeśli potrzebna jest niestandardowa integracja — też ją robimy.',
       },
       {
         question: 'Czy potrzebny jest osobny serwer?',
@@ -306,7 +306,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     intro:
       'Budujemy e-commerce wygodny dla kupującego i dla Ciebie: katalog, filtry, koszyk, płatności, statusy zamówień oraz integracje z dostawą lub CRM.',
     lead:
-      'Customowy sklep ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub UX marki. Budujemy katalog i checkout tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
+      'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub UX marki. Budujemy katalog i checkout tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
     benefitsTitle: 'Co dostajesz w sklepie',
     benefits: [
       'Katalog z wariantami produktów, wyszukiwaniem i filtrami',
@@ -380,7 +380,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         title: 'Dla kogo ma sens sklep na zamówienie',
         paragraphs: [
-          'Custom ma sens, gdy szablon SaaS blokuje logikę cen, opcje lub potrzebny UX.',
+          'Sklep na zamówienie ma sens, gdy szablon SaaS blokuje logikę cen, opcje lub potrzebny UX.',
           'Niewielki asortyment można zacząć lżejszym formatem i skalować do pełnego sklepu.',
           'Na starcie ustalamy encje: produkty, warianty, dostawa, płatności, role — żeby nie przepisywać checkoutu w środku projektu.',
         ],

@@ -141,7 +141,7 @@ export default function SitePageShell({
         }
       >
         <a href="#main-content" className="skip-link">
-          {lang === 'pl' ? 'Przejdź do treści' : 'Skip to main content'}
+          {{ uk: 'Перейти до вмісту', en: 'Skip to main content', pl: 'Przejdź do treści', ru: 'Перейти к содержимому' }[lang]}
         </a>
         <div id="main-content">{children}</div>
       </SiteChromeFrame>

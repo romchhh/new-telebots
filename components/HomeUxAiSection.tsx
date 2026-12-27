@@ -19,10 +19,10 @@ const COPY: Record<Language, UxCopy> = {
     heading: ['Дизайн', 'Розробка сайтів'],
     sub: ['від Figma до продакшену', 'одна команда TeleBots для дизайну та коду'],
     cards: [
-      { value: 'x3', title: 'Швидша здача', metric: 'Delivery Time' },
-      { value: null, title: 'UX під конверсію', metric: 'Conversion Rate' },
-      { value: '90+', title: 'Швидкі сторінки', metric: 'Page Speed' },
-      { value: null, title: 'Чистий бренд і UI', metric: 'Design System' },
+      { value: 'x3', title: 'Швидша здача', metric: 'Термін здачі' },
+      { value: null, title: 'UX під конверсію', metric: 'Конверсія' },
+      { value: '90+', title: 'Швидкі сторінки', metric: 'Швидкість сторінки' },
+      { value: null, title: 'Чистий бренд і UI', metric: 'Дизайн-система' },
     ],
   },
   en: {
@@ -49,10 +49,10 @@ const COPY: Record<Language, UxCopy> = {
     heading: ['Дизайн', 'Разработка сайтов'],
     sub: ['от Figma до продакшена', 'одна команда TeleBots для дизайна и кода'],
     cards: [
-      { value: 'x3', title: 'Быстрее сдача', metric: 'Delivery Time' },
-      { value: null, title: 'UX под конверсию', metric: 'Conversion Rate' },
-      { value: '90+', title: 'Быстрые страницы', metric: 'Page Speed' },
-      { value: null, title: 'Чистый бренд и UI', metric: 'Design System' },
+      { value: 'x3', title: 'Быстрее сдача', metric: 'Срок сдачи' },
+      { value: null, title: 'UX под конверсию', metric: 'Конверсия' },
+      { value: '90+', title: 'Быстрые страницы', metric: 'Скорость страницы' },
+      { value: null, title: 'Чистый бренд и UI', metric: 'Дизайн-система' },
     ],
   },
 };

@@ -679,7 +679,7 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       ['Custom CRM', 'Studio', 'ACL'],
       'Кастомне ТЗ • Каталог • Ліди • Ролі',
       'Custom brief • Catalog • Leads • Roles',
-      'Custom pod studio: katalog, kolejka zapytań, role ACL',
+      'System dla studia: katalog, kolejka zapytań, role ACL',
       'Кастом под студию: каталог, очередь запросов, роли ACL',
       ['Custom CRM', 'Studio', 'ACL'],
       ['Custom CRM', 'Студия', 'ACL'],
@@ -699,7 +699,7 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       ['Custom CRM', 'Farm', 'Roles'],
       'Кастомне ТЗ • 2 зони • Ролі • KPI',
       'Custom brief • 2 zones • Roles • KPI',
-      'Custom pod firmę: strefa farm + CRM i 4 role',
+      'CRM dla firmy: strefa farm + CRM i 4 role',
       'Кастом под компанию: фарм-зона + CRM и 4 роли',
       ['Custom CRM', 'Farm', 'Role'],
       ['Custom CRM', 'Фарм', 'Роли'],
@@ -719,7 +719,7 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
       ['Custom CRM', 'Sales', 'Insights'],
       'Кастомне ТЗ • Виручка • Реферали • Insights',
       'Custom brief • Revenue • Referrals • Insights',
-      'Custom pod e-commerce: KPI sprzedaży/marketingu i SKU',
+      'System dla e-commerce: KPI sprzedaży, marketingu i SKU',
       'Кастом под e-commerce: sales/marketing KPI и SKU',
       ['Custom CRM', 'Sales', 'Insights'],
       ['Custom CRM', 'Продажи', 'Insights'],
@@ -753,17 +753,57 @@ const PL_HIGHLIGHTS: Record<string, string> = {
   'elf-duck-crm': 'Brief na zamówienie • Przychód • Polecenia • Analizy',
 };
 
+/** Polskie nazwy tagów, które w danych są po angielsku. */
+const PL_TAGS: Record<string, string> = {
+  Website: 'Strona', Booking: 'Rezerwacje', Education: 'Edukacja', 'Personal brand': 'Marka osobista',
+  Auto: 'Motoryzacja', Logistics: 'Logistyka', Agency: 'Agencja', Brand: 'Marka', Psychology: 'Psychologia',
+  Clinic: 'Klinika', Healthcare: 'Zdrowie', Fashion: 'Moda', Tactical: 'Odzież taktyczna', Admin: 'Panel',
+  'Custom CRM': 'CRM na zamówienie', Sales: 'Sprzedaż', Role: 'Role',
+};
+
+const RU_HIGHLIGHTS: Record<string, string> = {
+  'nieznany-piekarz': 'Оплата онлайн • Карта локаций • PL/EN • Telegram-алерты',
+  'chars-kyiv': 'Каталог • Оплата онлайн • Админка • Telegram-алерты',
+  'newlineschool': 'Пробные уроки • Тест уровня • SEO-блог',
+  'butenko-fit': 'Страницы программ • Свободная вёрстка • Продажи 24/7',
+  'wesauto': 'Кейсы • Видеоотзывы • Формы заявок',
+  'carbit': 'Фильтры • Уведомления • Тарифы',
+  'movna-test': 'Пошаговый тест • Автоматический уровень • Адаптив',
+  'wayofprocessing': 'Онбординг • Преимущества • Кейсы • Консультация',
+  '13pm': 'Каталог • Линейки • Акции • Оформление заказа',
+  'kls': 'Контакты • Расчёт стоимости • Мобильный первый экран',
+  'emvi-digital': 'Услуги • Кейсы • Пакеты • Заявки',
+  'litun-edu': 'Экспертиза • Соцдоказательства • Запись на консультацию',
+  'zavadska': 'Доверие • Онлайн-запись • Экспертиза',
+  'dente': 'Доверие • Запись • Премиальный дизайн',
+  'toptrendshop': 'Быстрые офферы • Админка • Поиск • Избранное',
+  'royal-academy': 'Сильный первый экран • Призывы к действию • Запись',
+  'kreona': 'Каталог • Заявки • Международная логистика',
+  'lumen-crm': 'Индивидуальный бриф • Каталог • Лиды • Роли',
+  'adfocus-crm': 'Индивидуальный бриф • 2 зоны • Роли • KPI',
+  'elf-duck-crm': 'Индивидуальный бриф • Выручка • Рефералы • Аналитика',
+};
+
+/** Na polskiej wersji najpierw pokazujemy realizacje dla klientów z Polski. */
+const PL_FIRST = ['emaro-autocare', 'nieznany-piekarz'];
+
 export function getPortfolioCards(lang: Lang): Array<
   PortfolioCard & { title: string; subtitle: string; tags: string[]; highlights: string }
 > {
-  return PORTFOLIO_CARDS.map((card) => {
+  const rank = (id: string) => (PL_FIRST.includes(id) ? 0 : 1);
+  const ordered =
+    lang === 'pl' ? [...PORTFOLIO_CARDS].sort((a, b) => rank(a.id) - rank(b.id)) : PORTFOLIO_CARDS;
+  return ordered.map((card) => {
     const c = card.copy[lang] || card.copy.uk;
     return {
       ...card,
       title: c.title,
       subtitle: c.subtitle,
-      tags: c.tags,
-      highlights: (lang === 'pl' && PL_HIGHLIGHTS[card.id]) || c.highlights,
+      tags: lang === 'pl' ? c.tags.map((tag) => PL_TAGS[tag] ?? tag) : c.tags,
+      highlights:
+        (lang === 'pl' && PL_HIGHLIGHTS[card.id]) ||
+        (lang === 'ru' && RU_HIGHLIGHTS[card.id]) ||
+        c.highlights,
     };
   });
 }
