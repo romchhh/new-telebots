@@ -124,11 +124,11 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
   },
   pl: {
     chatbots: {
-      title: 'Chatbot dla firm: bot Telegram od 400 zł',
+      title: 'Chatbot dla firmy: tworzenie botów od 400 zł',
       description:
         'Chatbot dla firm od 400 zł (od $100): bot Telegram zbiera zapytania, przyjmuje płatność i zapisuje zamówienie w CRM. Na rozmowie rozpisujemy scenariusz i podajemy termin.',
       keywords:
-        'kup chatbota, bot Telegram na zamówienie, cena bota Telegram, chatbot dla firmy, płatności w bocie, TeleBots',
+        'chatbot, chatbot dla firm, tworzenie chatbotów, bot na Telegramie, bot Telegram na zamówienie, cena bota Telegram, chatbot dla firmy, płatności w bocie, TeleBots',
       openGraphTitle: 'Bot Telegram od $100',
       openGraphDescription:
         'Zapytania, płatności i CRM na Telegramie. Prosty scenariusz da się złożyć w dobę.',
@@ -144,32 +144,32 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'Landing page, strona firmowa albo sklep. Po krótkim briefie podajemy budżet i termin.',
     },
     design: {
-      title: 'Projektowanie logo i UI/UX',
+      title: 'Projektowanie logo i identyfikacji wizualnej',
       description:
-        'Logo, identyfikacja i makiety stron w Figma. Dostajesz pliki pod wdrożenie, nie obrazek do Instagrama. Dwie–trzy rundy poprawek w uzgodnionym zakresie.',
+        'Projektowanie logo dla firmy od $150 (ok. 600 zł), identyfikacja wizualna, księga znaku i UI/UX w Figma. Dwie–trzy rundy poprawek w uzgodnionym zakresie.',
       keywords:
-        'projekt logo, identyfikacja wizualna, UI UX, brand book, makiety Figma, TeleBots',
+        'projektowanie logo, logo dla firmy, identyfikacja wizualna, księga znaku, projekt logo cena, UI UX, TeleBots',
       openGraphTitle: 'Logo i makiety w Figma',
       openGraphDescription:
         'Logo, kolory, fonty i ekrany. Da się je oddać do wdrożenia bez domysłów.',
     },
     apps: {
-      title: 'Tworzenie aplikacji na iOS i Android',
+      title: 'Tworzenie aplikacji mobilnych na iOS i Android',
       description:
-        'Aplikacje mobilne na iOS i Android: MVP w kilka tygodni, płatności, push, konto oraz publikacja w App Store i Google Play.',
+        'Tworzenie aplikacji mobilnych dla firm na iOS i Android: MVP w kilka tygodni, płatności, push, konto oraz publikacja w App Store i Google Play.',
       keywords:
-        'aplikacja mobilna, aplikacja iOS, aplikacja Android, React Native, Flutter, MVP aplikacji, TeleBots',
+        'tworzenie aplikacji mobilnych, tworzenie aplikacji, aplikacja mobilna dla firmy, aplikacja iOS, aplikacja Android, React Native, Flutter, MVP aplikacji, TeleBots',
       openGraphTitle: 'Aplikacje na iOS i Android',
       openGraphDescription:
         'MVP, katalog, konto, płatności i push. Po briefie podajemy technologie, termin i budżet.',
     },
     crm: {
-      title: 'CRM na zamówienie dla firm od $750',
+      title: 'System CRM dla firm na zamówienie | od $750',
       description:
-        'CRM na zamówienie dla firm: własne moduły, role, KPI i integracje. Uprawnienia według struktury firmy, migracja z arkuszy. Pierwsza wersja w 3–8 tygodni — budżet po briefie.',
+        'Dedykowany system CRM dla firmy: własne moduły, role, KPI i integracje, migracja z arkuszy. Pierwsza wersja w 3–8 tygodni. Kod i dane należą do Ciebie.',
       keywords:
-        'tworzenie crm, crm na zamówienie, system crm, lejek sprzedaży crm, integracja crm telegram, TeleBots',
-      openGraphTitle: 'CRM na zamówienie dla Twojej firmy od $750',
+        'system crm, crm dla firm, dedykowany crm, crm na zamówienie, tworzenie crm, lejek sprzedaży crm, integracja crm telegram, TeleBots',
+      openGraphTitle: 'System CRM dla Twojej firmy od $750',
       openGraphDescription:
         'CRM pod specyfikację Twojej firmy — nie szablon SaaS. Kod i dane są Twoje. Lumen, AdFocus, Elf Duck w portfolio.',
     },

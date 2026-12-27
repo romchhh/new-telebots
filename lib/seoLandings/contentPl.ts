@@ -304,7 +304,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       'tworzenie sklepów internetowych, sklep internetowy dla firmy, stworzyć sklep online, e-commerce Next.js, sklep z płatnością, cena sklepu internetowego, TeleBots',
     h1: 'Tworzenie sklepów internetowych — od $400 (ok. 1600 zł)',
     intro:
-      'Budujemy e-commerce wygodny dla kupującego i dla Ciebie: katalog, filtry, koszyk, płatności, statusy zamówień oraz integracje z dostawą lub CRM.',
+      'Tworzenie sklepu internetowego, wygodnego dla kupującego i dla Ciebie, obejmuje: katalog, filtry, koszyk, płatności, statusy zamówień oraz integracje z dostawą lub CRM.',
     lead:
       'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub wygląd i wygodę marki. Budujemy katalog i koszyk tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
     benefitsTitle: 'Co dostajesz w sklepie',
