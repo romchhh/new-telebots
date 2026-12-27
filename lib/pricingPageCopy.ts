@@ -407,78 +407,78 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
   pl: {
     metaTitle: 'Ile kosztuje strona internetowa? Cennik',
     metaDescription:
-      'Landing od 600 zł ($150), sklep od 1600 zł ($400), strona firmowa od 2000 zł ($500), chatbot od 400 zł ($100). Przejrzyste pakiety. Darmowa konsultacja i wycena projektu — TeleBots.',
+      'Landing page od 600 zł ($150), sklep od 1600 zł ($400), strona firmowa od 2000 zł ($500), chatbot od 400 zł ($100). Darmowa konsultacja i wycena.',
     metaKeywords:
-      'koszt strony www, landing page cena, sklep internetowy wycena, cena strony internetowej, projektowanie UI UX cena, chatbot dla firmy cena, TeleBots',
+      'ile kosztuje strona internetowa, cena strony internetowej, landing page cena, sklep internetowy cena, projektowanie UI UX cena, chatbot dla firm cena, TeleBots',
     h1: 'Ile kosztuje strona internetowa? Cennik',
     subtitle:
-      'Landing page od 150 USD (ok. 600 zł), sklep internetowy od 400 USD (ok. 1600 zł). Dokładną wycenę podajemy po bezpłatnej konsultacji.',
+      'Landing page od 150 USD (ok. 600 zł), sklep internetowy od 400 USD (ok. 1600 zł). Dokładną cenę strony lub sklepu podajemy po bezpłatnej konsultacji.',
     intro:
-      'Na tej stronie zebraliśmy orientacyjne przedziały cenowe dla stron, sklepów, chatbotów i designu. Chatbot startuje od $100–200 (pakiet LITE), PRO z płatnością to $200–300, a CUSTOM od $300 — nie „od $300 za każdego bota”. Obok dolarów podajemy orientacyjne złotówki (ok. 4 zł za $1); faktura może być w USD albo w PLN według kursu z dnia.',
+      'Ile kosztuje strona internetowa, sklep, chatbot i projekt graficzny? Zebraliśmy tu orientacyjne przedziały cenowe. Chatbot startuje od $100–200 (pakiet LITE), PRO z płatnością to $200–300, a CUSTOM od $300 — nie „od $300 za każdego bota”. Obok dolarów podajemy orientacyjne złotówki (ok. 4 zł za $1); faktura może być w USD albo w PLN według kursu z dnia wystawienia.',
     introSecondary:
-      'TeleBots realizuje nowoczesne strony i sklepy (m.in. Next.js), chatboty z CRM i płatnościami, a także UI/UX i branding. Współpracujemy z klientami z Ukrainy i zagranicą; komunikacja po ukraińsku, angielsku, polsku i rosyjsku. Projekty od landingów po rozbudowane e-commerce. Poniżej: strukturalne widełki i czynniki kosztów — przydatne przy zapytaniach typu „ile kosztuje strona internetowa” czy „cena sklepu online”.',
+      'TeleBots tworzy nowoczesne strony i sklepy internetowe (m.in. w Next.js), chatboty z CRM i płatnościami, a także projekty UI/UX i identyfikację wizualną. Współpracujemy z klientami z Ukrainy i zagranicą; komunikacja po ukraińsku, angielsku, polsku i rosyjsku. Realizujemy projekty od landing page po rozbudowane sklepy internetowe. Poniżej znajdziesz widełki cenowe i czynniki, od których zależy cena strony internetowej i sklepu.',
     paymentAndEstimate:
-      'Płatności zwykle dzielimy na etapy: przed startem i po odbiorze lub sprintami przy większych systemach. Możliwy przelew na działalność jednoosobową, faktura dla firm oraz płatności międzynarodowe po uzgodnieniu. Po krótkim briefie podajemy orientacyjny harmonogram i budżet. Kwoty w tabeli są w USD i orientacyjnie w PLN (ok. 4 zł/$); na fakturze obowiązuje kurs z dnia.',
+      'Płatności zwykle dzielimy na etapy: przed startem i po odbiorze, a przy większych systemach po sprintach. Możliwy jest przelew na konto jednoosobowej działalności, faktura dla firm oraz płatności międzynarodowe po uzgodnieniu. Po krótkim briefie podajemy orientacyjny harmonogram i budżet. Kwoty w tabeli są w USD i orientacyjnie w PLN (ok. 4 zł/$); na fakturze obowiązuje kurs z dnia.',
     plansBlockTitle: 'Skąd biorą się te ceny i co obejmują',
     plansBlockIntro:
-      'Poniżej oficjalne orientacyjne widełki TeleBots w dolarach USA ($). To nie sztywny cennik, lecz typowe pakiety, które regularnie realizujemy. Dokładną kwotę ustalamy po bezpłatnym briefie i uzgodnionym zakresie — bez ukrytych pozycji.',
+      'Poniżej oficjalne orientacyjne widełki TeleBots w dolarach USA ($). To nie jest sztywny cennik, lecz typowe pakiety, które regularnie realizujemy. Dokładną kwotę ustalamy po bezpłatnym briefie i uzgodnionym zakresie — bez ukrytych pozycji.',
     plansBlockItems: [
       'Kwoty to przedziały „od–do” za pakiet — w tabeli widać, co wchodzi w LITE, PRO, CUSTOM lub LANDING, BUSINESS, E-COMMERCE itd.',
-      'W cenę rozwoju zwykle wchodzi: projekt/wdrożenie, programowanie, podstawowe testy i przekazanie. Hosting, domena i płatne API — osobno lub po uzgodnieniu.',
-      'Dodatkowe integracje (CRM, płatności, magazyn, AI, wielojęzyczność) i krótkie terminy mogą zmienić finalną cenę w widełkach lub powyżej.',
+      'W cenę zwykle wchodzą: projekt i wdrożenie, programowanie, podstawowe testy oraz przekazanie. Hosting, domena i płatne API są rozliczane osobno lub po uzgodnieniu.',
+      'Dodatkowe integracje (CRM, płatności, magazyn, AI, wielojęzyczność) i krótkie terminy mogą zmienić cenę końcową w ramach widełek lub ponad nie.',
       'Dla klientów z Ukrainy możliwa płatność w UAH po kursie z dnia faktury. Szczegóły — w ofercie po konsultacji.',
     ],
     factorsTitle: 'Co najbardziej wpływa na koszt',
     factorsItems: [
       'Zakres integracji: CRM, płatności, magazyn, piksele reklamowe, API i liczba systemów zewnętrznych.',
       'Liczba unikalnych szablonów, wersji językowych i ról użytkowników.',
-      'Stopień customizacji designu vs szablony oraz liczba iteracji po akceptacji makiet.',
-      'Terminy: krótkie deadliny często wymagają pracy równoległej i wyższego budżetu.',
-      'Wsparcie po wdrożeniu: tylko krytyczne poprawki, regularne aktualizacje lub pełny retainer z priorytetem.',
+      'Stopień indywidualizacji projektu w porównaniu z szablonem oraz liczba rund poprawek po akceptacji makiet.',
+      'Terminy: krótkie terminy często wymagają pracy równoległej i wyższego budżetu.',
+      'Wsparcie po wdrożeniu: tylko krytyczne poprawki, regularne aktualizacje lub stały abonament z priorytetem.',
     ],
     factorsClosing:
-      'Dwa „sklepy internetowe” mogą mocno różnić się kosztem: w jednym 200 SKU w dwóch językach bez magazynu, w drugim synchronizacja z ERP, kody promocyjne i stany na żywo.',
+      'Dwa „sklepy internetowe” mogą mocno różnić się ceną: w jednym jest 200 produktów w dwóch językach bez obsługi magazynu, w drugim synchronizacja z ERP, kody promocyjne i stany magazynowe na żywo.',
     timelineTitle: 'Terminy i fazy',
     timelineParagraphs: [
-      'Typowy landing lub niewielka strona firmowa: ok. 2–6 tygodni od zamkniętego zakresu i treści. Średni e-commerce często 6–12 tygodni w zależności od integracji i testów płatności.',
-      'Chatbot z płatnością i CRM: prototyp → development → testy na staging → produkcja; większe systemy mogą pracować w sprintach 2-tygodniowych.',
+      'Typowy landing page lub niewielka strona firmowa: ok. 2–6 tygodni od zamkniętego zakresu i treści. Średni sklep internetowy to często 6–12 tygodni w zależności od integracji i testów płatności.',
+      'Chatbot z płatnością i CRM: prototyp → programowanie → testy w środowisku testowym → wdrożenie; większe systemy możemy realizować w 2-tygodniowych sprintach.',
     ],
     supportTitle: 'Wsparcie i rozwój po starcie',
     supportParagraphs: [
-      'Po wdrożeniu możemy zostać na utrzymaniu: aktualizacje, monitoring, drobne zmiany treści, nowe bloki na stronie lub scenariusze w chatbocie — pakiet lub stawka godzinowa.',
-      'Przy częstych promocjach i testach landingów warto zaplanować budżet kwartalny z góry.',
+      'Po wdrożeniu możemy zająć się utrzymaniem: aktualizacje, monitoring, drobne zmiany treści, nowe bloki na stronie lub scenariusze w chatbocie — pakiet lub stawka godzinowa.',
+      'Przy częstych promocjach i testach landing page warto zaplanować budżet kwartalny z góry.',
     ],
     techStackTitle: 'Technologie i jakość',
     techStackParagraphs: [
-      'Do stron i sklepów używamy m.in. React/Next.js, responsywności, semantyki i optymalizacji wydajności — ważne pod SEO i mobile.',
+      'Do stron i sklepów używamy m.in. React/Next.js, responsywności, semantyki i optymalizacji wydajności — co jest ważne dla SEO i użytkowników mobilnych.',
       'Chatboty projektujemy ze stabilnymi webhookami, obsługą błędów płatności i panelem admina dla zespołu.',
     ],
     sections: [
       {
         id: 'websites',
         plansNote:
-          'Taryfy stron i e-commerce: landing ($150–300), strona firmowa ($500–800), sklep online (od $400). Next.js, responsywność, SEO, panel admina i integracje według zakresu.',
+          'Pakiety stron i sklepów: landing page ($150–300), strona firmowa ($500–800), sklep internetowy (od $400). Next.js, responsywność, SEO, panel admina i integracje według zakresu.',
         bullets: [
-          'Landingi z formularzami leadów i podstawową analityką',
+          'Landing page z formularzem zapytań i podstawową analityką',
           'Strony firmowe z wieloma sekcjami, blogiem, wielojęzycznością',
-          'E-commerce: katalog, koszyk, integracje płatności (LiqPay, WayForPay, MonoPay itd.)',
-          'Struktura pod SEO, meta, wydajność (Core Web Vitals)',
-          'Integracje z CRM, e-mail, pikselami reklam i komunikatorami',
+          'Sklepy internetowe: katalog, koszyk, integracje płatności (LiqPay, WayForPay, MonoPay itd.)',
+          'Struktura pod SEO, meta tagi, szybkość (Core Web Vitals)',
+          'Integracje z CRM, e-mail, pikselami reklamowymi i komunikatorami',
         ],
         paragraphs: [
-          'Typowa responsywna strona z CMS często mieści się w dolnej części widełek; koszt rośnie wraz z liczbą unikalnych szablonów, filtrów w katalogu, strefami użytkownika i niestandardowymi integracjami.',
+          'Typowa responsywna strona z CMS często mieści się w dolnej części widełek; koszt rośnie wraz z liczbą unikalnych szablonów, filtrów w katalogu, kontami użytkowników i niestandardowymi integracjami.',
           'W sklepach ważna jest wielkość asortymentu, synchronizacja stanów i logika promocji — to ustalamy przy wycenie. Po wdrożeniu oferujemy utrzymanie: aktualizacje, monitoring, drobne poprawki treści.',
         ],
       },
       {
         id: 'chatbots',
         plansNote:
-          'Taryfy chatbotów: LITE ($100–200) — pierwsza linia i leady; PRO ($200–300) — płatności, CRM, mailingi; CUSTOM ($300+) — złożona logika, AI i integracje.',
+          'Pakiety chatbotów: LITE ($100–200) — pierwsza linia i zapytania; PRO ($200–300) — płatności, CRM, mailingi; CUSTOM ($300+) — złożona logika, AI i integracje.',
         bullets: [
-          'Scenariusze sprzedaży, supportu, rezerwacji, segmentowane wysyłki',
+          'Scenariusze sprzedaży, obsługi klienta i rezerwacji, wysyłki z segmentacją',
           'Płatność w chatbocie, koszyk, Google Sheets / CRM / wewnętrzne API',
-          'Wielojęzyczność, role administratorów, logowanie rozmów',
-          'Opcjonalnie warstwa AI oparta o Twoją bazę wiedzy',
+          'Wielojęzyczność, role administratorów, zapis historii rozmów',
+          'Opcjonalnie moduł AI oparty na Twojej bazie wiedzy',
         ],
         paragraphs: [
           'Prosty chatbot informacyjny kosztuje mniej niż system z płatnościami, kontami użytkowników i synchronizacją zamówień. Więcej usług zewnętrznych oznacza więcej testów.',
@@ -488,15 +488,15 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'design',
         plansNote:
-          'Taryfy designu: LOGO ($150–300) — znak i podstawowa identyfikacja; BRAND ($300–600) — pełny styl; UI/UX ($500+) — makiety w Figmie pod wdrożenie i konwersję.',
+          'Pakiety projektowe: LOGO ($150–300) — znak i podstawowa identyfikacja; BRAND ($300–600) — pełny styl; UI/UX ($500+) — makiety w Figmie pod wdrożenie i konwersję.',
         bullets: [
           'Struktura UX, prototypy, zestaw UI w Figmie',
           'Logo, paleta kolorów i typografia pod web i social media',
-          'Przekazanie plików pod wdrożenie dla developerów',
+          'Przekazanie plików programistom do wdrożenia',
         ],
         paragraphs: [
           'Cena zależy od liczby ekranów, stanów interfejsu i zakresu brandingu. Małe projekty potrzebują zwięzłego UI kitu; duże marki — pełnych wytycznych.',
-          'Design można zamówić osobno lub w pakiecie ze stroną lub botem — wtedy przekazanie do kodu jest szybsze i tańsze na etapie prototypu.',
+          'Projekt można zamówić osobno lub w pakiecie ze stroną albo botem — wtedy przekazanie do kodu jest szybsze i tańsze na etapie prototypu.',
         ],
       },
       {
@@ -505,13 +505,13 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
           'Aplikacje: MVP ($2 000–4 000) — pierwszy release; PRODUCT ($4 000–8 000) — konto i płatności; CUSTOM (od $8 000) — złożona logika i moduły natywne.',
         bullets: [
           'iOS i Android: React Native / Flutter lub native wg briefu',
-          'MVP z kluczowymi ekranami, auth i podstawowymi push',
-          'Płatności w aplikacji, konto osobiste, integracje API/CRM',
-          'Publikacja w App Store i Google Play, wsparcie po releasie',
+          'MVP z kluczowymi ekranami, logowaniem i podstawowymi powiadomieniami push',
+          'Płatności w aplikacji, konto klienta, integracje API/CRM',
+          'Publikacja w App Store i Google Play, wsparcie po publikacji',
         ],
         paragraphs: [
           'Koszt rośnie z liczbą ekranów, trybem offline, mapami, modułami natywnymi i integracjami. Zaczynamy od MVP, potem rozwijamy produkt bez pełnego przepisywania.',
-          'Design w Figma, backend i store’y można zamówić w pakiecie — ekrany, API i wymagania moderacji są spójne.',
+          'Projekt w Figmie, backend i publikację w sklepach można zamówić w pakiecie — ekrany, API i wymagania moderacji są spójne.',
         ],
       },
       {
@@ -519,19 +519,19 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
         plansNote:
           'CRM: START ($750–1 500) — klienci, role, dashboard; BUSINESS ($1 500–3 000) — lejek, zadania, API; CUSTOM (od $3 000) — złożona logika i migracje.',
         bullets: [
-          'Lejek, karty klientów, zadania i czas pracy pod Twój proces',
+          'Lejek sprzedaży, karty klientów, zadania i czas pracy pod Twój proces',
           'Role, ACL i panel użytkowników',
           'Integracje: bot Telegram, strona, email, płatności, Google Sheets',
-          'Dashboard, raporty i REST API dla mobile i zewnętrznych serwisów',
+          'Panel, raporty i REST API dla aplikacji mobilnych i zewnętrznych serwisów',
         ],
         paragraphs: [
-          'Lekkie CRM dla zespołu kosztuje mniej niż system z wieloma działami, lejkiem deali i głębokimi integracjami. Wycenę dajemy po briefie procesów i modułów.',
-          'Możesz zacząć od START i dokładać moduły — kod i dane zostają u Ciebie, bez lock-in obcego SaaS.',
+          'Lekki CRM dla małego zespołu kosztuje mniej niż system z wieloma działami, lejkiem transakcji i głębokimi integracjami. Wycenę dajemy po briefie procesów i modułów.',
+          'Możesz zacząć od START i dokładać moduły — kod i dane zostają u Ciebie, bez uzależnienia od cudzego SaaS.',
         ],
       },
     ],
     closingSeo:
-      'Szukasz wykonawcy strony pod klucz, sklepu internetowego lub redesignu produktu? Wyślij opis zadania w formularzu lub zamów bezpłatną konsultację. Podpowiemy stack, orientacyjny budżet i terminy przy przejrzystych założeniach. Przy dużych projektach możemy rozłożyć koszty na moduły i etapy.',
+      'Szukasz wykonawcy strony pod klucz, sklepu internetowego lub odświeżenia produktu? Wyślij opis zadania w formularzu lub zamów bezpłatną konsultację. Zaproponujemy technologie, orientacyjny budżet i terminy przy przejrzystych założeniach. Przy dużych projektach możemy rozłożyć koszty na moduły i etapy.',
     disclaimer:
       'Kwoty na stronie mają charakter orientacyjny i nie stanowią oferty w rozumieniu prawa. Wiążąca cena jest ustalana w ofercie lub umowie po uzgodnieniu zakresu.',
     ctaBanner:
@@ -546,17 +546,17 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         question: 'Ile kosztuje strona lub sklep internetowy?',
         answer:
-          'Landing — $150–300, strona firmowa — $500–800, sklep online — od $400. W cenie zwykle layout, podstawowe SEO, panel admina i testy; integracje i dodatkowe języki osobno.',
+          'Landing page — $150–300, strona firmowa — $500–800, sklep internetowy — od $400. W cenie zwykle: układ strony, podstawowe SEO, panel admina i testy; integracje i dodatkowe języki osobno.',
       },
       {
         question: 'Ile kosztuje chatbot dla biznesu?',
         answer:
-          'Pakiet LITE od $100–200: FAQ, zbieranie leadów, przekazanie do menedżera. PRO z płatnościami, CRM i mailingami — $200–300. CUSTOM (AI, złożona logika, wiele języków) — indywidualnie. Dokładna kwota po bezpłatnym briefie.',
+          'Pakiet LITE od $100–200: FAQ, zbieranie zapytań i przekazanie do menedżera. PRO z płatnościami, CRM i mailingami — $200–300. CUSTOM (AI, złożona logika, wiele języków) — indywidualnie. Dokładna kwota po bezpłatnym briefie.',
       },
       {
-        question: 'Czy są ukryte opłaty w cenie rozwoju?',
+        question: 'Czy w cenie są ukryte opłaty?',
         answer:
-          'Nie. W ofercie wymienione są wszystkie etapy prac. Hosting, domena, płatne API i wsparcie po starcie uzgadniane osobno.',
+          'Nie. W ofercie wymienione są wszystkie etapy prac. Hosting, domenę, płatne API i wsparcie po starcie uzgadniamy osobno.',
       },
       {
         question: 'Dlaczego ceny są w dolarach i złotówkach?',
@@ -566,17 +566,17 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         question: 'Jak szybko otrzymam dokładną wycenę?',
         answer:
-          'Formularz poniżej lub bezpłatna konsultacja — zwykle odpowiadamy w ciągu dnia roboczego z budżetem, terminami i rekomendowanym pakietem.',
+          'Wypełnij formularz poniżej lub umów bezpłatną konsultację — zwykle odpowiadamy w ciągu dnia roboczego z budżetem, terminami i rekomendowanym pakietem.',
       },
     ],
     resourceLinksTitle: 'Powiązane materiały',
     resourceLinks: [
       { label: 'Strona dla firmy — cena', href: '/pl/solutions/website-development-price' },
-      { label: 'Koszt landing page', href: '/pl/solutions/landing-page-price' },
-      { label: 'Cena sklepu online', href: '/pl/solutions/online-store-price' },
+      { label: 'Landing page — cena', href: '/pl/solutions/landing-page-price' },
+      { label: 'Sklep internetowy — cena', href: '/pl/solutions/online-store-price' },
       { label: 'Strony internetowe', href: '/pl/services/websites' },
-      { label: 'Kup chatbota dla firmy', href: '/pl/solutions/chatbots-buy' },
-      { label: 'Cena rozwoju chatbotów', href: '/pl/solutions/chatbot-development-price' },
+      { label: 'Chatbot dla firm', href: '/pl/solutions/chatbots-buy' },
+      { label: 'Cena tworzenia chatbota', href: '/pl/solutions/chatbot-development-price' },
       { label: 'Koszt bota Telegram na zamówienie', href: '/pl/solutions/telegram-bot-order-price' },
       { label: 'Aplikacje mobilne', href: '/pl/services/apps' },
       { label: 'Systemy CRM', href: '/pl/services/crm' },
