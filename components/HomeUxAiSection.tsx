@@ -36,13 +36,13 @@ const COPY: Record<Language, UxCopy> = {
     ],
   },
   pl: {
-    heading: ['Design', 'Tworzenie stron'],
+    heading: ['Projekt', 'i tworzenie stron'],
     sub: ['od Figmy do produkcji', 'jeden zespół TeleBots dla designu i kodu'],
     cards: [
-      { value: 'x3', title: 'Szybsza realizacja', metric: 'Delivery Time' },
-      { value: null, title: 'UX pod konwersję', metric: 'Conversion Rate' },
-      { value: '90+', title: 'Szybkie strony', metric: 'Page Speed' },
-      { value: null, title: 'Czysty brand i UI', metric: 'Design System' },
+      { value: 'x3', title: 'Szybsza realizacja', metric: 'Czas realizacji' },
+      { value: null, title: 'UX nastawiony na konwersję', metric: 'Współczynnik konwersji' },
+      { value: '90+', title: 'Szybkie strony', metric: 'Szybkość strony' },
+      { value: null, title: 'Spójna marka i interfejs', metric: 'System projektowy' },
     ],
   },
   ru: {

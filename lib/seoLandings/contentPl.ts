@@ -316,7 +316,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       'Procesy admina: zamówienia, statusy, podstawowe raporty',
       'Integracje z dostawą, CRM, analityką w razie potrzeby',
     ],
-    audienceTitle: 'Dla kogo jest customowy sklep',
+    audienceTitle: 'Dla kogo jest sklep na zamówienie',
     audience: [
       'Marka odzieżowa / beauty / food z naciskiem na wizual i UX',
       'Potrzebujesz złożonych wariantów produktów, kompletów lub cen B2B',
@@ -378,7 +378,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     ],
     sections: [
       {
-        title: 'Dla kogo ma sens customowy sklep',
+        title: 'Dla kogo ma sens sklep na zamówienie',
         paragraphs: [
           'Custom ma sens, gdy szablon SaaS blokuje logikę cen, opcje lub potrzebny UX.',
           'Niewielki asortyment można zacząć lżejszym formatem i skalować do pełnego sklepu.',

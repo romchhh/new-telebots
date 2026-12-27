@@ -868,12 +868,12 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
   crm: {
     valueLead: [
       { text: 'Tworzymy ' },
-      { text: 'customowe CRM dla odrębnych firm', pink: true },
-      { text: ' — moduły, role i KPI według Twojego TZ, nie szablon SaaS.' },
+      { text: 'CRM na zamówienie dla Twojej firmy', pink: true },
+      { text: ' — moduły, role i KPI według Twojej specyfikacji, nie szablon SaaS.' },
     ],
     problems: {
       eyebrow: 'Przed projektem',
-      title: 'Jakie customowe bóle',
+      title: 'Jakie problemy',
       titleAccent: 'zamykamy',
       items: [
         {
@@ -900,8 +900,8 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
     },
     benefits: {
       eyebrow: 'Po starcie',
-      title: 'Korzyści customowej',
-      titleAccent: 'CRM',
+      title: 'Korzyści z CRM',
+      titleAccent: 'na zamówienie',
       items: [
         {
           title: 'Proces firmy 1:1',

@@ -7,6 +7,7 @@ import { SEO_LANDING_SLUGS } from '@/lib/seoLandings';
 import {
   SITE_PAGE_LASTMOD,
   getCaseStudyLastmod,
+  getPageLastmod,
   getPricingLastmod,
   getServiceDetailLastmod,
   getSolutionLastmod,
@@ -66,7 +67,9 @@ export async function GET() {
     for (const lang of langsForRoute) {
       const url = `${baseUrl}/${lang}${route.path}`;
       const lastmod =
-        route.path === '/pricing' ? getPricingLastmod(asSiteLang(lang)) : route.lastmod;
+        route.path === '/pricing'
+          ? getPricingLastmod(asSiteLang(lang))
+          : getPageLastmod(asSiteLang(lang), route.path, route.lastmod);
       lines.push('  <url>');
       lines.push(`    <loc>${escapeXml(url)}</loc>`);
       pushAlternates(route.path, { ukOnly: route.ukOnly });

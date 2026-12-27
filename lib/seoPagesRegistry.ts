@@ -79,7 +79,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     keywords: {
       uk: 'розробка сайтів, створення сайту під ключ, веб-розробка, лендинг замовити, інтернет-магазин під ключ, телеграм бот розробка, розробка чат-ботів, чат-бот для бізнесу, чат бот ціна, замовити телеграм бота, автоматизація бізнесу, AI чат-бот, TeleBots, TeleBots.site, TeleBots Україна, 200+ проєктів',
       en: 'website development, landing page design, e-commerce development, corporate website, SEO web development, telegram bot development, chatbot for business, business automation, TeleBots, TeleBots.site, TeleBots Ukraine, web development Ukraine, AI chatbot, 200+ projects',
-      pl: 'rozwój stron internetowych, strona firmowa, sklep online, landing page, SEO strony, rozwój botów Telegram, chatboty, automatyzacja biznesu, TeleBots, TeleBots.site, TeleBots Ukraina, tworzenie stron www, chatbot AI, 200+ projektów',
+      pl: 'tworzenie stron internetowych, strona firmowa, sklep online, landing page, SEO strony, tworzenie botów Telegram, chatboty, automatyzacja biznesu, TeleBots, TeleBots.site, TeleBots Ukraina, tworzenie stron www, chatbot AI, 200+ projektów',
       ru: 'разработка сайтов, создание сайта под ключ, веб-разработка, лендинг заказать, интернет-магазин под ключ, SEO продвижение сайта, разработка телеграм ботов, чат-боты для бизнеса, автоматизация бизнеса, TeleBots, TeleBots.site, TeleBots Украина, AI чат-бот, 200+ проектов',
     },
   },
@@ -99,7 +99,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     keywords: {
       uk: 'про нас, TeleBots, розробка ботів для бізнесу, команда розробників, автоматизація бізнесу, досвід, консультація, телеграм бот розробка, веб-розробка, цифрові рішення',
       en: 'about us, TeleBots, bot development for business, development team, business automation, experience, consultation, telegram bot development, web development, digital solutions',
-      pl: 'o nas, TeleBots, boty dla biznesu, zespół deweloperów, automatyzacja biznesu, doświadczenie, konsultacja, rozwój botów Telegram, rozwój stron, rozwiązania cyfrowe',
+      pl: 'o nas, TeleBots, boty dla biznesu, zespół deweloperów, automatyzacja biznesu, doświadczenie, konsultacja, tworzenie botów Telegram, tworzenie stron, rozwiązania cyfrowe',
       ru: 'о нас, TeleBots, разработка ботов для бизнеса, команда разработчиков, автоматизация бизнеса, опыт, консультация, разработка телеграм ботов, веб-разработка, цифровые решения',
     },
   },
@@ -107,7 +107,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     titles: {
       uk: 'Контакти | Замовити розробку та консультацію',
       en: 'Contact | Order development & consultation',
-      pl: 'Kontakt | Zamów rozwój i konsultację',
+      pl: 'Kontakt i bezpłatna konsultacja',
       ru: 'Контакты | Заказать разработку и консультацию',
     },
     descriptions: {
@@ -119,7 +119,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     keywords: {
       uk: 'контакти, замовити розробку, консультація, залишити заявку, телеграм, whatsapp, TeleBots, Київ, Україна',
       en: 'contact, order development, consultation, leave request, telegram, whatsapp, TeleBots',
-      pl: 'kontakt, zamów rozwój, konsultacja, zostaw wniosek, telegram, whatsapp, TeleBots',
+      pl: 'kontakt, zamów stronę, konsultacja, zostaw wniosek, telegram, whatsapp, TeleBots',
       ru: 'контакты, заказать разработку, консультация, оставить заявку, телеграм, whatsapp, TeleBots',
     },
   },
@@ -139,7 +139,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     keywords: {
       uk: 'послуги TeleBots, розробка Telegram-ботів, замовити телеграм бота, чат-бот для бізнесу, чат бот ціна, розробка чат ботів ціна, розробка сайту під ключ, інтернет-магазин під ключ, UI/UX, автоматизація бізнесу',
       en: 'services, order telegram bot, telegram bot development price, create Telegram bot, chatbot for business, website development turnkey, create online store, parser development, logo design, UI/UX design, business automation',
-      pl: 'usługi, zamówienie bota Telegram, cena rozwoju bota, stworzyć bota Telegram, chatbot dla biznesu, strona pod klucz, sklep internetowy, rozwój parsera, projekt logo, UI/UX, automatyzacja biznesu',
+      pl: 'usługi, zamówienie bota Telegram, cena bota Telegram, stworzyć bota Telegram, chatbot dla biznesu, strona pod klucz, sklep internetowy, tworzenie parsera, projekt logo, UI/UX, automatyzacja biznesu',
       ru: 'услуги, заказать телеграм бота, разработка телеграм бота цена, создать бота Telegram, чат-бот для бизнеса, разработка сайта под ключ, создать интернет-магазин, разработка парсера, дизайн логотипа, UI/UX, автоматизация бизнеса',
     },
   },
@@ -147,7 +147,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     titles: {
       uk: 'Портфоліо: кейси Telegram-ботів і сайтів',
       en: 'Website & Telegram Bot Development Cases',
-      pl: 'Przypadki: strony www i boty Telegram',
+      pl: 'Realizacje: strony www i boty Telegram',
       ru: 'Кейсы разработки сайтов и телеграм ботов',
     },
     descriptions: {

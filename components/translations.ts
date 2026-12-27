@@ -1860,12 +1860,12 @@ export const translations = {
       tagline: 'Strony i sklepy, które prowadzą klienta od wizyty do zakupu.',
       viewButton: 'Zobacz',
       startDate: {
-        label: 'szybki start',
-        value: 'w 24 godziny'
+        label: 'prototyp bota',
+        value: 'od 24 godzin'
       },
       duration: {
-        label: 'gotowe rozwiązanie',
-        value: 'w 2 tygodnie'
+        label: 'typowy landing',
+        value: '1–2 tygodnie'
       }
     },
     about: {
@@ -1877,9 +1877,9 @@ export const translations = {
         body: 'Zaczynamy od bezpłatnej konsultacji i jasnej wyceny. Jeden zespół od struktury i UI po produkcję. Ponad 200 wdrożeń w 4 lata: Next.js, CRM, płatności, mailingi i AI w razie potrzeby.',
       },
       homeServices: {
-        title: 'Rozwój dla biznesu',
+        title: 'Rozwiązania dla firm',
         lead:
-          'Obecność cyfrowa pod Twoje procesy: strony, sklepy internetowe, chatboty i design — z jasnym celem, przejrzystymi terminami i wsparciem po starcie.',
+          'Strony dopasowane do Twojej firmy: wizytówki, landing page, sklepy internetowe, chatboty i design — z jasnym celem, przejrzystymi terminami i wsparciem po starcie.',
         prevLabel: 'Poprzednie usługi',
         nextLabel: 'Następne usługi',
         linkLabel: 'Szczegóły',
@@ -1891,7 +1891,7 @@ export const translations = {
           },
           {
             title: 'Strony korporacyjne',
-            body: 'Strona firmy jako narzędzie pracy: struktura, szybkość, panel i integracje z CRM — nie wizytówka „dla fajnego”.',
+            body: 'Strona firmy jako narzędzie pracy: struktura, szybkość, panel i integracje z CRM — nie tylko ładna wizytówka.',
             href: 'services/websites',
           },
           {
@@ -1916,20 +1916,20 @@ export const translations = {
           },
           {
             title: 'Aplikacje mobilne',
-            body: 'iOS i Android pod Twój proces: MVP, katalog, konto, płatności i push — jeden kod lub natywne klienty.',
+            body: 'Aplikacje na iOS i Androida dla Twojej firmy: MVP, katalog, konto, płatności i push — jeden kod lub natywne klienty.',
             href: 'services/apps',
           },
           {
             title: 'Systemy CRM',
-            body: 'Dedykowany CRM pod Twój proces: lejek, klienci, zadania, role i integracje z botem oraz stroną.',
+            body: 'CRM dopasowany do Twojej firmy: lejek, klienci, zadania, role i integracje z botem oraz stroną.',
             href: 'services/crm',
           },
         ],
       },
       principles: {
         eyebrow: 'jak prowadzimy projekty od pomysłu do produkcji',
-        titleLine1: 'TeleBots — zasady',
-        titleLine2: 'rozwoju',
+        titleLine1: 'Jak pracujemy',
+        titleLine2: 'w TeleBots',
         cards: [
           {
             title: 'najpierw cel i metryki',
@@ -1953,7 +1953,7 @@ export const translations = {
         blogSite: 'Ile kosztuje strona',
       },
       homeCta: {
-        title: 'Potrzebujesz strony, sklepu lub integracji pod swój proces?',
+        title: 'Potrzebujesz strony, sklepu lub integracji dla swojej firmy?',
         text: 'Krótko opisz zadanie — zaproponujemy zakres, termin i orientacyjną cenę.',
         contactLabel: 'Napisz do nas',
         pricingLabel: 'Ceny i pakiety',
@@ -1964,7 +1964,7 @@ export const translations = {
       whyUs: {
         title: 'Dlaczego TeleBots?',
         yearsValue: '4+',
-        yearsLabel: 'Lata optymalizacji',
+        yearsLabel: 'Lata doświadczenia',
         projectsValue: '200+',
         projectsLabel: 'Zrealizowanych projektów',
         projectsBody:
@@ -1980,12 +1980,12 @@ export const translations = {
       contactDesc: 'Prosimy o kontakt w przypadku jakichkolwiek pytań.',
       getInTouch: 'Skontaktuj się',
       services: 'Co robimy?',
-      servicesDesc: '200+ zrealizowanych projektów. 4 lata optymalizacji. Razem z Tobą od startu do mety i nawet po. Realizacja i design w jednym miejscu: strony internetowe, sklepy online, landingi i chatboty. Integrujemy CRM, systemy płatności i analitykę, aby zapytania konsekwentnie zamieniały się w leady i sprzedaż.',
+      servicesDesc: '200+ zrealizowanych projektów. 4 lata doświadczenia. Razem z Tobą od startu do mety i nawet po. Realizacja i design w jednym miejscu: strony internetowe, sklepy online, landingi i chatboty. Integrujemy CRM, systemy płatności i analitykę, aby zapytania konsekwentnie zamieniały się w leady i sprzedaż.',
       stats: {
         projects: '200+ zrealizowanych projektów',
-        years: '4 lata optymalizacji',
+        years: '4 lata doświadczenia',
         support: 'Razem z Tobą od startu do mety i nawet po',
-        cta: 'Rozwijaj biznes z TeleBots: wdrożymy strony i sklepy pod Twoje cele, zintegrowujemy CRM i systemy płatności oraz ustawimy procesy zgłoszeń tak, aby zapytania zamieniały się w sprzedaż.'
+        cta: 'Rozwijaj biznes z TeleBots: wdrożymy strony i sklepy pod Twoje cele, zintegrujemy CRM i systemy płatności oraz ustawimy procesy zgłoszeń tak, aby zapytania zamieniały się w sprzedaż.'
       },
       photoMessage:
         'Bezpłatnie omawiamy Twój cel, założenia i budżet. Już na tym etapie dajemy konkretne rekomendacje. Tworzymy specyfikację, wybieramy stack i terminy. Widzisz pełny obraz jeszcze przed startem.',
@@ -1998,7 +1998,7 @@ export const translations = {
       pageTitle: 'O NAS',
       pageIntro: 'Szukasz rozwiązania dla biznesu lub potrzeb osobistych? Jesteśmy zespołem deweloperów i projektantów: strony internetowe, sklepy online, landingi, chatboty i lejki. W zespole mamy projektanta UI/UX: tworzymy logo, identyfikację wizualną, projektowanie stron i aplikacji.',
       quote: 'Każdy projekt to unikalny przypadek, stworzony, aby rozwiązać problem konkretnie dla Twojej sytuacji.',
-      weDevelop: 'Rozwijamy:',
+      weDevelop: 'Tworzymy:',
       weDevelopServices: {
         telegramBots: 'Chatboty do automatyzacji sprzedaży, obsługi klienta lub zbierania leadów.',
         chatbots: 'Chatboty, które pomagają szybko przetwarzać zapytania lub komunikować się z klientami.',
@@ -2016,7 +2016,7 @@ export const translations = {
         designer: 'W zespole mamy projektanta UI/UX: logo, identyfikacja wizualna, projektowanie stron i aplikacji mobilnych.',
         crm: 'Umiejętność pracy z systemami CRM, usługami Google do dokumentacji i innymi serwisami, które mają API.',
         stores: 'Tworzymy różne sklepy internetowe, aby zwiększyć sprzedaż.',
-        payments: 'Mamy doświadczenie w pracy z różnymi serwisami płatniczymi, takimi jak MonoPay, LiqPay, WayForPay, i możemy zintegrować płatności kryptowalutowe w Twoim serwisie.',
+        payments: 'Mamy doświadczenie w pracy z różnymi serwisami płatniczymi, takimi jak Przelewy24, MonoPay, LiqPay, WayForPay, i możemy zintegrować płatności kryptowalutowe w Twoim serwisie.',
         speed: 'Szybkość: wykonujemy zadania szybko bez utraty jakości.',
         individual: 'Indywidualne podejście: dostosowujemy każdy projekt do Twoich potrzeb.'
       },
@@ -2046,8 +2046,8 @@ export const translations = {
             answer: 'Wyślij nam zapytanie poprzez formularz na stronie lub skontaktuj się z nami przez e-mail/WhatsApp. Przeprowadzimy bezpłatną konsultację, aby określić najlepsze rozwiązanie dla Twojego biznesu.'
           },
           {
-            question: 'Ile czasu zajmuje rozwój?',
-            answer: 'Czas rozwoju zależy od złożoności projektu. Proste rozwiązania mogą być gotowe w 2-4 tygodnie, bardziej złożone projekty trwają 1-3 miesiące. Po konsultacji przedstawimy dokładną ocenę terminów.'
+            question: 'Ile trwa realizacja projektu?',
+            answer: 'Czas zależy od złożoności projektu. Prototyp prostego bota może powstać w 24 godziny, landing page w 1–2 tygodnie, sklep internetowy od 4 tygodni, a większe systemy w 1–3 miesiące. Po konsultacji przedstawimy dokładną ocenę terminów.'
           },
           {
             question: 'Jakich technologii używacie?',
@@ -2063,7 +2063,7 @@ export const translations = {
           },
           {
             question: 'Czy można zintegrować z istniejącymi systemami?',
-            answer: 'Tak, mamy doświadczenie w integracji z systemami CRM, serwisami płatniczymi (Monobank, LiqPay, WayForPay), usługami Google i innymi API. Możemy dostosować rozwiązania do Twoich istniejących narzędzi.'
+            answer: 'Tak, mamy doświadczenie w integracji z systemami CRM, serwisami płatniczymi (Przelewy24, Monobank, LiqPay, WayForPay), usługami Google i innymi API. Możemy dostosować rozwiązania do Twoich istniejących narzędzi.'
           },
           {
             question: 'Czy pracujecie z zagranicznymi klientami?',
@@ -2074,9 +2074,9 @@ export const translations = {
     },
     portfolio: {
       recent: 'REALIZACJE',
-      title: 'Przypadki: strony www i sklepy internetowe',
-      homeTitleLine1: 'Przypadki rozwoju',
-      homeTitleLine2: 'stron i sklepów online',
+      title: 'Realizacje: strony www i sklepy internetowe',
+      homeTitleLine1: 'Realizacje: strony',
+      homeTitleLine2: 'i sklepy internetowe',
       heroIntroLine1: 'Realizacje, które robimy z dumą',
       heroIntroLine2: 'i których nie da się przeoczyć',
       heroIntroDescription:
@@ -2104,7 +2104,7 @@ export const translations = {
       passion: 'Strony, sklepy internetowe i design pod klucz',
       passionTitle: 'Strony firmowe, e-commerce, landingi, chatboty i branding',
       passionDesc:
-        'Projektujemy architekturę, kodujemy i utrzymujemy po starcie. CRM, płatności i analityka — pod Twoje procesy.',
+        'Projektujemy architekturę, kodujemy i utrzymujemy po starcie. CRM, płatności i analityka — dopasowane do Twojej firmy.',
       passionMoreQuestion: 'Opisz swoje cele — zaproponujemy zakres i czas',
       toServices: 'Co robimy?',
       toPortfolio: 'Nasze realizacje',
@@ -2112,14 +2112,14 @@ export const translations = {
       subtitle: 'Wybierz rozwiązanie najlepiej pasujące do Twojego biznesu',
       designService: 'Design',
       designServiceDesc: 'Logo, identyfikacja wizualna, projektowanie stron i aplikacji. W zespole mamy projektanta UI/UX.',
-      chatbots: 'Rozwój chatbotów',
+      chatbots: 'Tworzenie chatbotów',
       chatbotsDesc: 'Tworzymy skuteczne chatboty do automatyzacji komunikacji z klientami',
-      websites: 'Rozwój stron internetowych',
+      websites: 'Tworzenie stron internetowych',
       websitesDesc: 'Tworzymy nowoczesne i funkcjonalne strony internetowe dla Twojego biznesu',
-      parsers: 'Rozwój parserów',
+      parsers: 'Parsery danych',
       parsersDesc: 'Tworzymy narzędzia do automatycznego zbierania i przetwarzania danych',
       ecommerce: 'Rozwiązania E-Commerce',
-      ecommerceDesc: 'Rozwój w pełni funkcjonalnych sklepów internetowych z integracją systemów płatności',
+      ecommerceDesc: 'Tworzenie w pełni funkcjonalnych sklepów internetowych z integracją systemów płatności',
       ai: 'Integracje AI',
       aiDesc: 'Wdrażanie sztucznej inteligencji w celu automatyzacji i optymalizacji procesów biznesowych',
       automation: 'Automatyzacja',
@@ -2132,13 +2132,13 @@ export const translations = {
         subtitle: 'Landingi, strony firmowe i sklepy na Next.js: szybkość, SEO, panel',
         description:
           'Strona, która zbiera leady i pokazuje, skąd przychodzą klienci: responsywność, wygodny panel, SEO oraz integracje z CRM, płatnościami i analityką. Od one-page landingu do e-commerce — bez szablonów „jak u wszystkich”. W razie potrzeby AI-chat i automatyzacja. Start od 1 tygodnia.',
-        button: 'Zamów rozwój',
+        button: 'Zamów stronę',
         serviceHero: {
           tagline: 'Landing, strona firmy albo sklep. Mówisz, co sprzedajesz — my podajemy termin i budżet.',
-          title: 'Strony internetowe pod klucz',
+          title: 'Tworzenie stron internetowych dla firm',
           subtitle: '',
           intro:
-            'Landing od $150 (ok. 600 zł). Panel, płatność i strony, które normalnie otwierają się w telefonie.',
+            'Zajmujemy się projektowaniem stron www od makiety po wdrożenie. Cena od 150 USD (ok. 600 zł).',
           ctaQuestion: 'Omówimy Twój cel bez zobowiązań?',
           ctaQuestionShort: 'Konsultacja gratis',
           startDate: { label: 'szybki start', value: 'od 1 tygodnia' },
@@ -2174,10 +2174,10 @@ export const translations = {
         subtitle: 'Chatboty biznesowe: leady, CRM, płatności i automatyzacja obsługi',
         description:
           'Chatbot prowadzi klienta do zakupu: zbiera leady, przyjmuje płatność, zapisuje do CRM lub Google Sheets, wysyła potwierdzenia. Automatyzacja komunikacji bez utraty osobistego podejścia; w razie potrzeby — odpowiedzi AI. Prosty scenariusz — od 24 h, większy — etapami.',
-        button: 'Zamów rozwój',
+        button: 'Zamów chatbota',
         serviceHero: {
           tagline: 'Chatbot odpowiada na powtarzalne pytania i przyjmuje zamówienie, kiedy Cię nie ma.',
-          title: 'Chatboty dla biznesu od $100',
+          title: 'Chatboty dla firm od $100',
           subtitle: '',
           intro:
             'Lead, płatność, wpis w CRM. Krótki scenariusz w dobę, dłuższy — gdy rozpiszemy kroki.',
@@ -2200,7 +2200,7 @@ export const translations = {
             'Rozważasz własny biznes lub ofertę white-label dla klientów',
           ],
         },
-        descriptionSectionTitle: 'Co obejmuje rozwój chatbotów',
+        descriptionSectionTitle: 'Co obejmuje tworzenie chatbotów',
         structure: {
           mainTitle: 'Chatboty dla biznesu',
           leadGenTitle: 'Chatboty do generowania leadów',
@@ -2212,8 +2212,8 @@ export const translations = {
       parsersPage: {
         title: 'Parsery',
         subtitle: 'Zbieranie danych z dowolnych źródeł: marketplace\'y, ogłoszenia, social media. Excel, Sheets, API',
-        description: 'Dane z dowolnego źródła — bez godzin ręcznego kopiowania. Parsery pod Wasz scenariusz: ceny, produkty, kontakty; eksport do Excel, Google Sheets, bazy lub API. Harmonogram i przetwarzanie danych. Oszczędność czasu dla analityki, cen i monitoringu rynku. Macie pomysł lub złożone zadanie? Omówimy i podpowiemy optymalne rozwiązanie. Agencjom z wieloma zapytaniami — współpraca jako podwykonawcy, żeby razem robić więcej projektów.',
-        button: 'Zamów rozwój',
+        description: 'Dane z dowolnego źródła — bez godzin ręcznego kopiowania. Parsery pod Twój scenariusz: ceny, produkty, kontakty; eksport do Excel, Google Sheets, bazy lub API. Harmonogram i przetwarzanie danych. Oszczędność czasu dla analityki, cen i monitoringu rynku. Masz pomysł lub złożone zadanie? Omówimy i podpowiemy optymalne rozwiązanie. Agencjom z wieloma zapytaniami — współpraca jako podwykonawcy, żeby razem robić więcej projektów.',
+        button: 'Zamów parser',
         structure: {
           mainTitle: 'Parsery i zbieranie danych dla biznesu',
           leadGenTitle: 'Monitoring cen i konkurencji',
@@ -2299,7 +2299,7 @@ export const translations = {
         },
         descriptionSectionTitle: 'Co obejmuje tworzenie aplikacji w TeleBots',
         structure: {
-          mainTitle: 'Rozwój mobilny dla biznesu',
+          mainTitle: 'Aplikacje mobilne dla firm',
           leadGenTitle: 'MVP i aplikacje produktowe',
           supportTitle: 'iOS i Android (cross-platform lub native)',
           salesTitle: 'Płatności, push i konto osobiste',
@@ -2307,28 +2307,28 @@ export const translations = {
         },
       },
       crmPage: {
-        title: 'Customowe CRM',
+        title: 'CRM na zamówienie',
         teaserOffer:
-          'Customowe CRM dla odrębnych firm: własne moduły, role i integracje — nie pudełko „dla wszystkich”. Termin i budżet po briefie.',
+          'CRM na zamówienie dla firm: własne moduły, role i integracje — nie pudełko „dla wszystkich”. Termin i budżet po briefie.',
         subtitle:
-          'Tworzenie customowych CRM pod proces konkretnej firmy: moduły, role, metryki i integracje według Twojego TZ.',
+          'Tworzenie CRM pod proces konkretnej firmy: moduły, role, metryki i integracje według Twojej specyfikacji.',
         description:
-          'Budujemy customowe CRM dla odrębnych firm z unikalnymi wymaganiami — nie szablonowy SaaS. Zamykamy niestandardowe zapytania: osobne strefy (farm + sprzedaż), katalog + kolejka leadów, KPI sales/marketing, ACL pod strukturę organizacji, API i migracja z arkuszy. Case’y: Lumen, AdFocus, Elf Duck.',
-        button: 'Zamów customowe CRM',
+          'Budujemy CRM na zamówienie dla firm z nietypowymi wymaganiami — nie szablonowy SaaS. Realizujemy niestandardowe potrzeby: osobne strefy (farm + sprzedaż), katalog + kolejka leadów, KPI sales/marketing, ACL pod strukturę organizacji, API i migracja z arkuszy. Case’y: Lumen, AdFocus, Elf Duck.',
+        button: 'Zamów CRM',
         serviceHero: {
           tagline:
-            'Customowe CRM pod Twoją firmę: własne encje, role i integracje. Nie dopasowujemy biznesu do cudzego SaaS.',
-          title: 'Customowe systemy CRM',
+            'CRM pod Twoją firmę: własne encje, role i integracje. Nie dopasowujemy biznesu do cudzego SaaS.',
+          title: 'Systemy CRM na zamówienie',
           subtitle: '',
           intro:
-            'Składamy system pod konkretne TZ firmy: moduły, uprawnienia, dashboard i powiązanie z botem/stroną. Pierwszy działający obieg w kilka tygodni po uzgodnionym briefie.',
-          ctaQuestion: 'Porozmawiamy o customowym CRM?',
+            'Składamy system pod specyfikację Twojej firmy: moduły, uprawnienia, dashboard i powiązanie z botem/stroną. Pierwszy działający obieg w kilka tygodni po uzgodnionym briefie.',
+          ctaQuestion: 'Porozmawiamy o CRM dla Twojej firmy?',
           ctaQuestionShort: 'Bezpłatnie',
           startDate: { label: 'Start', value: 'od 2 tygodni' },
           duration: { label: 'typowy release', value: '3–8 tygodni' },
         },
         audienceSection: {
-          title: 'Customowe CRM jest potrzebne,',
+          title: 'CRM na zamówienie jest potrzebne,',
           titleAccent: 'jeśli:',
           items: [
             'W firmie są wymagania, których nie ma w AmoCRM / Bitrix / HubSpot „z pudełka”',
@@ -2339,10 +2339,10 @@ export const translations = {
             'Kod i dane mają być Twoje: rozwój modułów bez vendor lock-in',
           ],
         },
-        descriptionSectionTitle: 'Jakie customowe zapytania realizujemy',
+        descriptionSectionTitle: 'Jakie nietypowe potrzeby realizujemy',
         structure: {
-          mainTitle: 'Customowe CRM pod firmę',
-          leadGenTitle: 'Własne moduły i encje według TZ',
+          mainTitle: 'CRM na zamówienie dla firm',
+          leadGenTitle: 'Własne moduły i encje według specyfikacji',
           supportTitle: 'Role i ACL pod działy',
           salesTitle: 'Dashboard pod Twoje KPI',
           crmTitle: 'Integracje z botem, stroną i API',
@@ -2361,7 +2361,7 @@ export const translations = {
       servicePageIndividualPricingDesc: 'Koszt zależy od zakresu i złożoności. Skontaktuj się z nami po bezpłatną konsultację i wycenę.',
       stats: {
         projects: '200+ zrealizowanych projektów',
-        years: '4 lata optymalizacji',
+        years: '4 lata doświadczenia',
         support: 'Razem z Tobą od startu do mety i nawet po',
         cta: 'Automatyzuj swój biznes z nami',
         contact: 'Kontakt: @telebotsnowayrm',
@@ -2386,7 +2386,7 @@ export const translations = {
         step1Desc: 'Bezpłatna konsultacja w celu określenia najlepszego rozwiązania',
         step2: 'Audyt',
         step2Desc: 'Pełny audyt procesów biznesowych dla optymalnego rozwiązania',
-        step3: 'Rozwój',
+        step3: 'Realizacja',
         step3Desc: 'Tworzenie rozwiązania zgodnie z Twoimi potrzebami',
         step4: 'Wsparcie',
         step4Desc: 'Ciągłe wsparcie i optymalizacja po uruchomieniu'
@@ -2402,9 +2402,9 @@ export const translations = {
         contactLink: 'Skontaktuj się z nami',
         contactSuffix: 'w celu konsultacji',
         plans: [
-          { name: 'LITE', price: '$100–200 · ok. 400–800 zł', description: 'Idealny dla małych firm, ekspertów lub kawiarni. Bot zastępuje landing lub menedżera na pierwszym etapie.', features: ['Wiadomość powitalna', 'Odpowiedzi na częste pytania', 'Przycisk «Skontaktuj się z menedżerem»', 'Zbieranie zapytań w chacie'], forWhom: 'Biznes lokalny, infobiznes (lejki leczenia)' },
-          { name: 'PRO', price: '$200–300 · ok. 800–1 200 zł', popular: true, description: 'Pełnoprawny instrument roboczy automatyzujący rutynę. Chatbot sprzedaje, przyjmuje płatności i wprowadza dane do bazy.', features: ['Koszyk produktów', 'Integracja z systemami płatności', 'Automatyczne powiadomienie o nowym zamówieniu', 'Baza klientów w Google Sheets'], forWhom: 'E-commerce, salony piękności, dostawa jedzenia' },
-          { name: 'CUSTOM', price: 'od $300 · ok. 1 200 zł+', description: 'Nie ma tutaj standardów, bo każdy projekt jest unikalny. Rozwój „pod klucz” ze złożoną architekturą.', features: ['GPT-4 do inteligentnych odpowiedzi', 'Wielojęzyczność', 'Głęboka analityka działań użytkowników', 'Praca z dużymi bazami danych'], forWhom: 'Korporacje, startupy, złożone usługi (np. boty do wyszukiwania nieruchomości lub ofert pracy)' }
+          { name: 'LITE', price: '$100–200 · ok. 400–800 zł', description: 'Idealny dla małych firm, ekspertów lub kawiarni. Bot zastępuje landing lub menedżera na pierwszym etapie.', features: ['Wiadomość powitalna', 'Odpowiedzi na częste pytania', 'Przycisk «Skontaktuj się z menedżerem»', 'Zbieranie zapytań na czacie'], forWhom: 'Biznes lokalny, infobiznes (lejki sprzedażowe)' },
+          { name: 'PRO', price: '$200–300 · ok. 800–1 200 zł', popular: true, description: 'Pełnoprawne narzędzie pracy automatyzujące rutynę. Chatbot sprzedaje, przyjmuje płatności i wprowadza dane do bazy.', features: ['Koszyk produktów', 'Integracja z systemami płatności', 'Automatyczne powiadomienie o nowym zamówieniu', 'Baza klientów w Google Sheets'], forWhom: 'E-commerce, salony piękności, dostawa jedzenia' },
+          { name: 'CUSTOM', price: 'od $300 · ok. 1 200 zł+', description: 'Nie ma tutaj standardów, bo każdy projekt jest unikalny. Realizacja „pod klucz” ze złożoną architekturą.', features: ['GPT-4 do inteligentnych odpowiedzi', 'Wielojęzyczność', 'Głęboka analityka działań użytkowników', 'Praca z dużymi bazami danych'], forWhom: 'Korporacje, startupy, złożone usługi (np. boty do wyszukiwania nieruchomości lub ofert pracy)' }
         ]
       },
       pricingWebsites: {
@@ -2419,7 +2419,7 @@ export const translations = {
         contactSuffix: 'w celu omówienia projektu',
         plans: [
           { name: 'LANDING', price: '$150–300 · ok. 600–1 200 zł', description: 'Jednostronicowa strona do prezentacji produktu lub usługi. Start w 1–2 tygodnie, formularz i podstawowe SEO.', features: ['Responsywny design', 'Formularz kontaktowy', 'Optymalizacja prędkości', 'Podstawowe SEO', 'Integracja z Google Analytics'], forWhom: 'Startupy, biznes lokalny, promocja usług' },
-          { name: 'BUSINESS', price: '$500–800 · ok. 2 000–3 200 zł', popular: true, description: 'Wielostronicowa strona korporacyjna z rozszerzonym funkcjonalnością. Pełna obecność online Twojego biznesu.', features: ['Do 10 stron', 'CMS do zarządzania treścią', 'Zaawansowane SEO', 'Integracja z social media', 'Formularze i kalkulatory', 'Wielojęzyczność'], forWhom: 'Średni biznes, agencje, firmy z szerokim asortymentem' },
+          { name: 'BUSINESS', price: '$500–800 · ok. 2 000–3 200 zł', popular: true, description: 'Wielostronicowa strona korporacyjna z rozszerzoną funkcjonalnością. Pełna obecność online Twojego biznesu.', features: ['Do 10 stron', 'CMS do zarządzania treścią', 'Zaawansowane SEO', 'Integracja z social media', 'Formularze i kalkulatory', 'Wielojęzyczność'], forWhom: 'Średni biznes, agencje, firmy z szerokim asortymentem' },
           { name: 'E-COMMERCE', price: 'od $400 · ok. 1 600 zł+', description: 'Pełnoprawny sklep internetowy z systemem płatności, katalogiem produktów i kontem osobistym.', features: ['Katalog produktów z filtrami', 'Koszyk i realizacja zamówienia', 'Integracja systemów płatności', 'Konto osobiste', 'System rabatów i kodów promocyjnych', 'Panel administracyjny'], forWhom: 'Sklepy online, projekty e-commerce, sprzedaż detaliczna' }
         ]
       },
@@ -2451,8 +2451,8 @@ export const translations = {
         contactSuffix: 'do omówienia',
         plans: [
           { name: 'LOGO', price: '$150–300 · ok. 600–1 200 zł', description: 'Logo i podstawowa identyfikacja: znak główny, kolory, font. Pliki do druku i web.', features: ['Logo (2–3 warianty)', 'Paleta kolorów', 'Rekomendacje fontów', 'Pliki PNG, SVG, PDF'], forWhom: 'Startupy, freelancerzy, biznes lokalny' },
-          { name: 'BRAND', price: '$300–600 · ok. 1 200–2 400 zł', popular: true, description: 'Pełna identyfikacja wizualna: logo, wizytówki, papier firmowy, social media. Księga znaku lub styl guide.', features: ['Wszystko z LOGO', 'Wizytówka, papier firmowy, koperta', 'Opackowanie social media', 'Księga znaku / styl guide'], forWhom: 'Średni biznes, marki, agencje' },
-          { name: 'UI/UX', price: 'od $500 · ok. 2 000 zł+', description: 'Design interfejsów: prototypy w Figma, makety strony lub aplikacji, responsywność, przekazanie do rozwoju.', features: ['Prototypy w Figma', 'Makety kluczowych ekranów', 'Responsywność (desktop + mobile)', 'Specyfikacja dla deweloperów'], forWhom: 'Startupy z produktem, strony i aplikacje pod klucz' }
+          { name: 'BRAND', price: '$300–600 · ok. 1 200–2 400 zł', popular: true, description: 'Pełna identyfikacja wizualna: logo, wizytówki, papier firmowy, social media. Księga znaku lub styl guide.', features: ['Wszystko z LOGO', 'Wizytówka, papier firmowy, koperta', 'Oprawa graficzna social media', 'Księga znaku / styl guide'], forWhom: 'Średni biznes, marki, agencje' },
+          { name: 'UI/UX', price: 'od $500 · ok. 2 000 zł+', description: 'Projekt interfejsów: prototypy w Figma, makiety strony lub aplikacji, responsywność, przekazanie do programistów.', features: ['Prototypy w Figma', 'Makiety kluczowych ekranów', 'Responsywność (desktop + mobile)', 'Specyfikacja dla deweloperów'], forWhom: 'Startupy z produktem, strony i aplikacje pod klucz' }
         ]
       },
       pricingApps: {
@@ -2488,33 +2488,33 @@ export const translations = {
         ],
       },
       pricingCrm: {
-        categoryLabel: 'Customowe CRM',
-        title: 'Plany cenowe na customowe CRM',
-        subtitle: 'Wycena od zakresu customowych modułów, ról i integracji według Twojego TZ',
-        popularBadge: 'POPULAR',
+        categoryLabel: 'CRM na zamówienie',
+        title: 'Cennik CRM na zamówienie',
+        subtitle: 'Wycena od zakresu modułów, ról i integracji według Twojej specyfikacji',
+        popularBadge: 'POPULARNE',
         featuresLabel: 'Co zawiera',
         forWhomLabel: 'Dla kogo',
         contactNote: 'Masz niestandardowe wymagania?',
         contactLink: 'Skontaktuj się z nami',
-        contactSuffix: '— przeanalizujemy TZ i podamy budżet',
+        contactSuffix: '— przeanalizujemy specyfikację i podamy budżet',
         plans: [
           {
             name: 'START',
             price: '$750–1 500',
-            description: 'Customowy panel dla małego zespołu: własne statusy, role, podstawowy dashboard KPI.',
-            features: ['Encje według Twojego TZ', 'Role dostępu', 'Dashboard KPI', 'Panel użytkowników', 'Podstawowe integracje'],
+            description: 'Dedykowany panel dla małego zespołu: własne statusy, role, podstawowy dashboard KPI.',
+            features: ['Encje według Twojej specyfikacji', 'Role dostępu', 'Dashboard KPI', 'Panel użytkowników', 'Podstawowe integracje'],
           },
           {
             name: 'BUSINESS',
             price: '$1 500–3 000',
             popular: true,
             description: 'Kilka modułów pod działy: lejek/katalog, zadania, mailingi lub ewidencja czasu, API.',
-            features: ['Wszystko ze START', 'Customowe moduły pod proces', 'Osobne strefy / działy', 'Integracje bot/strona', 'REST API'],
+            features: ['Wszystko ze START', 'Moduły pod Twój proces', 'Osobne strefy / działy', 'Integracje bot/strona', 'REST API'],
           },
           {
             name: 'CUSTOM',
             price: 'od $3 000',
-            description: 'Złożone TZ: multi-role, głębokie integracje, migracja danych, wsparcie.',
+            description: 'Złożona specyfikacja: multi-role, głębokie integracje, migracja danych, wsparcie.',
             features: ['Multi-role i ACL', 'Niestandardowa logika biznesowa', 'Głębokie integracje', 'Migracja z arkuszy/SaaS', 'Wsparcie po starcie'],
           },
         ],
@@ -2527,13 +2527,13 @@ export const translations = {
         websites: {
           whatWeDo: ['Landingi i strony z wysoką konwersją', 'Strony firmowe z CMS (panel do treści)', 'Sklepy internetowe z płatnościami, koszykiem i katalogiem', 'Responsywny layout na mobile i tablet', 'Podstawowe i zaawansowane SEO', 'Formularze, chatboty i analityka'],
           terms: ['Płatność zwykle w 2 etapach: zaliczka + po odbiorze', 'Czas: landing 1–2 tyg., strona 2–4 tyg., sklep od 4 tyg.', 'Poprawki w ramach zakresu w cenie', 'Wsparcie i szkolenie po starcie do ustalenia', 'Hosting i domena osobno lub pomożemy dobrać'],
-          integrations: ['Google Analytics, Tag Manager, Search Console', 'Płatności: LiqPay, WayForPay, Mono (dla e-commerce)', 'CRM i e-mail (integracja na życzenie)', 'WhatsApp / komunikatory w formularzach', 'Figma — import makiet od Twojego projektanta'],
+          integrations: ['Google Analytics, Tag Manager, Search Console', 'Płatności: Przelewy24, LiqPay, WayForPay, Mono (dla e-commerce)', 'CRM i e-mail (integracja na życzenie)', 'WhatsApp / komunikatory w formularzach', 'Figma — import makiet od Twojego projektanta'],
           tech: ['Next.js, React — szybkie i SEO-friendly strony', 'Node.js lub inny backend w razie potrzeby', 'Headless CMS lub własny panel', 'Vercel, Netlify lub Twój hosting']
         },
         chatbots: {
-          whatWeDo: ['Chatboty na stronie i w komunikatorach (WhatsApp, Messenger i inne)', 'Automatyzacja sprzedaży: katalog, koszyk, płatność w czacie', 'Zbieranie leadów i zapytań do CRM lub arkuszy', 'Integracje płatności (Mono, LiqPay, WayForPay)', 'Odpowiedzi z AI (GPT) na życzenie', 'Rozsyłki i powiadomienia do klientów'],
+          whatWeDo: ['Chatboty na stronie i w komunikatorach (WhatsApp, Messenger i inne)', 'Automatyzacja sprzedaży: katalog, koszyk, płatność w czacie', 'Zbieranie leadów i zapytań do CRM lub arkuszy', 'Integracje płatności (Przelewy24, Mono, LiqPay, WayForPay)', 'Odpowiedzi z AI (GPT) na życzenie', 'Rozsyłki i powiadomienia do klientów'],
           terms: ['Bezpłatna konsultacja i wycena przed startem', 'Płatność: zaliczka + po odbiorze; duże projekty — etapami', 'Czas: proste chatboty 1–2 tyg., z płatnościami 2–4 tyg.', 'Szkolenie i przekazanie dostępu w cenie', 'Wsparcie gwarancyjne po starcie (okres do ustalenia)'],
-          integrations: ['Płatności: Mono, LiqPay, WayForPay, Stripe', 'CRM: AmoCRM, HubSpot, Google Sheets', 'Bazy: PostgreSQL, MongoDB, Google Sheets', 'AI: OpenAI GPT do odpowiedzi i klasyfikacji', 'Rozsyłki: wbudowane w chatbota lub integracje'],
+          integrations: ['Płatności: Przelewy24, Stripe, Mono, LiqPay, WayForPay', 'CRM: AmoCRM, HubSpot, Google Sheets', 'Bazy: PostgreSQL, MongoDB, Google Sheets', 'AI: OpenAI GPT do odpowiedzi i klasyfikacji', 'Rozsyłki: wbudowane w chatbota lub integracje'],
           tech: ['Python lub Node.js', 'API komunikatorów i widgety na stronie', 'Bazy danych i kolejki', 'Deploy na VPS lub chmurze']
         },
         parsers: {
@@ -2544,8 +2544,8 @@ export const translations = {
         },
         design: {
           whatWeDo: ['Logo i identyfikacja: znak, kolory, fonty, nośniki', 'Wizytówki, papier firmowy, koperty, social media', 'UI/UX dla stron i aplikacji mobilnych', 'Prototypy i makety w Figma z przekazaniem do dev', 'Księgi znaku i style guide\'y', 'Responsywne makety pod różne ekrany'],
-          terms: ['Płatność: 50% przed startem, 50% po akceptacji', 'Czas: logo 3–7 dni, brand 1–2 tyg., UI/UX wg zakresu', '2–3 rundy poprawek w zakresie w cenie', 'Pliki w formatach PNG, SVG, PDF, Figma', 'Możliwość dalszej współpracy przy rozwoju z naszych makiet'],
-          integrations: ['Figma — główne narzędzie do makiet i prototypów', 'Eksport do rozwoju i druku', 'Przekazanie stylów i komponentów do kodu', 'Dopasowanie do Twojego brand guide lub materiałów'],
+          terms: ['Płatność: 50% przed startem, 50% po akceptacji', 'Czas: logo 3–7 dni, brand 1–2 tyg., UI/UX wg zakresu', '2–3 rundy poprawek w zakresie w cenie', 'Pliki w formatach PNG, SVG, PDF, Figma', 'Możliwość dalszej współpracy przy wdrożeniu naszych makiet'],
+          integrations: ['Figma — główne narzędzie do makiet i prototypów', 'Eksport dla programistów i do druku', 'Przekazanie stylów i komponentów do kodu', 'Dopasowanie do Twojego brand guide lub materiałów'],
           tech: ['Figma — prototypowanie i UI/UX', 'Adobe Illustrator / Photoshop do logo i druku', 'Podejście systemowe: komponenty, style, warianty']
         },
         apps: {
@@ -2556,7 +2556,7 @@ export const translations = {
         },
         crm: {
           whatWeDo: [
-            'Customowe CRM dla odrębnych firm z unikalnym TZ',
+            'CRM na zamówienie dla firm z nietypowymi wymaganiami',
             'Niestandardowe moduły: strefy farm, katalog + zapytania, KPI sales/marketing, ewidencja czasu',
             'Role i ACL pod strukturę organizacji — nie „wszyscy widzą wszystko”',
             'Dashboard pod Twoje metryki, bez zbędnych pól z pudełka',
@@ -2564,9 +2564,9 @@ export const translations = {
             'Migracja z Excel / Google Sheets / obcego SaaS i przekazanie kodu Tobie',
           ],
           terms: [
-            'Najpierw brief customowych wymagań i mapa modułów',
+            'Najpierw brief wymagań i mapa modułów',
             'Płatność etapami: zaliczka, kamienie milowe, release',
-            'Typowy pierwszy release 3–8 tygodni pod uzgodnione TZ',
+            'Typowy pierwszy release 3–8 tygodni według uzgodnionej specyfikacji',
             'Poprawki w uzgodnionym zakresie bez dopłaty',
             'Repozytorium, dostępy i szkolenie zespołu — u Ciebie',
           ],
@@ -2578,8 +2578,8 @@ export const translations = {
             'REST API i migracja z innych CRM',
           ],
           tech: [
-            'FastAPI / Flask / Node.js — stack według TZ firmy',
-            'HTMX lub React/Next dla customowego panelu',
+            'FastAPI / Flask / Node.js — stack według specyfikacji firmy',
+            'HTMX lub React/Next dla dedykowanego panelu',
             'PostgreSQL z migracjami',
             'Role, ACL i logi dostępu pod audyt',
           ],
@@ -2604,7 +2604,7 @@ export const translations = {
       success: 'Dziękujemy! Skontaktujemy się z Tobą wkrótce.',
     },
     footer: {
-      description: 'Profesjonalna realizacja i design dla Twojego biznesu: boty, strony, logo, identyfikacja wizualna, UI/UX.',
+      description: 'Profesjonalne wykonanie i projektowanie dla Twojej firmy: boty, strony, logo, identyfikacja wizualna, UI/UX.',
       quickLinks: 'Szybkie linki',
       about: 'O nas',
       services: 'Co robimy?',
@@ -2644,7 +2644,7 @@ export const translations = {
       notFoundDesc: 'Wygląda na to, że strona, której szukasz, nie istnieje lub została przeniesiona.'
     },
     contact: {
-      title: 'Zamów rozwój i konsultację',
+      title: 'Zamów stronę i konsultację',
       subtitle: 'Zamów stronę, sklep internetowy lub chatbota. Bezpłatna konsultacja, szybka odpowiedź. Zostaw wniosek — skontaktujemy się.',
       cta: 'Wyślij zgłoszenie i otrzymaj bezpłatną konsultację',
       formTitle: 'Skontaktuj się z nami',
@@ -2696,9 +2696,9 @@ export const translations = {
       contactTitle: 'Omów swój projekt',
       contactSubtitle: 'Wyślij zapytanie — odpowiemy z wyceną i kolejnymi krokami',
       descriptionTitle: 'Nasze media społecznościowe',
-      description: 'W naszym blogu dzielimy się doświadczeniem w rozwoju, przypadkami udanych projektów, przydatnymi wskazówkami i najnowszymi wiadomościami ze świata technologii. Śledź nas w mediach społecznościowych, aby nie przegapić nowych publikacji!',
+      description: 'W naszym blogu dzielimy się doświadczeniem w rozwoju, realizacjami udanych projektów, przydatnymi wskazówkami i najnowszymi wiadomościami ze świata technologii. Śledź nas w mediach społecznościowych, aby nie przegapić nowych publikacji!',
       contentTitle: 'Co Publikujemy',
-      content1: 'Przypadki udanych projektów i ich realizacja',
+      content1: 'Udane projekty i sposób ich realizacji',
       content2: 'Przydatne wskazówki dotyczące rozwoju i automatyzacji',
       content3: 'Najnowsze wiadomości ze świata technologii',
       content4: 'Analityka i doświadczenie pracy z różnymi narzędziami',
@@ -2706,11 +2706,11 @@ export const translations = {
       benefit1: 'Dowiesz się o najlepszych praktykach rozwoju',
       benefit2: 'Otrzymasz praktyczne spostrzeżenia dla swojego biznesu',
       benefit3: 'Będziesz na bieżąco z najnowszymi trendami i innowacjami',
-      benefit4: 'Nauczysz się na rzeczywistych przykładach i przypadkach',
+      benefit4: 'Nauczysz się na rzeczywistych przykładach i realizacjach',
       channelsTitle: 'Śledź Nas',
       channelsSubtitle: 'Subskrybuj nasze kanały, aby otrzymywać najnowsze wiadomości i przydatne treści',
       instagramTitle: 'Instagram',
-      instagramDesc: 'Treści wizualne, przypadki projektów i kulisy naszej pracy',
+      instagramDesc: 'Treści wizualne, realizacje i kulisy naszej pracy',
       telegramTitle: 'Kanał Telegram',
       telegramDesc: 'Analityka, wskazówki dotyczące rozwoju i wiadomości ze świata technologii',
       followButton: 'Subskrybuj',

@@ -405,14 +405,14 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
     ],
   },
   pl: {
-    metaTitle: 'Ceny stron www i sklepów internetowych | od $150',
+    metaTitle: 'Ile kosztuje strona internetowa? Cennik',
     metaDescription:
-      'Landing od $150, strona firmowa od $500, sklep online od $400, chatbot od $100. Przejrzyste pakiety. Darmowa konsultacja i wycena projektu — TeleBots.',
+      'Landing od 600 zł ($150), sklep od 1600 zł ($400), strona firmowa od 2000 zł ($500), chatbot od 400 zł ($100). Przejrzyste pakiety. Darmowa konsultacja i wycena projektu — TeleBots.',
     metaKeywords:
       'koszt strony www, landing page cena, sklep internetowy wycena, cena strony internetowej, projektowanie UI UX cena, chatbot dla firmy cena, TeleBots',
-    h1: 'Ceny stron i sklepów internetowych',
+    h1: 'Ile kosztuje strona internetowa? Cennik',
     subtitle:
-      'Przejrzyste przedziały cenowe dla stron, sklepów online, chatbotów i designu — widełki pomagają zaplanować budżet; dokładna wycena po briefie i zakresie.',
+      'Landing page od 150 USD (ok. 600 zł), sklep internetowy od 400 USD (ok. 1600 zł). Dokładną wycenę podajemy po bezpłatnej konsultacji.',
     intro:
       'Na tej stronie zebraliśmy orientacyjne przedziały cenowe dla stron, sklepów, chatbotów i designu. Chatbot startuje od $100–200 (pakiet LITE), PRO z płatnością to $200–300, a CUSTOM od $300 — nie „od $300 za każdego bota”. Obok dolarów podajemy orientacyjne złotówki (ok. 4 zł za $1); faktura może być w USD albo w PLN według kursu z dnia.',
     introSecondary:

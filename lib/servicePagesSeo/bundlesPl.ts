@@ -131,7 +131,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         body: 'Branding osobisty z rezerwacją (Google Calendar, Calendly lub moduł dedykowany).',
       },
     ],
-    techTitle: 'Stack techniczny',
+    techTitle: 'Technologie',
     techLines: [
       'Frontend: Next.js 14+, React, TypeScript',
       'Style: Tailwind CSS, CSS Modules, styled-components — wg projektu',
@@ -350,7 +350,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
   },
   crm: {
     audienceSection: {
-      title: 'Customowe CRM pod firmę',
+      title: 'CRM na zamówienie',
       titleAccent: 'pasuje, jeśli:',
       items: [
         'Masz wymagania, których nie ma w uniwersalnym SaaS „dla wszystkich”',
@@ -362,11 +362,11 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       ],
     },
     aboutParagraphs: [
-      'Tworzymy customowe systemy CRM dla odrębnych firm: najpierw ustalamy unikalne wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
-      'Typowe customowe zapytania, które zamykamy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
-      'Case’y Lumen, AdFocus i Elf Duck — trzy różne firmy z różnym TZ. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
+      'Tworzymy systemy CRM na zamówienie: najpierw ustalamy nietypowe wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
+      'Typowe potrzeby, które realizujemy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
+      'Case’y Lumen, AdFocus i Elf Duck — trzy różne firmy z różnymi specyfikacjami. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
     ],
-    whatWeDoTitle: 'Jakie customowe zapytania realizujemy',
+    whatWeDoTitle: 'Jakie nietypowe potrzeby realizujemy',
     whatWeDoItems: [
       {
         title: 'Moduły pod niszę firmy',
@@ -395,8 +395,8 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     ],
     techTitle: 'Technologie',
     techLines: [
-      'Backend: FastAPI, Flask, Node.js / Nest — według TZ firmy',
-      'UI: HTMX/Jinja lub React/Next dla customowego panelu',
+      'Backend: FastAPI, Flask, Node.js / Nest — według specyfikacji firmy',
+      'UI: HTMX/Jinja lub React/Next dla dedykowanego panelu',
       'BD: PostgreSQL z migracjami',
       'Auth: role i ACL na sekcje / strefy',
       'Integracje: Telegram, SMTP/Gmail, webhooks REST',
@@ -404,23 +404,23 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     faqTitle: 'Częste pytania',
     faq: [
       {
-        question: 'Ile kosztuje customowe CRM?',
+        question: 'Ile kosztuje CRM na zamówienie?',
         answer: priceFaq,
       },
       {
         question: 'Czym to różni się od AmoCRM / Bitrix?',
         answer:
-          'Pudełko jest szybsze na start, ale dopasowuje Cię do swoich pól. Customowe CRM jest potrzebne przy unikalnych modułach, rolach, strefach lub integracjach — jak w kasach Lumen, AdFocus i Elf Duck.',
+          'Pudełko jest szybsze na start, ale dopasowuje Cię do swoich pól. CRM na zamówienie jest potrzebny przy unikalnych modułach, rolach, strefach lub integracjach — jak w przypadku Lumen, AdFocus i Elf Duck.',
       },
       {
-        question: 'Jakie customowe zapytania już realizowaliście?',
+        question: 'Jakie nietypowe projekty już realizowaliście?',
         answer:
           'Osobne strefy farm+CRM z 4 rolami; admin studia (katalog, zapytania, media, ACL); panel e-commerce z KPI sales/marketing, referral i SKU-insights; migracje z arkuszy i API dla sąsiednich serwisów.',
       },
       {
         question: 'Jak długo trwa pierwszy release?',
         answer:
-          'Typowo 3–8 tygodni po briefie customowych wymagań i uzgodnionej liście modułów.',
+          'Typowo 3–8 tygodni po briefie wymagań i uzgodnionej liście modułów.',
       },
       {
         question: 'Kto jest właścicielem kodu i danych?',

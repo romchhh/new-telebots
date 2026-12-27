@@ -22,6 +22,8 @@ export const SITE_PAGE_LASTMOD = {
 } as const;
 
 const CHANGED = '2026-12-26';
+/** Poprawki polskiej wersji językowej. */
+const PL_CHANGED = '2026-12-27';
 
 /** Окремий lastmod для нових/оновлених flagship-кейсів (синхронізуйте з CASE_ARTICLE_MODIFIED у lib/seo.ts). */
 const CASE_STUDY_LASTMOD: Partial<Record<string, string>> = {
@@ -38,13 +40,19 @@ export function getCaseStudyLastmod(caseId: string): string {
   return CASE_STUDY_LASTMOD[caseId] ?? SITE_PAGE_LASTMOD.caseStudy;
 }
 
+const PL_TEXT_PAGES = new Set(['', '/about', '/services', '/portfolio', '/contact']);
+
+export function getPageLastmod(lang: SiteLanguage, path: string, fallback: string): string {
+  return lang === 'pl' && PL_TEXT_PAGES.has(path) ? PL_CHANGED : fallback;
+}
+
 export function getPricingLastmod(lang: SiteLanguage): string {
-  return lang === 'pl' ? CHANGED : SITE_PAGE_LASTMOD.pricing;
+  return lang === 'pl' ? PL_CHANGED : SITE_PAGE_LASTMOD.pricing;
 }
 
 export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): string {
-  if (serviceId === 'websites' && (lang === 'uk' || lang === 'ru' || lang === 'pl')) return CHANGED;
-  if (serviceId === 'chatbots' && lang === 'pl') return CHANGED;
+  if (lang === 'pl') return PL_CHANGED;
+  if (serviceId === 'websites' && (lang === 'uk' || lang === 'ru')) return CHANGED;
   if (serviceId === 'design') return CHANGED;
   if (serviceId === 'crm' && lang !== 'uk') return CHANGED;
   return SITE_PAGE_LASTMOD.serviceDetail;

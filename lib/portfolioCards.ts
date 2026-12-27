@@ -729,6 +729,30 @@ export const PORTFOLIO_CARDS: PortfolioCard[] = [
   },
 ];
 
+/** Polskie podpisy kart, które inaczej pokazywałyby tekst angielski. */
+const PL_HIGHLIGHTS: Record<string, string> = {
+  'nieznany-piekarz': 'Płatności online • Mapa lokalizacji • PL/EN • Alerty Telegram',
+  'chars-kyiv': 'Katalog • Płatności online • Panel • Alerty Telegram',
+  'newlineschool': 'Lekcje próbne • Test poziomu • Blog SEO',
+  'butenko-fit': 'Strony programów • Przejrzysty układ • Sprzedaż 24/7',
+  'wesauto': 'Realizacje • Opinie wideo • Formularze leadowe',
+  'carbit': 'Filtry • Alerty • Cennik',
+  'movna-test': 'Test krok po kroku • Automatyczny poziom • Wersja mobilna',
+  'wayofprocessing': 'Onboarding • Korzyści • Realizacje • Konsultacja',
+  '13pm': 'Katalog • Kolekcje • Promocje • Zamówienie',
+  'kls': 'Kontakt • Wycena kosztów • Mobilna sekcja główna',
+  'emvi-digital': 'Usługi • Realizacje • Pakiety • Leady',
+  'litun-edu': 'Ekspertyza • Społeczny dowód słuszności • Zapis na konsultację',
+  'zavadska': 'Zaufanie • Rezerwacja online • Ekspertyza',
+  'dente': 'Zaufanie • Rezerwacja • Design premium',
+  'toptrendshop': 'Szybkie oferty • Panel • Wyszukiwarka • Ulubione',
+  'royal-academy': 'Mocny pierwszy ekran • Wezwania do działania • Zapisy',
+  'kreona': 'Katalog • Leady • Logistyka międzynarodowa',
+  'lumen-crm': 'Brief na zamówienie • Katalog • Leady • Role',
+  'adfocus-crm': 'Brief na zamówienie • 2 strefy • Role • KPI',
+  'elf-duck-crm': 'Brief na zamówienie • Przychód • Polecenia • Analizy',
+};
+
 export function getPortfolioCards(lang: Lang): Array<
   PortfolioCard & { title: string; subtitle: string; tags: string[]; highlights: string }
 > {
@@ -739,7 +763,7 @@ export function getPortfolioCards(lang: Lang): Array<
       title: c.title,
       subtitle: c.subtitle,
       tags: c.tags,
-      highlights: c.highlights,
+      highlights: (lang === 'pl' && PL_HIGHLIGHTS[card.id]) || c.highlights,
     };
   });
 }

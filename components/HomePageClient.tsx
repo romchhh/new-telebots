@@ -113,8 +113,8 @@ export default function HomePageClient({ initialLang, t, children }: HomePageCli
           }
         >
           <>
-            <a href="#main-content" className="skip-link" aria-label="Skip to main content">
-              Skip to main content
+            <a href="#main-content" className="skip-link">
+              {lang === 'pl' ? 'Przejdź do treści' : 'Skip to main content'}
             </a>
             <main id="main-content">{children}</main>
           </>
