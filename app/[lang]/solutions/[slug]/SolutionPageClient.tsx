@@ -120,7 +120,7 @@ function relatedLinks(lang: Language, slug: SeoLandingSlug, relatedHref: string,
   if (slug !== 'chatbots-buy') {
     links.push({
       href: `/${lang}/solutions/chatbots-buy`,
-      label: lang === 'en' ? 'Buy chatbots' : lang === 'pl' ? 'Kup chatboty' : lang === 'ru' ? 'Чат-боты купить' : 'Чат-боти купити',
+      label: lang === 'en' ? 'Buy chatbots' : lang === 'pl' ? 'Kup chatbota' : lang === 'ru' ? 'Чат-боты купить' : 'Чат-боти купити',
     });
   }
 

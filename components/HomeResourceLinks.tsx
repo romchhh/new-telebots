@@ -71,7 +71,7 @@ export default function HomeResourceLinks({ lang, copy, embedded = false }: Home
       ? [
           {
             href: `/${lang}/solutions/chatbots-buy`,
-            label: 'Kup chatboty',
+            label: 'Kup chatbota',
           },
           {
             href: `/${lang}/solutions/chatbot-development-price`,

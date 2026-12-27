@@ -4,7 +4,7 @@ import type { SeoLandingCopy } from '../types';
 const LABELS = {
   relatedServiceLabel: 'Wszystkie strony i rozwiązania web',
   pricingLabel: 'Ceny stron internetowych',
-  portfolioLabel: 'Case studies stron',
+  portfolioLabel: 'Realizacje stron',
   contactLabel: 'Napisz do nas',
 } as const;
 
@@ -26,7 +26,7 @@ const SITE_PRICE_BODY: IntentBody = {
     'Porównujesz oferty agencji i chcesz zrozumieć różnice w cenach',
     'Potrzebujesz strony pod reklamy Google/Meta — liczy się szybkość i konwersja',
     'Masz bota lub Instagram, ale potrzebujesz kanału SEO w wyszukiwarce',
-    'Chcesz rozwinąć landing page w stronę firmową lub sklep',
+    'Chcesz rozbudować landing page lub stronę wizytówkę do strony firmowej albo sklepu',
     'Musisz uzasadnić koszty zarządowi lub inwestorom',
   ],
   deliverablesTitle: 'Co otrzymujesz wraz z wyceną',
@@ -136,8 +136,8 @@ const STORE_PRICE_BODY: IntentBody = {
   benefitsTitle: 'Z czego składa się cena sklepu internetowego',
   benefits: [
     'Rozmiar katalogu: SKU, warianty, filtry, wyszukiwarka',
-    'Płatności: LiqPay, WayForPay, MonoPay, Stripe, krypto',
-    'Dostawa: Nova Poshta, kurier, odbiór osobisty, międzynarodowa',
+    'Płatności: Przelewy24, Stripe, kryptowaluty i inne',
+    'Dostawa: kurier, odbiór osobisty, wysyłka międzynarodowa',
     'Panel admina: produkty, zamówienia, rabaty, kody promocyjne',
     'SEO kategorii i kart produktów',
     'Synchronizacja z magazynem, ERP lub marketplace',
@@ -212,21 +212,21 @@ export const PL_WEBSITE_INTENT: Record<WebsiteIntentSlug, SeoLandingCopy> = {
   'website-development-price': buildWebsiteIntentLanding(
     { ...LABELS, ...SITE_PRICE_BODY },
     {
-      metaTitle: 'Cena strony internetowej | od $150',
+      metaTitle: 'Strona internetowa dla firmy — cena od 600 zł',
       metaDescription:
-        'Cena strony internetowej od $150: landing page, strona firmowa od $500, sklep od $400. Next.js, SEO, panel admina. 200+ projektów. Bezpłatna konsultacja.',
+        'Ile kosztuje strona dla firmy? Landing page od $150 (ok. 600 zł), strona firmowa od $500 (ok. 2000 zł), sklep od $400. Co wchodzi w cenę — TeleBots.',
       keywords:
-        'cena strony internetowej, ile kosztuje strona www, koszt strony internetowej, cena landing page, tworzenie stron www, TeleBots',
-      h1: 'Cena strony internetowej — pakiety od $150',
-      intro: 'Przejrzyste widełki cen tworzenia stron: od landing page po e-commerce na Next.js.',
+        'strona internetowa dla firmy cena, strona wizytówka cena, strona firmowa, cena strony internetowej, ile kosztuje strona www, koszt strony internetowej, cena landing page, tworzenie stron www, TeleBots',
+      h1: 'Strona internetowa dla firmy — cena od $150 (ok. 600 zł)',
+      intro: 'Przejrzyste widełki cen: landing page, strona wizytówka, strona firmowa i sklep internetowy.',
       lead:
-        'Szukasz „ceny strony internetowej”, bo potrzebujesz realnego budżetu przed startem. Poniżej — co wpływa na sumę, orientacyjne widełki według typu strony i jak przygotowujemy wycenę.',
-      breadcrumbLabel: 'Cena strony internetowej',
+        'Potrzebujesz realnego budżetu na stronę, zanim zaczniesz? Poniżej — co wpływa na sumę, orientacyjne widełki według typu strony i jak przygotowujemy wycenę.',
+      breadcrumbLabel: 'Cena strony dla firmy',
       faqTitle: 'FAQ: cena strony internetowej',
       faq: [
         {
           question: 'Ile kosztuje stworzenie strony internetowej?',
-          answer: 'Landing page — $150–300, strona firmowa — $500–800, sklep internetowy — od $400. Dokładną sumę ustalamy po briefie.',
+          answer: 'Landing page — $150–300 (ok. 600–1200 zł), strona firmowa — $500–800 (ok. 2000–3200 zł), sklep internetowy — od $400 (ok. 1600 zł). Dokładną kwotę ustalamy po briefie.',
         },
         {
           question: 'Co wchodzi w cenę?',
@@ -241,12 +241,12 @@ export const PL_WEBSITE_INTENT: Record<WebsiteIntentSlug, SeoLandingCopy> = {
   'landing-page-price': buildWebsiteIntentLanding(
     { ...LABELS, ...LANDING_PRICE_BODY },
     {
-      metaTitle: 'Ile kosztuje landing page w 2026 | od $150',
+      metaTitle: 'Ile kosztuje landing page? Cena od 600 zł',
       metaDescription:
-        'Cena landing page od $150: struktura pod konwersję, responsywność, podstawowe SEO, formularz. Start w 1–2 tygodnie. Bezpłatna konsultacja — TeleBots.',
+        'Cena landing page od $150 (ok. 600 zł): struktura pod konwersję, responsywność, podstawowe SEO, formularz. Start w 1–2 tygodnie. Bezpłatna konsultacja — TeleBots.',
       keywords:
         'ile kosztuje landing page, cena landing page, landing page pod klucz cena, zamówić landing page, koszt landing page, TeleBots',
-      h1: 'Ile kosztuje landing page — ceny od $150',
+      h1: 'Ile kosztuje landing page? Cena od $150 (ok. 600 zł)',
       intro: 'Orientacyjna cena landing page pod klucz: co wchodzi w zakres i od czego zależy budżet.',
       lead:
         'Landing page to najszybszy sposób na test oferty lub start reklam. Poniżej — typowe pakiety, terminy i co dokładnie otrzymujesz za podaną kwotę.',
@@ -255,7 +255,7 @@ export const PL_WEBSITE_INTENT: Record<WebsiteIntentSlug, SeoLandingCopy> = {
       faq: [
         {
           question: 'Ile kosztuje landing page pod klucz?',
-          answer: 'Typowy landing page to $150–300. Zaawansowane animacje, integracje lub kilka języków wpływają na wycenę.',
+          answer: 'Typowy landing page to $150–300 (ok. 600–1200 zł). Zaawansowane animacje, integracje lub kilka języków wpływają na wycenę.',
         },
         {
           question: 'Czy landing page nadaje się pod reklamy Google/Meta?',
@@ -270,12 +270,12 @@ export const PL_WEBSITE_INTENT: Record<WebsiteIntentSlug, SeoLandingCopy> = {
   'online-store-price': buildWebsiteIntentLanding(
     { ...LABELS, ...STORE_PRICE_BODY },
     {
-      metaTitle: 'Cena sklepu internetowego | od $400',
+      metaTitle: 'Ile kosztuje sklep internetowy? Od 1600 zł',
       metaDescription:
-        'Cena sklepu internetowego od $400: katalog, koszyk, płatności, panel admina, SEO. E-commerce na Next.js. 200+ projektów. Bezpłatna konsultacja — TeleBots.',
+        'Ile kosztuje sklep internetowy? Od $400 (ok. 1600 zł): katalog, koszyk, płatności, panel admina, SEO. E-commerce na Next.js. 200+ projektów. Bezpłatna konsultacja — TeleBots.',
       keywords:
         'cena sklepu internetowego, ile kosztuje sklep internetowy, koszt sklepu online, wycena e-commerce, TeleBots',
-      h1: 'Cena sklepu internetowego — od $400',
+      h1: 'Ile kosztuje sklep internetowy? Od $400 (ok. 1600 zł)',
       intro: 'Orientacyjna cena sklepu internetowego pod klucz: katalog, płatności, dostawa, panel admina.',
       lead:
         'Koszt e-commerce zależy od katalogu, płatności, dostawy i integracji. Poniżej — typowe widełki i co wchodzi w pakiet bazowy.',
@@ -284,11 +284,11 @@ export const PL_WEBSITE_INTENT: Record<WebsiteIntentSlug, SeoLandingCopy> = {
       faq: [
         {
           question: 'Ile kosztuje sklep internetowy?',
-          answer: 'Startowy — od $400. Średni z filtrami i kodami promocyjnymi — $800–1500. Zaawansowane integracje — wg specyfikacji.',
+          answer: 'Startowy — od $400 (ok. 1600 zł). Średni z filtrami i kodami promocyjnymi — $800–1500 (ok. 3200–6000 zł). Zaawansowane integracje — wg specyfikacji.',
         },
         {
           question: 'Jakie płatności integrujecie?',
-          answer: 'LiqPay, WayForPay, MonoPay, Stripe i krypto — zależnie od potrzeb Twojego rynku.',
+          answer: 'Przelewy24, Stripe, kryptowaluty i inne — zależnie od potrzeb Twojego rynku.',
         },
         ...FAQ_TAIL,
       ],

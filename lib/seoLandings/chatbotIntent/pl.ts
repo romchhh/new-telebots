@@ -17,7 +17,7 @@ const BUY_BODY: IntentBody = {
   benefits: [
     'Bot zbudowany pod Twój proces, a nie szablon z konstruktora z opłatą miesięczną',
     'Kod źródłowy i wszystkie dostępy zostają u Ciebie — bez uzależnienia od wykonawcy',
-    'Przyjmowanie płatności w czacie: LiqPay, Fondy, Stripe lub krypto',
+    'Przyjmowanie płatności w czacie: Stripe, Przelewy24 lub krypto',
     'Połączenie z CRM, Google Sheets i wewnętrznymi API Twojego zespołu',
     'Panel admina do zmiany tekstów, pakietów i mailingów bez programisty',
     'Poprawki gwarancyjne po starcie oraz instrukcja dla zespołu',
@@ -70,10 +70,10 @@ const BUY_BODY: IntentBody = {
   processTitle: 'Jak wygląda zakup',
   processSteps: [
     { title: 'Brief i wycena', text: 'Omawiamy zadanie i ustalamy zakres oraz kwotę przed rozpoczęciem prac.' },
-    { title: 'Development i demo', text: 'Pokazujemy działającego bota na etapach pośrednich — korygujesz przed startem.' },
+    { title: 'Tworzenie i demo', text: 'Pokazujemy działającego bota na etapach pośrednich — korygujesz przed startem.' },
     { title: 'Przekazanie i gwarancja', text: 'Oddajemy dostępy, kod i instrukcję. Poprawki gwarancyjne po uruchomieniu.' },
   ],
-  midCtaText: 'Powiedz, jaki proces zamknąć — dobierzemy gotowy format i podamy kwotę.',
+  midCtaText: 'Powiedz, jaki proces zautomatyzować — dobierzemy gotowy format i podamy kwotę.',
   ctaText: 'Zostaw kontakt: zakres prac i cenę wyślemy w ciągu 24 godzin.',
 };
 
@@ -195,7 +195,7 @@ const ORDER_BODY: IntentBody = {
       title: 'Trzy przykłady ceny bota Telegram',
       paragraphs: [
         'LITE $100–200 (ok. 400–800 zł): bot FAQ i leadów — powitanie, odpowiedzi na typowe pytania, przycisk do managera. Typowo 1–2 tygodnie.',
-        'PRO $200–300 (ok. 800–1 200 zł): katalog albo zapis, płatność (Stripe / LiqPay / WayForPay / Mono) i zapis do CRM lub Google Sheets. Zwykle 2–4 tygodnie.',
+        'PRO $200–300 (ok. 800–1 200 zł): katalog albo zapis, płatność (Stripe, Przelewy24 lub inna bramka) i zapis do CRM lub Google Sheets. Zwykle 2–4 tygodnie.',
         'CUSTOM od $300 (ok. 1 200 zł+): role, kalkulacje, konto klienta, kilka integracji. Termin po specyfikacji; złożone wdrożenia często 2–4 tygodnie od uzgodnionego zakresu.',
       ],
     },
@@ -218,7 +218,7 @@ const ORDER_BODY: IntentBody = {
 
 const FAQ_TAIL_PL = [
   {
-    question: 'Ile trwa development?',
+    question: 'Ile trwa tworzenie bota?',
     answer: 'MVP często 3–10 dni. Złożone integracje — 2–4 tygodnie. Odpowiedź w 24h.',
   },
   {
@@ -235,14 +235,14 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
   'chatbots-buy': buildChatbotIntentLanding(
     { ...LABELS, ...BUY_BODY },
     {
-      metaTitle: 'Kup chatboty | chatbot biznesowy pod klucz od $100',
+      metaTitle: 'Chatbot dla firmy — kup gotowe wdrożenie od 400 zł',
       metaDescription:
-        'Kup chatboty biznesowe pod klucz od $100. Leady, płatności, CRM, AI. 200+ projektów. Darmowa konsultacja — TeleBots.',
-      keywords: 'kup chatbot, chatbot biznesowy, cena chatbota, chatbot na zamówienie, TeleBots',
-      h1: 'Kup chatboty — pod klucz od $100',
+        'Kup chatbota dla firmy od $100 (ok. 400 zł): zapytania, płatności, CRM, AI. Kod i dostępy zostają u Ciebie. Darmowa konsultacja — TeleBots.',
+      keywords: 'kup chatbota, chatbot dla firmy, chatbot biznesowy, cena chatbota, chatbot na zamówienie, TeleBots',
+      h1: 'Kup chatbota dla firmy — od $100 (ok. 400 zł)',
       intro: 'Nie szablon z konstruktora — działający chatbot pod Twój proces sprzedaży i obsługi.',
-      lead: 'Szukasz „kup chatboty” — potrzebujesz gotowego narzędzia do leadów bez zespołu dev. Projektujemy, budujemy, wdrażamy i przekazujemy razem z kodem i instrukcją.',
-      breadcrumbLabel: 'Kup chatboty',
+      lead: 'Potrzebujesz gotowego narzędzia do obsługi zapytań, a nie masz własnych programistów? Projektujemy, budujemy, wdrażamy i przekazujemy razem z kodem i instrukcją.',
+      breadcrumbLabel: 'Kup chatbota',
       faqTitle: 'FAQ: zakup chatbota',
       faq: [
         {
@@ -257,24 +257,24 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
         ...FAQ_TAIL_PL,
       ],
       midCtaTitle: 'Chcesz bota pod swój scenariusz?',
-      ctaTitle: 'Kup chatbot — wycena',
+      ctaTitle: 'Kup chatbota — wycena',
     }
   ),
   'chatbot-development-price': buildChatbotIntentLanding(
     { ...LABELS, ...PRICE_BODY },
     {
-      metaTitle: 'Rozwój chatbotów cena | od $100',
+      metaTitle: 'Ile kosztuje chatbot? Cennik od 400 zł',
       metaDescription:
-        'Cena rozwoju chatbotów od $100. Pakiety LITE/PRO/CUSTOM. Płatności, CRM, AI. 200+ projektów — TeleBots.',
-      keywords: 'rozwój chatbotów cena, cena chatbota, koszt chatbota, TeleBots',
-      h1: 'Rozwój chatbotów — cena od $100',
-      intro: 'Przejrzyste widełki cenowe rozwoju chatbotów.',
-      lead: 'Szukasz ceny rozwoju chatbotów — poniżej to, co realnie kształtuje kwotę, orientacyjne widełki według typu chatbota i sposób liczenia wyceny.',
-      breadcrumbLabel: 'Cena rozwoju chatbotów',
+        'Ile kosztuje chatbot dla firmy? Od $100 (ok. 400 zł). Widełki według typu bota: zapytania, płatności, CRM, AI. Z czego składa się cena — TeleBots.',
+      keywords: 'ile kosztuje chatbot, chatbot cennik, cena chatbota, koszt chatbota, TeleBots',
+      h1: 'Ile kosztuje chatbot? Cena od $100 (ok. 400 zł)',
+      intro: 'Przejrzyste widełki cenowe tworzenia chatbotów dla firm.',
+      lead: 'Poniżej: co realnie kształtuje cenę chatbota, orientacyjne widełki według typu bota i sposób liczenia wyceny.',
+      breadcrumbLabel: 'Cena chatbota',
       faqTitle: 'FAQ: cena chatbotów',
       faq: [
         {
-          question: 'Ile kosztuje rozwój chatbota?',
+          question: 'Ile kosztuje stworzenie chatbota?',
           answer: 'LITE od $100. PRO od $200–300. CUSTOM wg specyfikacji.',
         },
         {
@@ -289,18 +289,18 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
         ...FAQ_TAIL_PL.slice(0, 2),
       ],
       midCtaTitle: 'Potrzebujesz dokładnej wyceny?',
-      ctaTitle: 'Sprawdź cenę rozwoju chatbota',
+      ctaTitle: 'Sprawdź cenę chatbota',
     }
   ),
   'telegram-bot-order-price': buildChatbotIntentLanding(
     { ...LABELS, ...ORDER_BODY },
     {
-      metaTitle: 'Cena bota Telegram na zamówienie | od $100',
+      metaTitle: 'Ile kosztuje bot Telegram? Cena od 400 zł',
       metaDescription:
         'Ile kosztuje bot Telegram na zamówienie: LITE $100–200, PRO $200–300, CUSTOM od $300. Przykłady zakresu i terminów — TeleBots.',
       keywords: 'cena bota telegram, bot telegram na zamówienie, koszt bota telegram, TeleBots',
-      h1: 'Cena bota Telegram na zamówienie',
-      intro: 'Tu jest tylko wycena bota Telegram: pakiety, przykłady zakresu i terminy. Pełny cennik stron i sklepów jest na /pl/pricing.',
+      h1: 'Ile kosztuje bot Telegram na zamówienie?',
+      intro: 'Tu jest tylko wycena bota Telegram: pakiety, przykłady zakresu i terminy. Ceny stron i sklepów znajdziesz w osobnym cenniku.',
       lead: 'Jeśli pytasz „ile kosztuje bot Telegram”, poniżej są trzy poziomy ceny i przykłady, co wchodzi w każdy z nich — bez tabel stron www.',
       breadcrumbLabel: 'Chatbot na zamówienie',
       faqTitle: 'FAQ: chatbot na zamówienie',

@@ -571,11 +571,11 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
     ],
     resourceLinksTitle: 'Powiązane materiały',
     resourceLinks: [
-      { label: 'Cena strony internetowej', href: '/pl/solutions/website-development-price' },
+      { label: 'Strona dla firmy — cena', href: '/pl/solutions/website-development-price' },
       { label: 'Koszt landing page', href: '/pl/solutions/landing-page-price' },
       { label: 'Cena sklepu online', href: '/pl/solutions/online-store-price' },
       { label: 'Strony internetowe', href: '/pl/services/websites' },
-      { label: 'Kup chatboty', href: '/pl/solutions/chatbots-buy' },
+      { label: 'Kup chatbota dla firmy', href: '/pl/solutions/chatbots-buy' },
       { label: 'Cena rozwoju chatbotów', href: '/pl/solutions/chatbot-development-price' },
       { label: 'Koszt bota Telegram na zamówienie', href: '/pl/solutions/telegram-bot-order-price' },
       { label: 'Aplikacje mobilne', href: '/pl/services/apps' },

@@ -59,7 +59,7 @@ export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): 
 }
 
 export function getSolutionLastmod(lang: SiteLanguage, slug: string): string {
-  if (lang === 'pl' && slug === 'telegram-bot-order-price') return CHANGED;
+  if (lang === 'pl' && slug !== 'data-parsers') return PL_CHANGED;
   return SITE_PAGE_LASTMOD.solution;
 }
 
