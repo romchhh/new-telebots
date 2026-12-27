@@ -62,12 +62,12 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     faq: [
       { question: 'Ile kosztuje bot Telegram?', answer: priceFaq },
       {
-        question: 'Ile trwa stworzenie bota?',
+        question: 'Ile trwa stworzenie chatbota?',
         answer:
           'Prosty bot: ok. 1–2 tygodnie. Z płatnościami i integracjami: 2–4 tygodnie. Pierwszy prototyp scenariusza możliwy szybko po starcie po uzgodnieniu zakresu.',
       },
       {
-        question: 'Czy bot nadaje się do małej firmy?',
+        question: 'Czy chatbot sprawdzi się w małej firmie?',
         answer:
           'Tak — szybsza odpowiedź i mniej utraconych zapytań zwykle zwraca się już przy umiarkowanym ruchu.',
       },
@@ -196,13 +196,13 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     },
     aboutParagraphs: [
       'Design buduje zaufanie zanim użytkownik przeczyta tekst. Chaos wizualny sygnalizuje nieprofesjonalizm — porządkujemy to procesem i pakietem plików.',
-      'TeleBots: logo i identyfikacja, UI/UX stron i aplikacji, gotowe zestawy w Figmie. Projektant z doświadczeniem w e-commerce, B2B, medycynie, edukacji, HoReCa.',
+      'TeleBots: projektowanie logo i identyfikacji wizualnej dla firm, UI/UX stron i aplikacji, gotowe zestawy w Figmie. Projektant z doświadczeniem w e-commerce, B2B, medycynie, edukacji, HoReCa.',
       'Projektujemy interfejsy pod cel: hierarchia, kolor i typografia wspierają konwersję i rozpoznawalność.',
     ],
     whatWeDoTitle: 'Zakres usług designu',
     whatWeDoItems: [
       {
-        title: 'Logo i identyfikacja',
+        title: 'Logo i identyfikacja wizualna',
         body: 'Koncepcje, iteracje, paleta, typografia, wzory, ikony. Pliki AI, SVG, PNG (jasny/ciemny).',
       },
       {
@@ -235,7 +235,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     ],
     faqTitle: 'FAQ',
     faq: [
-      { question: 'Ile kosztuje logo?', answer: priceFaq },
+      { question: 'Ile kosztuje projekt logo dla firmy?', answer: priceFaq },
       {
         question: 'W jakich formatach dostanę pliki?',
         answer: 'AI/SVG/PNG/PDF dla identyfikacji; projekt Figma z komponentami dla UI/UX.',
@@ -249,7 +249,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         answer: 'Zależy od rund i zakresu — ustalamy po briefie; orientacje w tabeli poniżej.',
       },
       {
-        question: 'Czy robicie redesign logo?',
+        question: 'Czy odświeżacie istniejące logo?',
         answer: 'Tak — aktualizacja kształtu pod digital, typografia, eksport nowych pakietów.',
       },
       {
@@ -282,7 +282,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       ],
     },
     aboutParagraphs: [
-      'Aplikacja mobilna to kanał, który zawsze jest w kieszeni klienta: push, szybki dostęp do konta, płatności bez zbędnych kart przeglądarki. Budujemy MVP, by sprawdzić pomysł — nie rok „idealnego” produktu.',
+      'Aplikacja mobilna dla firmy to kanał, który zawsze jest w kieszeni klienta: push, szybki dostęp do konta, płatności bez zbędnych kart przeglądarki. Budujemy MVP, by sprawdzić pomysł — nie rok „idealnego” produktu.',
       'Typowe technologie: React Native lub Flutter na iOS i Android z jednego kodu; moduły natywne gdy trzeba. Backend, panel i analityka idą w tym samym cyklu co ekrany.',
       'Po wdrożeniu pomagamy z aktualizacjami, weryfikacją w sklepach z aplikacjami i nowymi funkcjami — nie znikamy po przekazaniu.',
     ],
@@ -323,7 +323,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     faqTitle: 'Częste pytania',
     faq: [
       {
-        question: 'Ile kosztuje aplikacja?',
+        question: 'Ile kosztuje stworzenie aplikacji mobilnej?',
         answer: priceFaq,
       },
       {
@@ -350,20 +350,20 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
   },
   crm: {
     audienceSection: {
-      title: 'CRM na zamówienie',
+      title: 'Dedykowany system CRM',
       titleAccent: 'pasuje, jeśli:',
       items: [
         'Masz wymagania, których nie ma w uniwersalnym SaaS „dla wszystkich”',
         'Potrzebujesz własnych encji i modułów pod proces Twojej firmy',
         'Role dostępu muszą odzwierciedlać działy i strefy odpowiedzialności',
         'Zapytania z bota, strony i poczty muszą trafiać do Twoich pól',
-        'Na dashboardzie — Twoje KPI, a nie szablonowe widgety z pudełka',
+        'Na dashboardzie — Twoje KPI, a nie szablonowe widżety z pudełka',
         'Kod i dane zostają u Ciebie na dalszy rozwój',
       ],
     },
     aboutParagraphs: [
-      'Tworzymy systemy CRM na zamówienie: najpierw ustalamy nietypowe wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
-      'Typowe potrzeby, które realizujemy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
+      'Tworzymy dedykowane systemy CRM dla firm: najpierw ustalamy nietypowe wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
+      'Typowe potrzeby, które realizujemy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sprzedaży i marketingu, program poleceń, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
       'Realizacje Lumen, AdFocus i Elf Duck — trzy różne firmy z różnymi specyfikacjami. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
     ],
     whatWeDoTitle: 'Jakie nietypowe potrzeby realizujemy',
@@ -381,7 +381,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         body: 'Przychód, powtórne zakupy, aktywni klienci, kolejka zapytań — widżety z briefu, bez abonamentu za zbędne bloki SaaS.',
       },
       {
-        title: 'Integracje z istniejącym stackiem',
+        title: 'Integracje z narzędziami, których już używasz',
         body: 'Bot Telegram, formularze strony, email, płatności, Google Sheets, zewnętrzne API — statusy synchronizują się bez ręcznego kopiowania.',
       },
       {
@@ -404,18 +404,18 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     faqTitle: 'Częste pytania',
     faq: [
       {
-        question: 'Ile kosztuje CRM na zamówienie?',
+        question: 'Ile kosztuje system CRM dla firmy?',
         answer: priceFaq,
       },
       {
-        question: 'Czym to różni się od AmoCRM / Bitrix?',
+        question: 'Czym dedykowany CRM różni się od gotowego programu CRM, np. AmoCRM lub Bitrix?',
         answer:
           'Pudełko jest szybsze na start, ale dopasowuje Cię do swoich pól. CRM na zamówienie jest potrzebny przy unikalnych modułach, rolach, strefach lub integracjach — jak w przypadku Lumen, AdFocus i Elf Duck.',
       },
       {
         question: 'Jakie nietypowe projekty już realizowaliście?',
         answer:
-          'Osobne strefy farm+CRM z 4 rolami; admin studia (katalog, zapytania, media, ACL); panel e-commerce z KPI sales/marketing, referral i SKU-insights; migracje z arkuszy i API dla sąsiednich serwisów.',
+          'Osobne strefy farm+CRM z 4 rolami; admin studia (katalog, zapytania, media, ACL); panel e-commerce z KPI sprzedaży i marketingu, programem poleceń i analizą SKU; migracje z arkuszy i API dla sąsiednich serwisów.',
       },
       {
         question: 'Kiedy będzie gotowa pierwsza wersja?',

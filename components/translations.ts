@@ -2177,7 +2177,7 @@ export const translations = {
         button: 'Zamów chatbota',
         serviceHero: {
           tagline: 'Chatbot odpowiada na powtarzalne pytania i przyjmuje zamówienie, kiedy Cię nie ma.',
-          title: 'Chatboty dla firm od $100',
+          title: 'Chatbot dla firmy od $100',
           subtitle: '',
           intro:
             'Zapytanie, płatność, wpis w CRM. Krótki scenariusz w dobę, dłuższy — gdy rozpiszemy kroki.',
@@ -2202,7 +2202,7 @@ export const translations = {
         },
         descriptionSectionTitle: 'Co obejmuje tworzenie chatbotów',
         structure: {
-          mainTitle: 'Chatboty dla biznesu',
+          mainTitle: 'Tworzenie chatbotów dla firm',
           leadGenTitle: 'Chatboty do pozyskiwania klientów',
           supportTitle: 'Chatboty do obsługi klienta',
           salesTitle: 'Chatboty do automatyzacji sprzedaży',
@@ -2232,7 +2232,7 @@ export const translations = {
         button: 'Zamów projekt',
         serviceHero: {
           tagline: 'Logo i ekrany, które da się oddać do wdrożenia, a nie tylko wstawić do prezentacji.',
-          title: 'Projekt logo i interfejsu',
+          title: 'Projektowanie logo i identyfikacji wizualnej',
           subtitle: '',
           intro:
             'Figma, identyfikacja, makiety stron. Dwie–trzy rundy poprawek w zakresie, który ustaliliśmy na starcie.',
@@ -2257,8 +2257,8 @@ export const translations = {
         },
         descriptionSectionTitle: 'Specyfika UI/UX designu od TeleBots',
         structure: {
-          mainTitle: 'Branding i projektowanie UI/UX dla biznesu',
-          leadGenTitle: 'Projekt logo i identyfikacji wizualnej',
+          mainTitle: 'Identyfikacja wizualna, logo i projektowanie UI/UX dla firm',
+          leadGenTitle: 'Logo firmowe i księga znaku',
           supportTitle: 'Projekt stron internetowych i landing page',
           salesTitle: 'UI/UX dla aplikacji webowych i mobilnych',
           crmTitle: 'Systemy designu i przekazanie do deweloperów',
@@ -2274,7 +2274,7 @@ export const translations = {
         button: 'Zamów aplikację',
         serviceHero: {
           tagline: 'Aplikacja na iOS i Android. Opisujesz scenariusz — my podajemy technologie, termin i budżet.',
-          title: 'Tworzenie aplikacji mobilnych',
+          title: 'Tworzenie aplikacji mobilnych dla firm',
           subtitle: '',
           intro:
             'MVP, katalog, konto osobiste, płatności i push. Publikacja w App Store i Google Play — ze wsparciem po starcie.',
@@ -2299,7 +2299,7 @@ export const translations = {
         },
         descriptionSectionTitle: 'Co obejmuje tworzenie aplikacji w TeleBots',
         structure: {
-          mainTitle: 'Aplikacje mobilne dla firm',
+          mainTitle: 'Aplikacje mobilne na iOS i Android dla firm',
           leadGenTitle: 'MVP i aplikacje produktowe',
           supportTitle: 'iOS i Android (wieloplatformowo lub natywnie)',
           salesTitle: 'Płatności, push i konto osobiste',
@@ -2318,7 +2318,7 @@ export const translations = {
         serviceHero: {
           tagline:
             'CRM pod Twoją firmę: własne encje, role i integracje. Nie dopasowujemy biznesu do cudzego SaaS.',
-          title: 'Systemy CRM na zamówienie',
+          title: 'System CRM dla firmy na zamówienie',
           subtitle: '',
           intro:
             'Składamy system pod specyfikację Twojej firmy: moduły, uprawnienia, dashboard i powiązanie z botem/stroną. Pierwszy działający obieg w kilka tygodni po uzgodnionym briefie.',
@@ -2341,7 +2341,7 @@ export const translations = {
         },
         descriptionSectionTitle: 'Jakie nietypowe potrzeby realizujemy',
         structure: {
-          mainTitle: 'CRM na zamówienie dla firm',
+          mainTitle: 'Dedykowany system CRM dla firm',
           leadGenTitle: 'Własne moduły i encje według specyfikacji',
           supportTitle: 'Role i uprawnienia dla działów',
           salesTitle: 'Dashboard pod Twoje KPI',
