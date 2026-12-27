@@ -126,22 +126,22 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
     chatbots: {
       title: 'Chatbot dla firm: bot Telegram od 400 zł',
       description:
-        'Chatbot dla firm od 400 zł (od $100): bot Telegram zbiera leady, przyjmuje płatność i zapisuje zamówienie w CRM. Na rozmowie rozpisujemy scenariusz i podajemy termin.',
+        'Chatbot dla firm od 400 zł (od $100): bot Telegram zbiera zapytania, przyjmuje płatność i zapisuje zamówienie w CRM. Na rozmowie rozpisujemy scenariusz i podajemy termin.',
       keywords:
         'kup chatbota, bot Telegram na zamówienie, cena bota Telegram, chatbot dla firmy, płatności w bocie, TeleBots',
       openGraphTitle: 'Bot Telegram od $100',
       openGraphDescription:
-        'Leady, płatności i CRM w Telegramie. Prosty scenariusz da się złożyć w dobę.',
+        'Zapytania, płatności i CRM na Telegramie. Prosty scenariusz da się złożyć w dobę.',
     },
     websites: {
       title: 'Tworzenie stron internetowych dla firm od 600 zł',
       description:
-        'Tworzenie stron internetowych dla firm: landing od 600 zł ($150), sklep od 1600 zł ($400). Projektowanie stron www od makiety po wdrożenie.',
+        'Tworzenie stron internetowych dla firm: landing page od 600 zł ($150), sklep od 1600 zł ($400). Projektowanie stron www od makiety po wdrożenie.',
       keywords:
         'tworzenie stron internetowych, strony internetowe dla firm, projektowanie stron www, landing page, sklep internetowy, TeleBots',
       openGraphTitle: 'Strona od $150',
       openGraphDescription:
-        'Landing, strona firmowa albo sklep. Po krótkim briefie podajemy budżet i termin.',
+        'Landing page, strona firmowa albo sklep. Po krótkim briefie podajemy budżet i termin.',
     },
     design: {
       title: 'Projektowanie logo i UI/UX',
@@ -151,7 +151,7 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'projekt logo, identyfikacja wizualna, UI UX, brand book, makiety Figma, TeleBots',
       openGraphTitle: 'Logo i makiety w Figma',
       openGraphDescription:
-        'Logo, kolory, fonty i ekrany. Da się je oddać do developmentu bez domysłów.',
+        'Logo, kolory, fonty i ekrany. Da się je oddać do wdrożenia bez domysłów.',
     },
     apps: {
       title: 'Tworzenie aplikacji na iOS i Android',
@@ -161,12 +161,12 @@ export const SERVICE_PAGE_META: Record<Language, Record<ServiceId, ServicePageSe
         'aplikacja mobilna, aplikacja iOS, aplikacja Android, React Native, Flutter, MVP aplikacji, TeleBots',
       openGraphTitle: 'Aplikacje na iOS i Android',
       openGraphDescription:
-        'MVP, katalog, konto, płatności i push. Po briefie podajemy stack, termin i budżet.',
+        'MVP, katalog, konto, płatności i push. Po briefie podajemy technologie, termin i budżet.',
     },
     crm: {
       title: 'CRM na zamówienie dla firm od $750',
       description:
-        'CRM na zamówienie dla firm: własne moduły, role, KPI i integracje. ACL pod strukturę organizacji, migracja z arkuszy. Pierwszy release 3–8 tygodni — budżet po briefie.',
+        'CRM na zamówienie dla firm: własne moduły, role, KPI i integracje. Uprawnienia według struktury firmy, migracja z arkuszy. Pierwsza wersja w 3–8 tygodni — budżet po briefie.',
       keywords:
         'tworzenie crm, crm na zamówienie, system crm, lejek sprzedaży crm, integracja crm telegram, TeleBots',
       openGraphTitle: 'CRM na zamówienie dla Twojej firmy od $750',

@@ -15,21 +15,21 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         'Projekty edukacyjne: dostęp, przypomnienia, zadania',
         'Agencje nieruchomości: selekcja ofert i umówienie spotkań',
         'HoReCa: menu, rezerwacja stolika, dostawy',
-        'B2B: kwalifikacja leadów i demo',
+        'B2B: kwalifikacja klientów i prezentacje demo',
         'Media i społeczności z płatnym lub ograniczonym dostępem',
       ],
     },
     aboutParagraphs: [
-      'W komunikatorach klienci oczekują szybkiej odpowiedzi bez zbędnych kroków. Bot Telegram to kanał sprzedaży i obsługi 24/7 — lead, rezerwacja albo status zamówienia bez czekania na managera.',
+      'W komunikatorach klienci oczekują szybkiej odpowiedzi bez zbędnych kroków. Bot Telegram to kanał sprzedaży i obsługi 24/7 — zapytanie, rezerwacja albo status zamówienia bez czekania na pracownika.',
       'Dla firm z Polski robimy m.in. boty zapisów, katalog z koszykiem i powiadomienia dla zespołu. Przykład strony z rynku PL: Nieznany Piekarz — zapisy na warsztaty i Przelewy24. W botach podłączamy płatności, które realnie wdrażamy: Stripe, LiqPay, WayForPay, Mono.',
-      'LITE startuje od $100 (ok. 400 zł), PRO z płatnością i CRM — $200–300. CUSTOM od $300. Ponad 200 wdrożeń; pierwszy prototyp scenariusza — zwykle w 24 h, pełne wdrożenie 2–4 tygodnie.',
-      'Stack: Python (aiogram, Pyrogram, Telethon), Node.js, AmoCRM, HubSpot, Arkusze Google. Po starcie zostajemy przy wsparciu — zakres ustalamy osobno.',
+      'Pakiet LITE startuje od $100 (ok. 400 zł), PRO z płatnością i CRM — $200–300. CUSTOM od $300. Ponad 200 wdrożeń; pierwszy prototyp scenariusza — zwykle w 24 h, pełne wdrożenie 2–4 tygodnie.',
+      'Technologie: Python (aiogram, Pyrogram, Telethon), Node.js, AmoCRM, HubSpot, Arkusze Google. Po starcie zostajemy przy wsparciu — zakres ustalamy osobno.',
     ],
     whatWeDoTitle: 'Co budujemy',
     whatWeDoItems: [
       {
         title: 'Boty sprzedażowe w Telegramie',
-        body: 'Katalog, koszyk, płatności online (Mono, LiqPay, WayForPay). Klient kończy ścieżkę w komunikatorze, a zamówienia trafiają do CRM lub Arkuszy bez ręcznego przepisywania.',
+        body: 'Katalog, koszyk, płatności online (Mono, LiqPay, WayForPay). Klient finalizuje zakup w komunikatorze, a zamówienia trafiają do CRM lub Arkuszy bez ręcznego przepisywania.',
       },
       {
         title: 'Boty rezerwacyjne',
@@ -62,14 +62,14 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     faq: [
       { question: 'Ile kosztuje bot Telegram?', answer: priceFaq },
       {
-        question: 'Jak długo trwa development?',
+        question: 'Ile trwa stworzenie bota?',
         answer:
           'Prosty bot: ok. 1–2 tygodnie. Z płatnościami i integracjami: 2–4 tygodnie. Pierwszy prototyp scenariusza możliwy szybko po starcie po uzgodnieniu zakresu.',
       },
       {
         question: 'Czy bot nadaje się do małej firmy?',
         answer:
-          'Tak — szybsza odpowiedź i mniej utraconych leadów zwykle zwraca się już przy umiarkowanym ruchu.',
+          'Tak — szybsza odpowiedź i mniej utraconych zapytań zwykle zwraca się już przy umiarkowanym ruchu.',
       },
       {
         question: 'Czy jest opieka po wdrożeniu?',
@@ -84,7 +84,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       {
         question: 'Czy bot może łączyć się ze stroną?',
         answer:
-          'Tak — przyciski, formularze i UTM kierują leady do bota i dalej do CRM lub bazy.',
+          'Tak — przyciski, formularze i UTM kierują zapytania do bota i dalej do CRM lub bazy.',
       },
     ],
   },
@@ -93,42 +93,42 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       title: 'Strona pod klucz',
       titleAccent: 'dla Ciebie, jeśli:',
       items: [
-        'Potrzebujesz szybkiej, nowoczesnej witryny na każdym urządzeniu',
-        'Chcesz leady i płatności bez dżungli wtyczek',
+        'Potrzebujesz szybkiej, nowoczesnej strony internetowej na każdym urządzeniu',
+        'Chcesz zbierać zapytania i płatności bez plątaniny wtyczek',
         'Planujesz sklep lub katalog z wygodnym panelem',
         'Zależy Ci na SEO i czytelnej analityce',
         'Potrzebujesz integracji CRM, komunikatorów, e-maila, reklam',
         'Nie chcesz sztywnego konstruktora z tymi samymi szablonami',
-        'Szukasz partnera end-to-end: od struktury do startu i opieki',
+        'Szukasz jednego wykonawcy: od struktury do startu i opieki',
       ],
     },
     aboutParagraphs: [
       'Dla klienta z Polski liczą się trzy rzeczy na pierwszym ekranie telefonu: co sprzedajesz, ile to kosztuje i jak zostawić zapytanie. Reszta strony tego nie nadrobi.',
-      'Budujemy na Next.js 14+ i TypeScript. Landing startuje od $150 (ok. 600 zł przy kursie ok. 4 zł/$), typowo w 1–2 tygodnie. Treści i ceny zmieniasz w panelu.',
+      'Budujemy na Next.js 14+ i TypeScript. Landing page startuje od $150 (ok. 600 zł przy kursie ok. 4 zł/$), typowo w 1–2 tygodnie. Treści i ceny zmieniasz w panelu.',
       'W pakiecie: Google Analytics, Search Console, formularz do Telegrama lub e-maila, sitemap.xml i SSL. Przykłady z rynku PL: detailing EMARO Auto Care w Warszawie oraz zapisy Nieznany Piekarz z płatnością Przelewy24.',
       'Strona firmowa zwykle 2–4 tygodnie, sklep — od 4 tygodni. Budżet i etapy ustalamy po briefie; widełki w USD i orientacyjnie w PLN są w tabeli poniżej.',
     ],
     whatWeDoTitle: 'Typy stron',
     whatWeDoItems: [
       {
-        title: 'Landing',
-        body: 'Jedna strona konwersyjna: oferta, dowody społeczne, CTA. Świetny na start produktu lub kampanie płatne.',
+        title: 'Landing page',
+        body: 'Strona jednostronicowa nastawiona na sprzedaż: oferta, opinie, przycisk kontaktu. Świetny na start produktu lub kampanie płatne.',
       },
       {
-        title: 'Wizytówka',
-        body: '3–6 podstron: usługi, o nas, realizacje, kontakt — szybki zaufanie budujący zestaw informacji.',
+        title: 'Strona wizytówka',
+        body: '3–6 podstron: usługi, o nas, realizacje, kontakt — zestaw informacji, który szybko buduje zaufanie.',
       },
       {
-        title: 'Serwis firmowy',
-        body: 'Rozbudowana IA, blog, FAQ, integracje CRM i czatu — skalowalna bez przepisywania wszystkiego od zera.',
+        title: 'Strona firmowa',
+        body: 'Rozbudowana struktura, blog, FAQ, integracje CRM i czatu — skalowalna bez przepisywania wszystkiego od zera.',
       },
       {
         title: 'Sklep internetowy',
-        body: 'Katalog, filtry, koszyk, checkout, płatności, konto klienta, panel admina, opcjonalna synchronizacja stanów.',
+        body: 'Katalog, filtry, koszyk, finalizacja zamówienia, płatności, konto klienta, panel admina, opcjonalna synchronizacja stanów.',
       },
       {
         title: 'Strona dla eksperta',
-        body: 'Branding osobisty z rezerwacją (Google Calendar, Calendly lub moduł dedykowany).',
+        body: 'Marka osobista z rezerwacją (Google Calendar, Calendly lub moduł dedykowany).',
       },
     ],
     techTitle: 'Technologie',
@@ -146,17 +146,17 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       {
         question: 'Jak długo trwa realizacja?',
         answer:
-          'Landing: 1–2 tygodnie po uzgodnionym zakresie. Wizytówka: 1–2 tygodnie. Serwis firmowy: 2–4 tygodnie. Sklep zależy od integracji — opisujemy harmonogram w ofercie.',
+          'Landing page: 1–2 tygodnie po uzgodnionym zakresie. Strona wizytówka: 1–2 tygodnie. Strona firmowa: 2–4 tygodnie. Sklep zależy od integracji — opisujemy harmonogram w ofercie.',
       },
       {
         question: 'Czy pomagacie w SEO po wdrożeniu?',
         answer:
-          'Wdrażamy fundamenty techniczne. Dalszy content/linkbuilding — osobny zakres, jeśli potrzebujesz wzrostu.',
+          'Wdrażamy fundamenty techniczne. Dalsze treści i linkowanie — osobny zakres, jeśli potrzebujesz wzrostu.',
       },
       {
         question: 'Czy można zamówić sam design lub sam kod?',
         answer:
-          'Tak — projekt w Figmie, implementacja z gotowych makiet lub optymalizacja istniejącej witryny.',
+          'Tak — projekt w Figmie, wdrożenie z gotowych makiet lub optymalizacja istniejącej witryny.',
       },
       {
         question: 'Czy utrzymujecie strony po starcie?',
@@ -168,9 +168,9 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       scopeTitle: 'Co zwykle obejmuje wdrożenie',
       scopeItems: [
         'Analiza niszy i konkurentów',
-        'Wireframe’y / prototyp w Figma',
+        'Makiety i prototyp w Figma',
         'Projekt wizualny zgodny z marką',
-        'Responsywna implementacja',
+        'Wdrożenie responsywne',
         'SEO: meta, sitemap.xml, robots.txt',
         'Optymalizacja wydajności (Core Web Vitals)',
         'Formularze do Telegrama lub e-maila',
@@ -188,7 +188,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       items: [
         'Startujesz z produktem lub rebrandingiem i potrzebujesz logo oraz systemu wizualnego',
         'Strona lub aplikacja wygląda przestarzałe — potrzebny nowoczesny UI/UX',
-        'Potrzebujesz makiet w Figmie z dobrym handoffem dla devów',
+        'Potrzebujesz makiet w Figmie z dobrym przekazaniem programistom',
         'Druk i social media wymagają spójnej palety i typografii',
         'Masz zespół developerski — potrzebujesz specyfikacji i komponentów',
         'Chcesz spójności marki na wszystkich punktach styku',
@@ -196,7 +196,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     },
     aboutParagraphs: [
       'Design buduje zaufanie zanim użytkownik przeczyta tekst. Chaos wizualny sygnalizuje nieprofesjonalizm — porządkujemy to procesem i pakietem plików.',
-      'TeleBots: logo i identyfikacja, UI/UX stron i aplikacji, gotowe zestawy w Figmie. Designer z doświadczeniem w e-commerce, B2B, medycynie, edukacji, HoReCa.',
+      'TeleBots: logo i identyfikacja, UI/UX stron i aplikacji, gotowe zestawy w Figmie. Projektant z doświadczeniem w e-commerce, B2B, medycynie, edukacji, HoReCa.',
       'Projektujemy interfejsy pod cel: hierarchia, kolor i typografia wspierają konwersję i rozpoznawalność.',
     ],
     whatWeDoTitle: 'Zakres usług designu',
@@ -206,12 +206,12 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         body: 'Koncepcje, iteracje, paleta, typografia, wzory, ikony. Pliki AI, SVG, PNG (jasny/ciemny).',
       },
       {
-        title: 'Brand book',
+        title: 'Księga znaku',
         body: 'Zasady użycia logo, kolorów, typografii, odstępów, zakazów. Szablony pod social i prezentacje.',
       },
       {
         title: 'UI/UX stron',
-        body: 'Wireframe’y do pełnego UI w Figmie (desktop + mobile), auto-layout, komentarze dla devów.',
+        body: 'Wireframe’y do pełnego UI w Figmie (desktop + mobile), auto-layout, komentarze dla programistów.',
       },
       {
         title: 'UI/UX dla Telegram Web App',
@@ -230,8 +230,8 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     techLines: [
       'Figma: prototypy, UI kit, auto-layout',
       'Illustrator / Photoshop: logo i print',
-      'Komponenty i tokeny pod przewidywalny handoff',
-      'Dopasowanie do istniejącego brand booka, jeśli jest',
+      'Komponenty i zmienne dla przewidywalnego wdrożenia',
+      'Dopasowanie do istniejącej księgi znaku, jeśli jest',
     ],
     faqTitle: 'FAQ',
     faq: [
@@ -254,7 +254,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       },
       {
         question: 'Pakiety MVP dla startupów?',
-        answer: 'Tak — kompaktowe zestawy logo + baza stylu + UI landinga lub aplikacji.',
+        answer: 'Tak — kompaktowe zestawy logo + baza stylu + projekt landing page lub aplikacji.',
       },
     ],
     designExtras: {
@@ -264,7 +264,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         'Analiza: rynek, konkurencja, odbiorcy',
         'Koncepcje: 2–3 kierunki do wyboru',
         'Dopracowanie: iteracje do finału',
-        'Przekazanie: pliki, guidelines, komponenty Figma',
+        'Przekazanie: pliki, wytyczne, komponenty Figma',
       ],
     },
   },
@@ -274,23 +274,23 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       titleAccent: 'jeśli:',
       items: [
         'Potrzebujesz aplikacji na iOS i Android z jednym backendem',
-        'Startujesz MVP: katalog, konto, leady lub płatności',
-        'Chcesz push, auth i analitykę od pierwszego releasu',
+        'Startujesz MVP: katalog, konto, zapytania lub płatności',
+        'Chcesz push, logowanie i analitykę od pierwszej wersji',
         'Planujesz publikację w App Store i Google Play',
         'Potrzebujesz integracji z CRM, płatnościami, API strony lub bota',
-        'Szukasz zespołu od briefu i prototypu do releasu w store’ach',
+        'Szukasz zespołu od briefu i prototypu do publikacji w sklepach z aplikacjami',
       ],
     },
     aboutParagraphs: [
-      'Aplikacja mobilna to kanał, który zawsze jest w kieszeni klienta: push, szybki dostęp do konta, płatności bez zbędnych kart przeglądarki. Budujemy MVP, by sprawdzić hipotezę — nie rok „idealnego” produktu.',
-      'Typowy stack: React Native lub Flutter na iOS i Android z jednego kodu; moduły natywne gdy trzeba. Backend, panel i analityka idą w tym samym cyklu co ekrany.',
-      'Po releasie pomagamy z update’ami, moderacją store’ów i nowymi funkcjami — nie znikamy po przekazaniu.',
+      'Aplikacja mobilna to kanał, który zawsze jest w kieszeni klienta: push, szybki dostęp do konta, płatności bez zbędnych kart przeglądarki. Budujemy MVP, by sprawdzić pomysł — nie rok „idealnego” produktu.',
+      'Typowe technologie: React Native lub Flutter na iOS i Android z jednego kodu; moduły natywne gdy trzeba. Backend, panel i analityka idą w tym samym cyklu co ekrany.',
+      'Po wdrożeniu pomagamy z aktualizacjami, weryfikacją w sklepach z aplikacjami i nowymi funkcjami — nie znikamy po przekazaniu.',
     ],
     whatWeDoTitle: 'Co obejmuje tworzenie aplikacji',
     whatWeDoItems: [
       {
-        title: 'MVP do walidacji hipotezy',
-        body: 'Kluczowe ekrany, auth, podstawowa analityka. Szybka ścieżka do TestFlight / testów wewnętrznych Play.',
+        title: 'MVP do sprawdzenia pomysłu',
+        body: 'Kluczowe ekrany, logowanie, podstawowa analityka. Szybka ścieżka do TestFlight / testów wewnętrznych Play.',
       },
       {
         title: 'Aplikacja produktowa',
@@ -301,21 +301,21 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         body: 'Firebase / APNs: powiadomienia transakcyjne i marketingowe z segmentacją.',
       },
       {
-        title: 'Publikacja w store’ach',
-        body: 'Buildy, metadane, screeny i pomoc przy review App Store i Google Play.',
+        title: 'Publikacja w App Store i Google Play',
+        body: 'Wersje produkcyjne, opisy, zrzuty ekranu i pomoc przy weryfikacji w App Store i Google Play.',
       },
       {
         title: 'Integracje',
         body: 'Płatności, Twoja strona, bot Telegram, CRM — wspólna logika zamówień i statusów.',
       },
       {
-        title: 'Wsparcie po releasie',
-        body: 'Update’y SDK, drobne funkcje, monitoring crashy i kolejne release’y.',
+        title: 'Wsparcie po wdrożeniu',
+        body: 'Aktualizacje SDK, drobne funkcje, monitoring awarii i kolejne wersje.',
       },
     ],
     techTitle: 'Technologie',
     techLines: [
-      'React Native lub Flutter — cross-platform iOS/Android',
+      'React Native lub Flutter — wieloplatformowo na iOS i Android',
       'Swift / Kotlin — moduły natywne w razie potrzeby',
       'Node.js / Nest / Firebase — backend i realtime',
       'CI/CD: TestFlight, Play Console, GitHub Actions',
@@ -327,7 +327,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         answer: priceFaq,
       },
       {
-        question: 'React Native, Flutter czy native?',
+        question: 'React Native, Flutter czy aplikacja natywna?',
         answer:
           'Dla większości biznesowych MVP polecamy cross-platform: szybciej i taniej utrzymać jeden kod. Native — gdy potrzebne głębokie API systemowe lub UX pod platformę.',
       },
