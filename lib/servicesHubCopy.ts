@@ -236,8 +236,8 @@ const COPY: Record<Language, ServicesHubCopy> = {
       websitesPage: {
         heading: 'Tworzenie stron',
         paragraphs: [
-          'Składamy landing, stronę firmy albo sklep tak, żeby na telefonie widać było ofertę, cenę i formularz.',
-          'Panel, formularze i podstawowa analityka są w zakresie. Landing i sklep mają osobne strony.',
+          'Tworzymy landing page, stronę firmową albo sklep tak, żeby na telefonie widać było ofertę, cenę i formularz.',
+          'Panel, formularze i podstawowa analityka są w zakresie. Landing page i sklep mają osobne strony.',
         ],
         price: 'od $150',
         linkLabel: 'tworzenie stron',
@@ -273,7 +273,7 @@ const COPY: Record<Language, ServicesHubCopy> = {
         heading: 'Tworzenie CRM',
         paragraphs: [
           'Piszemy CRM pod proces konkretnej firmy: własne pola, role i dashboard, a nie pudełko „dla wszystkich”.',
-          'Leady z bota, strony i maila mogą wpadać w Wasze pola automatycznie. Kod i dane zostają u Was.',
+          'Zapytania z bota, strony i maila mogą wpadać w Wasze pola automatycznie. Kod i dane zostają u Was.',
         ],
         price: 'od $750',
         linkLabel: 'tworzenie CRM',

@@ -439,7 +439,7 @@ export default function CasePage({ caseId }: CasePageProps) {
             <PortfolioShowcaseHeading
               line1={
                 studyCopy?.relatedTitle ||
-                copy(validLang, 'Інші кейси', 'Other cases', 'Inne case’y', 'Другие кейсы')
+                copy(validLang, 'Інші кейси', 'Other cases', 'Inne realizacje', 'Другие кейсы')
               }
             />
           }

@@ -4,7 +4,7 @@ import type { CaseStudyCopy, CaseStudyDefinition } from '@/lib/caseStudies';
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie case’y' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -123,37 +123,37 @@ const flavusCapital: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Flavus Capital',
-      seoTitle: 'Case Flavus Capital: strona agencji nieruchomości w ZEA',
+      seoTitle: 'Strona agencji nieruchomości w Dubaju — Flavus Capital',
       heroTitle: 'Flavus Capital — strona agencji nieruchomości w ZEA',
       heroLead:
-        'Premium landing dla agencji w Dubaju: kupno, sprzedaż, wynajem i inwestycje. Health Check, usługi, proces i szybki kontakt przez WhatsApp.',
+        'Landing page premium dla agencji w Dubaju: kupno, sprzedaż, wynajem i inwestycje. Health Check, usługi, proces i szybki kontakt przez WhatsApp.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '4', label: 'kierunki: Buy · Sell · Rent · Invest' },
         { value: '1', label: 'Property Health Check' },
         { value: '↑', label: 'WhatsApp i Enquire od pierwszego ekranu' },
-        { value: 'UAE', label: 'fokus na rynek ZEA' },
+        { value: 'UAE', label: 'nacisk na rynek ZEA' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
-        title: 'Brief',
+        eyebrow: '/ WYZWANIE',
+        title: 'Założenia',
         lead:
           'Agencja potrzebowała strony, która od razu tłumaczy usługi w ZEA i prowadzi do konsultacji.',
         items: [
           'Pierwszy ekran: buy / sell / rent i Health Check',
           'Usługi w czytelnych blokach',
           'Właściciel szybko rozumie hold / rent / sell',
-          'Proces: brief → advise → execute → support',
+          'Proces: założenia → doradztwo → realizacja → wsparcie',
           'Telefon, e-mail i WhatsApp zawsze pod ręką',
-          'Premium wygląd pod Dubaj i mobile',
+          'Wygląd premium dopasowany do Dubaju i telefonów',
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: 'Co zbudowaliśmy',
-        lead: 'Strona-wizytówka z mocnym hero, usługami, Health Check, procesem i CTA.',
+        lead: 'Strona-wizytówka z mocnym pierwszym ekranem, usługami, Health Check, procesem i CTA.',
         items: [
-          'Hero z Speak with an advisor / Our services',
+          'Pierwszy ekran z przyciskami Speak with an advisor i Our services',
           'Karty Health Check i Buy · Sell · Rent · Invest',
           'Sekcje usług z krokami wsparcia',
           'Blok hold / rent / sell',
@@ -162,7 +162,7 @@ const flavusCapital: CaseStudyDefinition = {
         ],
       },
       outcome: {
-        eyebrow: '/ OUTCOME',
+        eyebrow: '/ EFEKT',
         title: 'Efekt',
         text:
           'Flavus Capital ma stronę premium agencji w ZEA: odwiedzający widzi usługi, rozumie kolejny krok i może od razu napisać na WhatsApp lub zostawić zapytanie.',

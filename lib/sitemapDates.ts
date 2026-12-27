@@ -23,7 +23,7 @@ export const SITE_PAGE_LASTMOD = {
 
 const CHANGED = '2026-12-26';
 /** Poprawki polskiej wersji językowej. */
-const PL_CHANGED = '2026-12-27';
+const PL_CHANGED = '2026-12-28';
 
 /** Окремий lastmod для нових/оновлених flagship-кейсів (синхронізуйте з CASE_ARTICLE_MODIFIED у lib/seo.ts). */
 const CASE_STUDY_LASTMOD: Partial<Record<string, string>> = {
@@ -36,11 +36,12 @@ const CASE_STUDY_LASTMOD: Partial<Record<string, string>> = {
   'elf-duck-crm': CHANGED,
 };
 
-export function getCaseStudyLastmod(caseId: string): string {
+export function getCaseStudyLastmod(caseId: string, lang?: SiteLanguage): string {
+  if (lang === 'pl') return PL_CHANGED;
   return CASE_STUDY_LASTMOD[caseId] ?? SITE_PAGE_LASTMOD.caseStudy;
 }
 
-const PL_TEXT_PAGES = new Set(['', '/about', '/services', '/portfolio', '/contact']);
+const PL_TEXT_PAGES = new Set(['', '/about', '/services', '/portfolio', '/contact', '/offer', '/partnership', '/terms']);
 
 export function getPageLastmod(lang: SiteLanguage, path: string, fallback: string): string {
   return lang === 'pl' && PL_TEXT_PAGES.has(path) ? PL_CHANGED : fallback;
@@ -59,7 +60,7 @@ export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): 
 }
 
 export function getSolutionLastmod(lang: SiteLanguage, slug: string): string {
-  if (lang === 'pl' && slug === 'telegram-bot-order-price') return CHANGED;
+  if (lang === 'pl' && slug !== 'data-parsers') return PL_CHANGED;
   return SITE_PAGE_LASTMOD.solution;
 }
 

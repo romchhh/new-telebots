@@ -292,7 +292,7 @@ export default function ServicePageClient({
         <section className={`bg-white py-8 ${SITE_PX}`}>
           <div className={SITE_INNER_WIDE}>
             <p className="mb-4 text-sm font-normal lowercase text-neutral-400" style={sans}>
-              {lang === 'pl' ? 'Case’y CRM' : lang === 'ru' ? 'Кейсы CRM' : 'CRM cases'}
+              {lang === 'pl' ? 'Realizacje CRM' : lang === 'ru' ? 'Кейсы CRM' : 'CRM cases'}
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link

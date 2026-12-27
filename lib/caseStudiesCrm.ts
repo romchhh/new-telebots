@@ -4,7 +4,7 @@ import type { CaseStudyCopy, CaseStudyDefinition } from '@/lib/caseStudies';
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie case’y' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -116,10 +116,10 @@ const lumenCrm: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Lumen CRM',
-      seoTitle: 'Case Lumen CRM: dedykowany CRM dla studia',
-      heroTitle: 'Lumen CRM — system pod jedną firmę',
+      seoTitle: 'Dedykowany system CRM dla studia — Lumen',
+      heroTitle: 'Lumen CRM — system CRM dla jednej firmy',
       heroLead:
-        'Nie pudełkowy SaaS — CRM pod konkretną firmę: katalog produktów, kolejka zapytań, media i role katalog vs leady.',
+        'Nie gotowy program z abonamentem, lecz CRM dla konkretnej firmy: katalog produktów, kolejka zapytań, media i osobne role dla katalogu i zapytań.',
       visitSite: 'Szczegóły projektu',
       stats: [
         { value: '1', label: 'firma — jeden brief' },
@@ -129,32 +129,32 @@ const lumenCrm: CaseStudyDefinition = {
       ],
       challenge: {
         eyebrow: '/ CUSTOM BRIEF',
-        title: 'Wymagania custom',
-        lead: 'Gotowe CRM nie pasowały — potrzebny był panel pod ich encje i uprawnienia.',
+        title: 'Indywidualne wymagania',
+        lead: 'Gotowe CRM nie pasowały — potrzebny był panel dopasowany do ich danych i uprawnień.',
         items: [
           'Katalog produktów z publikacją',
-          'Zapytania z formularzy w kolejce follow-up',
+          'Zapytania z formularzy w kolejce do kontaktu',
           'Media obok produktów',
-          'Role: katalog vs tylko leady',
+          'Role: katalog albo tylko zapytania',
           'Dashboard właściciela bez zbędnych modułów',
         ],
       },
       solution: {
         eyebrow: '/ BUILD',
         title: 'Co zbudowaliśmy',
-        lead: 'Admin CRM od zera pod strukturę studia.',
+        lead: 'Panel CRM od zera, dopasowany do struktury studia.',
         items: [
           'Products / Categories / Inquiries / Media / Settings',
           'Szybkie akcje w nagłówku',
-          'Statusy follow-up i etykiety New',
-          'ACL katalog vs leady',
+          'Statusy kontaktu i oznaczenia nowych zapytań',
+          'Uprawnienia: katalog i zapytania osobno',
         ],
       },
       outcome: {
         eyebrow: '/ ADVANTAGE',
         title: 'Korzyści dla firmy',
         text:
-          'Proces studia 1:1 w systemie: szybsza odpowiedź na leady, katalog i media w jednym miejscu, bez abonamentu za zbędne moduły. Kod i dane u klienta.',
+          'Proces studia 1:1 w systemie: szybsza odpowiedź na zapytania, katalog i media w jednym miejscu, bez abonamentu za zbędne moduły. Kod i dane u klienta.',
       },
     },
     ru: {
@@ -299,21 +299,21 @@ const adfocusCrm: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'AdFocus CRM',
-      seoTitle: 'Case AdFocus CRM: custom farm + CRM pod firmę',
-      heroTitle: 'AdFocus CRM — custom pod farm i sprzedaż',
+      seoTitle: 'System CRM na zamówienie — AdFocus',
+      heroTitle: 'AdFocus CRM — system dla farmu i sprzedaży',
       heroLead:
-        'System pod jedną firmę: osobne strefy farm i CRM, hierarchia ról, metryki profit/ban i API — poza pudełkowym SaaS.',
+        'System pod jedną firmę: osobne strefy farm i CRM, hierarchia ról, metryki profit/ban i API — zamiast gotowego programu.',
       visitSite: 'Szczegóły projektu',
       stats: [
         { value: '2', label: 'strefy: farm + CRM' },
-        { value: '4', label: 'role custom' },
+        { value: '4', label: 'własne role' },
         { value: '↑', label: 'metryki pod proces' },
         { value: '1', label: 'API + web' },
       ],
       challenge: {
         eyebrow: '/ CUSTOM BRIEF',
-        title: 'Wymagania custom',
-        lead: 'Potrzebny był system pod ich operacje — pudełko mieszałoby farm i CRM.',
+        title: 'Indywidualne wymagania',
+        lead: 'Potrzebny był system dopasowany do ich procesów — gotowy program mieszałby farm i CRM.',
         items: [
           'Dwie strefy, jedna baza — bez mieszania UI',
           'Role superadmin → farmer',
@@ -337,7 +337,7 @@ const adfocusCrm: CaseStudyDefinition = {
         eyebrow: '/ ADVANTAGE',
         title: 'Korzyści dla firmy',
         text:
-          'Operacje i sprzedaż się nie mieszają: jasne role, własne metryki, skalowanie bez vendor lock-in. Kod należy do firmy.',
+          'Operacje i sprzedaż się nie mieszają: jasne role, własne metryki, skalowanie bez uzależnienia od dostawcy. Kod należy do firmy.',
       },
     },
     ru: {
@@ -483,33 +483,33 @@ const elfDuckCrm: CaseStudyDefinition = {
     },
     pl: {
       breadcrumbLabel: 'Elf Duck CRM',
-      seoTitle: 'Case Elf Duck CRM: custom CRM sprzedaży i marketingu',
-      heroTitle: 'Elf Duck CRM — custom pod zespół e-commerce',
+      seoTitle: 'CRM dla sprzedaży i marketingu e-commerce — Elf Duck',
+      heroTitle: 'Elf Duck CRM — system dla zespołu sklepu internetowego',
       heroLead:
-        'CRM pod konkretną markę: zamówienia, klienci, leady, referral, push i insighty SKU — moduły pod ich KPI.',
+        'CRM dla konkretnej marki: zamówienia, klienci, zapytania, referral, push i analizy SKU — moduły zgodne z ich KPI.',
       visitSite: 'Szczegóły projektu',
       stats: [
-        { value: '↑', label: 'sales + marketing' },
+        { value: '↑', label: 'sprzedaż + marketing' },
         { value: '1', label: 'dashboard KPI' },
         { value: '↑', label: 'referral, promo, push' },
-        { value: '1', label: 'insighty SKU' },
+        { value: '1', label: 'analizy SKU' },
       ],
       challenge: {
         eyebrow: '/ CUSTOM BRIEF',
-        title: 'Wymagania custom',
-        lead: 'Własny CRM zamiast ciężkiego SaaS — sprzedaż i marketing z ich widgetami.',
+        title: 'Indywidualne wymagania',
+        lead: 'Własny CRM zamiast rozbudowanego programu w abonamencie — sprzedaż i marketing z ich widgetami.',
         items: [
           'Dashboard: utarg, zamówienia, średni koszyk, powtórne, anulacje',
-          'Sales & Marketing: partnerzy, cashback, kody, push',
+          'Sprzedaż i marketing: partnerzy, cashback, kody, push',
           'Karty klientów i zamówień',
-          'Leady i źródła ruchu bez Excela',
-          'Insighty SKU dla zakupów i akcji',
+          'Zapytania i źródła ruchu bez Excela',
+          'Analizy SKU dla zakupów i akcji',
         ],
       },
       solution: {
         eyebrow: '/ BUILD',
         title: 'Co zbudowaliśmy',
-        lead: 'Pełny panel z dashboardem, klientami, zamówieniami, leadami, referral i API.',
+        lead: 'Pełny panel z dashboardem, klientami, zamówieniami, zapytaniami, programem poleceń i API.',
         items: [
           'Ciemny dashboard analityczny',
           'CRUD klientów i zamówień',

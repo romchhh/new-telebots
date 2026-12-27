@@ -623,9 +623,9 @@ const en: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
 const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOutcomesCopy> = {
   websites: {
     valueLead: [
-      { text: 'Tworzymy nie stronę „dla show”, lecz ' },
-      { text: 'kanał leadów i sprzedaży', pink: true },
-      { text: ' — szybki, zrozumiały dla zespołu i spięty z CRM oraz analityką.' },
+      { text: 'Nie tworzymy strony „na pokaz”, lecz ' },
+      { text: 'kanał zapytań i sprzedaży', pink: true },
+      { text: ' — szybki, zrozumiały dla zespołu i połączony z CRM i analityką.' },
     ],
     problems: {
       eyebrow: 'Przed startem',
@@ -633,45 +633,45 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       titleAccent: 'rozwiązujemy',
       items: [
         {
-          title: 'Gubione leady',
-          body: 'Formularze, DM i menedżerowie w różnych czatach — brak jednego obrazu.',
+          title: 'Gubione zapytania',
+          body: 'Formularze, wiadomości i menedżerowie w różnych czatach — brak jednego obrazu.',
           emphasis: 'jednego obrazu',
         },
         {
-          title: 'Przepalany budżet ads',
-          body: 'Wolny landing bez konwersji — nie widać, co nie działa.',
+          title: 'Przepalany budżet reklamowy',
+          body: 'Wolny landing page bez konwersji — nie widać, co nie działa.',
           emphasis: 'bez konwersji',
         },
         {
           title: 'Ręczna praca',
-          body: 'Płatności, statusy i CRM rozłączone — godziny kopiowania.',
+          body: 'Płatności, statusy i CRM są rozłączone — godziny kopiowania.',
           emphasis: 'rozłączone',
         },
         {
-          title: 'Limit konstruktora',
-          body: 'Szablony blokują skalowanie sklepu lub logiki na zamówienie.',
+          title: 'Limity kreatora stron',
+          body: 'Szablony blokują skalowanie sklepu i własnych funkcji.',
           emphasis: 'blokują skalowanie',
         },
       ],
     },
     benefits: {
       eyebrow: 'Po wdrożeniu',
-      title: 'Korzyść dla',
+      title: 'Korzyści dla',
       titleAccent: 'klienta',
       items: [
         {
-          title: 'Przewidywalne leady',
-          body: 'Zgłoszenia trafiają do CRM lub Sheets — widać źródło.',
+          title: 'Przewidywalne zapytania',
+          body: 'Zgłoszenia trafiają do CRM lub Arkuszy Google — widać ich źródło.',
           emphasis: 'trafiają do CRM',
         },
         {
-          title: 'Szybkość mobile',
-          body: 'Next.js i RWD — szybsze strony wspierają SEO i reklamy.',
+          title: 'Szybkość na telefonie',
+          body: 'Next.js i RWD — szybkie strony wspierają SEO i reklamy.',
           emphasis: 'wspierają SEO',
         },
         {
           title: 'Jasne procesy',
-          body: 'Admin, płatności i analityka pod Twój scenariusz.',
+          body: 'Panel, płatności i analityka pod Twój scenariusz.',
           emphasis: 'pod Twój scenariusz',
         },
         {
@@ -684,9 +684,9 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
   },
   chatbots: {
     valueLead: [
-      { text: 'Bot przejmuje rutynę w czacie, żebyś ' },
-      { text: 'nie tracił leadów w nocy', pink: true },
-      { text: ' i nie powtarzał tych samych odpowiedzi.' },
+      { text: 'Bot przejmuje rutynę na czacie, by ' },
+      { text: 'nie tracić klientów w nocy', pink: true },
+      { text: ' i nie powtarzać tych samych odpowiedzi.' },
     ],
     problems: {
       eyebrow: 'Przed startem',
@@ -695,7 +695,7 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       items: [
         {
           title: 'Wolna pierwsza odpowiedź',
-          body: 'Klient pisze na Telegram — menedżer zajęty; lead stygnie.',
+          body: 'Klient pisze na Telegramie, menedżer jest zajęty i zapytanie stygnie.',
           emphasis: 'stygnie',
         },
         {
@@ -705,19 +705,19 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
         },
         {
           title: 'Płatność poza czatem',
-          body: 'Klient gotowy, ale link i potwierdzenie w innych kanałach.',
-          emphasis: 'innych kanałach',
+          body: 'Klient jest gotowy, ale link i potwierdzenie są w innych kanałach.',
+          emphasis: 'w innych kanałach',
         },
         {
           title: 'Brak bazy',
-          body: 'Czaty w messengerze, zamówienia w arkuszu — trudno mierzyć konwersję.',
+          body: 'Czaty w komunikatorze, zamówienia w arkuszu — trudno mierzyć konwersję.',
           emphasis: 'trudno mierzyć',
         },
       ],
     },
     benefits: {
       eyebrow: 'Po wdrożeniu',
-      title: 'Korzyść dla',
+      title: 'Korzyści dla',
       titleAccent: 'klienta',
       items: [
         {
@@ -727,17 +727,17 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
         },
         {
           title: 'Mniej obciążenia zespołu',
-          body: 'Menedżerzy biorą trudne sprawy, nie każde FAQ.',
-          emphasis: 'trudne sprawy',
+          body: 'Menedżerowie zajmują się trudnymi sprawami, nie każdym pytaniem z FAQ.',
+          emphasis: 'trudnymi sprawami',
         },
         {
-          title: 'Jeden flow płatności',
+          title: 'Płatność w jednym miejscu',
           body: 'Mono, LiqPay, WayForPay w bocie — bez skakania między serwisami.',
           emphasis: 'w bocie',
         },
         {
           title: 'Dane marketingowe',
-          body: 'CRM lub Sheets pokazują, co skalować w lejku.',
+          body: 'CRM lub Arkusze Google pokazują, co skalować w lejku.',
           emphasis: 'co skalować',
         },
       ],
@@ -745,9 +745,9 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
   },
   design: {
     valueLead: [
-      { text: 'Design to u nas nie „ładny obrazek”, lecz ' },
+      { text: 'Projekt to u nas nie „ładny obrazek”, lecz ' },
       { text: 'język marki i ścieżka do konwersji', pink: true },
-      { text: ' — z przekazaniem do developmentu.' },
+      { text: ' — z przekazaniem do wdrożenia.' },
     ],
     problems: {
       eyebrow: 'Przed startem',
@@ -755,17 +755,17 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       titleAccent: 'rozwiązujemy',
       items: [
         {
-          title: 'Rozjechany branding',
-          body: 'Logo, social i strona wyglądają inaczej — brak rozpoznawalności.',
+          title: 'Niespójna marka',
+          body: 'Logo, social media i strona wyglądają inaczej — brak rozpoznawalności.',
           emphasis: 'brak rozpoznawalności',
         },
         {
-          title: 'UI bez celu',
+          title: 'Interfejs bez celu',
           body: 'Użytkownik gubi się — spada liczba zgłoszeń i sprzedaży.',
           emphasis: 'gubi się',
         },
         {
-          title: 'Utrata w kodzie',
+          title: 'Straty w kodzie',
           body: 'Odstępy i stany przycisków giną między Figmą a wdrożeniem.',
           emphasis: 'giną',
         },
@@ -778,7 +778,7 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
     },
     benefits: {
       eyebrow: 'Po wdrożeniu',
-      title: 'Korzyść dla',
+      title: 'Korzyści dla',
       titleAccent: 'klienta',
       items: [
         {
@@ -792,13 +792,13 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
           emphasis: 'przed kodem',
         },
         {
-          title: 'Szybszy dev',
+          title: 'Szybsze wdrożenie',
           body: 'Komponenty i specyfikacja — mniej poprawek po wdrożeniu.',
           emphasis: 'mniej poprawek',
         },
         {
-          title: 'Skalowalny design',
-          body: 'Design system przyspiesza kolejne ekrany.',
+          title: 'Skalowalny projekt',
+          body: 'System projektowy przyspiesza tworzenie kolejnych ekranów.',
           emphasis: 'przyspiesza',
         },
       ],
@@ -808,7 +808,7 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
     valueLead: [
       { text: 'Budujemy nie „kolejny ekran”, lecz ' },
       { text: 'produkt mobilny', pink: true },
-      { text: ' na iOS i Android: od MVP do releasu w store’ach.' },
+      { text: ' na iOS i Android: od MVP do publikacji w sklepach.' },
     ],
     problems: {
       eyebrow: 'Przed projektem',
@@ -817,23 +817,23 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       items: [
         {
           title: 'Brak kanału w telefonie',
-          body: 'Klient szuka Cię w App Store / Play — a tam pusto albo obcy szablon.',
+          body: 'Klient szuka Cię w App Store / Play — a tam pusto albo cudzy szablon.',
           emphasis: 'pusto',
         },
         {
           title: 'Strona nie zastąpi aplikacji',
-          body: 'Push, offline i szybki dostęp do konta na stronie działają gorzej.',
+          body: 'Powiadomienia push, tryb offline i szybki dostęp do konta działają na stronie gorzej.',
           emphasis: 'gorzej',
         },
         {
           title: 'Dwa zespoły — dwa kody',
-          body: 'Osobne iOS i Android ciągną budżet i rozjeżdżają logikę.',
+          body: 'Osobne iOS i Android pochłaniają budżet i rozjeżdżają logikę.',
           emphasis: 'rozjeżdżają',
         },
         {
           title: 'Utknięcie na MVP',
-          body: 'Jest prototyp w Figma, ale brak zespołu, który dowiezie do store’ów.',
-          emphasis: 'do store’ów',
+          body: 'Jest prototyp w Figmie, ale brak zespołu, który doprowadzi aplikację do sklepów.',
+          emphasis: 'do sklepów',
         },
       ],
     },
@@ -844,7 +844,7 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       items: [
         {
           title: 'Jeden produkt na dwóch platformach',
-          body: 'React Native / Flutter lub native — wspólna logika i szybsze iteracje.',
+          body: 'React Native / Flutter lub wersja natywna — wspólna logika i szybsze iteracje.',
           emphasis: 'szybsze iteracje',
         },
         {
@@ -858,8 +858,8 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
           emphasis: 'mniej tarcia',
         },
         {
-          title: 'Releas w store’ach',
-          body: 'Pomagamy z kontami, buildami i moderacją App Store / Google Play.',
+          title: 'Publikacja w sklepach',
+          body: 'Pomagamy z kontami, wersjami aplikacji i moderacją App Store / Google Play.',
           emphasis: 'moderacją',
         },
       ],
@@ -869,7 +869,7 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
     valueLead: [
       { text: 'Tworzymy ' },
       { text: 'CRM na zamówienie dla Twojej firmy', pink: true },
-      { text: ' — moduły, role i KPI według Twojej specyfikacji, nie szablon SaaS.' },
+      { text: ' — moduły, role i KPI według Twojej specyfikacji, a nie szablon SaaS.' },
     ],
     problems: {
       eyebrow: 'Przed projektem',
@@ -877,17 +877,17 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       titleAccent: 'zamykamy',
       items: [
         {
-          title: 'Pudełko nie pasuje do procesu',
-          body: 'W firmie są własne encje i etapy — Amo/Bitrix zmuszają do dopasowania się do cudzych pól.',
+          title: 'Gotowy CRM nie pasuje do procesu',
+          body: 'Firma ma własne obiekty i etapy, a Amo/Bitrix zmuszają do dopasowania się do cudzych pól.',
           emphasis: 'dopasowania się',
         },
         {
-          title: 'Niestandardowe moduły „nie ma w SaaS”',
-          body: 'Strefa farm, katalog+zapytania, SKU-insights, ewidencja godzin — uniwersalne CRM tego nie umie.',
+          title: 'Brak potrzebnych modułów w SaaS',
+          body: 'Strefa farm, katalog z zapytaniami, analiza SKU, ewidencja godzin — uniwersalny CRM tego nie umie.',
           emphasis: 'nie umie',
         },
         {
-          title: 'Prawa nie odzwierciedlają działów',
+          title: 'Uprawnienia nie pasują do działów',
           body: 'Wszyscy widzą wszystko — ryzyko błędów i wycieku. Potrzebny ACL pod strukturę organizacji.',
           emphasis: 'ACL pod strukturę',
         },
@@ -905,23 +905,23 @@ const pl: Record<'websites' | 'chatbots' | 'design' | 'apps' | 'crm', ServiceOut
       items: [
         {
           title: 'Proces firmy 1:1',
-          body: 'Moduły i pola z briefu — system odwzorowuje pracę zespołu, a nie odwrotnie.',
-          emphasis: 'z briefu',
+          body: 'Moduły i pola według briefu — system odwzorowuje pracę zespołu, a nie odwrotnie.',
+          emphasis: 'według briefu',
         },
         {
           title: 'Role pod działy',
-          body: 'Każdy widzi swój kontur: sprzedaż, katalog, farm, marketing — bez zbędnego dostępu.',
-          emphasis: 'swój kontur',
+          body: 'Każdy widzi swój obszar: sprzedaż, katalog, farm, marketing — bez zbędnego dostępu.',
+          emphasis: 'swój obszar',
         },
         {
-          title: 'Własne KPI na dashboardzie',
-          body: 'Metryki, którymi realnie zarządzasz — bez abonamentu za zbędne bloki z pudełka.',
+          title: 'Własne KPI na pulpicie',
+          body: 'Metryki, którymi realnie zarządzasz — bez abonamentu za zbędne funkcje gotowych systemów.',
           emphasis: 'realnie zarządzasz',
         },
         {
           title: 'Kod i rozwój u Ciebie',
-          body: 'Repozytorium i BD są Twoje: nowe moduły pod kolejne wymagania — bez vendor lock-in.',
-          emphasis: 'bez vendor lock-in',
+          body: 'Repozytorium i baza danych są Twoje: nowe moduły pod kolejne wymagania — bez uzależnienia od dostawcy.',
+          emphasis: 'bez uzależnienia od dostawcy',
         },
       ],
     },

@@ -14,20 +14,20 @@ type AllLandings = Record<CoreSeoLandingSlug, SeoLandingCopy>;
 
 export const PL_SEO_LANDINGS: AllLandings = {
   'telegram-bots': {
-    metaTitle: 'Tworzenie chatbotów pod klucz | od $100',
+    metaTitle: 'Tworzenie chatbotów dla firm | od 400 zł',
     metaDescription:
-      'Zamów chatbota dla biznesu: leady, płatności, CRM, AI. Start od 24h, od $100. 200+ projektów. Bezpłatna konsultacja — TeleBots.',
+      'Chatbot dla firmy na Telegramie i stronie: zapytania, płatności, CRM, AI. Od $100 (ok. 400 zł), prosty bot w 3–10 dni. Darmowa konsultacja — TeleBots.',
     keywords:
-      'tworzenie chatbotów, zamówić chatbota, chatbot dla biznesu, chatbot z płatnością, integracja crm chatbot, cena chatbota, TeleBots',
-    h1: 'Tworzenie chatbotów pod klucz — od $100',
+      'tworzenie chatbotów, chatbot dla firm, bot telegram, zamówić chatbota, chatbot z płatnością, integracja crm chatbot, cena chatbota, TeleBots',
+    h1: 'Tworzenie chatbotów dla firm — od $100 (ok. 400 zł)',
     intro:
-      'Budujemy chatboty, które zbierają zgłoszenia, przyjmują płatności, odpowiadają klientom i łączą się z CRM. Bez zbędnego „kodu dla kodu” — tylko scenariusze, które oszczędzają czas i generują sprzedaż.',
+      'Budujemy chatboty, które zbierają zgłoszenia, przyjmują płatności, odpowiadają klientom i łączą się z CRM. Bez zbędnych funkcji — tylko scenariusze, które oszczędzają czas i pomagają sprzedawać.',
     lead:
-      'Chatbot zdejmuje rutynę z menedżerów: kwalifikuje zapytanie, podaje cennik, przyjmuje płatność i przekazuje „gorący” lead do CRM. Projektujemy dialog pod Twój proces sprzedaży — od prostego chatbota zgłoszeń po sprzedaż w czacie.',
+      'Chatbot odciąża zespół: kwalifikuje zapytanie, podaje cennik, przyjmuje płatność i przekazuje „gorące” zapytanie do CRM. Projektujemy dialog pod Twój proces sprzedaży — od prostego chatbota zgłoszeń po sprzedaż w czacie.',
     benefitsTitle: 'Co daje chatbot biznesowy',
     benefits: [
-      'Zgłoszenia i kwalifikacja leadów 24/7 bez menedżera na linii',
-      'Płatności LiqPay, Fondy, Stripe lub krypto bezpośrednio w czacie',
+      'Zgłoszenia i kwalifikacja klientów 24/7 bez udziału pracownika',
+      'Płatności Stripe, Przelewy24 lub krypto bezpośrednio w czacie',
       'Synchronizacja z CRM, Google Sheets, Notion i wewnętrznymi API',
       'Odpowiedzi AI na typowe pytania z eskalacją do człowieka',
       'Wysyłki, lejki i przypomnienia bez zewnętrznych serwisów',
@@ -35,7 +35,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     ],
     audienceTitle: 'Dla kogo jest ten format',
     audience: [
-      'Masz powtarzalne pytania i chcesz zdjąć je z menedżerów',
+      'Masz powtarzalne pytania i chcesz odciążyć pracowników',
       'Potrzebujesz zgłoszeń z Instagrama, reklam i strony w jednym kanale',
       'Chcesz przyjmować płatności bez osobnej strony kasowej',
       'Masz CRM i potrzebujesz automatycznej synchronizacji transakcji',
@@ -64,7 +64,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     useCasesTitle: 'Typowe scenariusze, które uruchamiamy',
     useCases: [
       {
-        title: 'Bot leadów i zapis',
+        title: 'Bot do zapytań i zapisów',
         text: 'Klient wybiera usługę, zostawia kontakt, dostaje potwierdzenie. Menedżer widzi gotowy brief w CRM.',
       },
       {
@@ -80,7 +80,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Płatność, przedłużenie, auto-dostęp do kanału/grupy, odcinanie wygasłych subskrypcji.',
       },
     ],
-    showcaseTitle: 'Case’y z naszego portfolio',
+    showcaseTitle: 'Realizacje z naszego portfolio',
     showcaseIntro:
       'Poniżej — realne boty, które zrobiliśmy pod klucz: marketplace, subskrypcje z płatnością i automatyzacja dla biznesu.',
     showcaseCaptions: [
@@ -98,31 +98,31 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         title: 'Do jakich zadań pasuje chatbot',
         paragraphs: [
-          'Bot zamyka powtarzalne scenariusze: zapis na usługę, katalog i koszyk, wsparcie klientów, onboarding pracowników, ankiety i wewnętrzne narzędzia firmy.',
+          'Bot przejmuje powtarzalne zadania: zapis na usługę, katalog i koszyk, wsparcie klientów, onboarding pracowników, ankiety i wewnętrzne narzędzia firmy.',
           'Jeśli masz już stronę lub Instagram — bot staje się kanałem, w którym klient szybciej zostawia kontakt i dochodzi do płatności bez zbędnych kroków.',
-          'Nie „rysujemy przycisków dla przycisków”. Najpierw ustalamy cel biznesowy (lead, sprzedaż, wsparcie, subskrypcja), potem budujemy minimalny scenariusz, który można sprawdzić na realnych dialogach.',
+          'Nie „rysujemy przycisków dla przycisków”. Najpierw ustalamy cel biznesowy (zapytanie, sprzedaż, wsparcie, subskrypcja), potem budujemy minimalny scenariusz, który można sprawdzić na realnych dialogach.',
         ],
       },
       {
         title: 'Jak tworzymy chatboty',
         paragraphs: [
           'Zaczynamy od scenariusza i celu. Dalej — prototyp dialogu, integracje, testowy start i przekazanie z instrukcją.',
-          'Stack pod zadanie: Node.js / Python, API komunikatorów i widgety na stronie, webhooki, bazy danych, płatności i CRM. Typowy MVP — od kilku dni do 2–3 tygodni.',
+          'Technologie dobieramy do zadania: Node.js / Python, API komunikatorów i widgety na stronie, webhooki, bazy danych, płatności i CRM. Typowy MVP — od kilku dni do 2–3 tygodni.',
           'Po starcie patrzymy na realne rozmowy: gdzie użytkownicy się gubią, jakie pytania się powtarzają, co warto wynieść do AI lub osobnej gałęzi menu.',
         ],
       },
       {
         title: 'Dlaczego zamawiają w TeleBots',
         paragraphs: [
-          'Jeden zespół zamyka scenariusz, kod, integracje i start — bez „przerzucania” między agencją, freelancerm a supportem.',
-          'Mamy doświadczenie zarówno z prostymi leadami, jak i złożonymi produktami: mini-API, płatności, subskrypcje, panele admina. Możemy też pracować jako podwykonawca dla agencji z potokiem zapytań.',
+          'Jeden zespół odpowiada za scenariusz, kod, integracje i wdrożenie — bez przerzucania zadań między agencją, freelancerem i obsługą.',
+          'Mamy doświadczenie zarówno z prostymi leadami, jak i złożonymi produktami: mini-API, płatności, subskrypcje, panele admina. Możemy też pracować jako podwykonawca dla agencji ze stałym napływem zleceń.',
         ],
       },
     ],
     processTitle: 'Etapy pracy',
     processSteps: [
       { title: 'Brief i scenariusz', text: 'Ustalamy cel, kroki dialogu, integracje i kryteria sukcesu.' },
-      { title: 'Rozwój i testy', text: 'Budujemy chatbota, podłączamy płatności/CRM, sprawdzamy na realnych case’ach.' },
+      { title: 'Rozwój i testy', text: 'Budujemy chatbota, podłączamy płatności/CRM, sprawdzamy na realnych przypadkach.' },
       { title: 'Start i wsparcie', text: 'Deploy, instrukcja dla zespołu, poprawki po pierwszych tygodniach użycia.' },
     ],
     faqTitle: 'Częste pytania o tworzenie chatbotów',
@@ -153,28 +153,28 @@ export const PL_SEO_LANDINGS: AllLandings = {
           'Tak. Często startujemy od jasnego menu i przycisków, a AI podłączamy w drugim etapie — gdy jest baza pytań i jasne reguły odpowiedzi.',
       },
     ],
-    midCtaTitle: 'Chcesz zobaczyć, jak chatbot zamknie Twój scenariusz?',
+    midCtaTitle: 'Chcesz zobaczyć, jak chatbot obsłuży Twój proces?',
     midCtaText: 'Napisz 3–5 kroków, które teraz robi menedżer ręcznie — zaproponujemy schemat chatbota.',
     ctaTitle: 'Potrzebujesz chatbota pod swój proces?',
     ctaText: 'Krótko opisz zadanie — zaproponujemy scenariusz, termin i orientacyjną cenę.',
     relatedServiceLabel: 'Wszystkie chatboty i integracje',
     pricingLabel: 'Ceny i pakiety',
-    portfolioLabel: 'Case’y w portfolio',
+    portfolioLabel: 'Realizacje w portfolio',
     contactLabel: 'Napisz do nas',
     breadcrumbLabel: 'Chatboty',
   },
   'landing-pages': {
-    metaTitle: 'Tworzenie landing page pod klucz | od $150',
+    metaTitle: 'Tworzenie landing page dla firm | od 600 zł',
     metaDescription:
-      'Zamów landing pod klucz: struktura pod konwersję, responsywność, baza SEO, szybki start od $150. Typowo 1–2 tygodnie. Bezpłatna konsultacja — TeleBots.',
+      'Landing page dla firmy od $150 (ok. 600 zł): struktura pod konwersję, wersja mobilna, podstawy SEO, formularz. Zwykle 1–2 tygodnie. Darmowa konsultacja — TeleBots.',
     keywords:
-      'tworzenie landingu, landing pod klucz, zamówić landing, landing page, sprzedający landing, strona jednostronicowa, cena landingu, TeleBots',
-    h1: 'Tworzenie landing page pod klucz — od $150',
+      'tworzenie landing page, landing page dla firmy, strona one page, zamówić landing page, strona jednostronicowa, landing page cena, TeleBots',
+    h1: 'Tworzenie landing page dla firm — od $150 (ok. 600 zł)',
     intro:
-      'Budujemy landingu pod start oferty, reklamy i zbieranie zgłoszeń: jasna struktura, szybkie ładowanie, responsywność oraz formularz/CTA prowadzące do kontaktu lub płatności.',
+      'Tworzymy landing page pod start oferty, reklamy i zbieranie zgłoszeń: jasna struktura, szybkie ładowanie, responsywność oraz formularz/CTA prowadzące do kontaktu lub płatności.',
     lead:
-      'Landing to nie „ładny obrazek”, tylko narzędzie lejka. Składamy bloki pod obiekcje klienta, stawiamy nacisk na wersję mobilną (tam jest główny ruch z reklam) i podłączamy analitykę, żeby było widać, co działa.',
-    benefitsTitle: 'Co wchodzi w landing',
+      'Landing page to nie „ładny obrazek”, tylko narzędzie lejka. Składamy bloki pod obiekcje klienta, stawiamy nacisk na wersję mobilną (tam jest główny ruch z reklam) i podłączamy analitykę, żeby było widać, co działa.',
+    benefitsTitle: 'Co zawiera landing page',
     benefits: [
       'Struktura bloków pod ofertę i obiekcje klienta',
       'Responsywność pod mobile (główny ruch z reklam)',
@@ -183,14 +183,14 @@ export const PL_SEO_LANDINGS: AllLandings = {
       'Podstawowa analityka (GA4 / Meta Pixel w razie potrzeby)',
       'Poprawki po starcie w ramach uzgodnionego zakresu',
     ],
-    audienceTitle: 'Kiedy landing to właściwy format',
+    audienceTitle: 'Kiedy landing page to właściwy format',
     audience: [
       'Uruchamiasz nową ofertę lub promocję pod reklamy',
       'Potrzebujesz testu produktu bez dużej wielostronicowej strony',
       'Masz ruch z Meta / Google i liczy się konwersja w zgłoszenie',
       'Chcesz szybki start w 1–2 tygodnie',
       'Potrzebujesz strony pod jeden produkt, usługę lub wydarzenie',
-      'Planujesz później skalować do korporacyjnej strony lub sklepu',
+      'Planujesz później rozbudować go do strony firmowej lub sklepu',
     ],
     deliverablesTitle: 'Co oddajemy',
     deliverables: [
@@ -203,7 +203,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Responsywność, szybkość, poprawne meta-tagi, formularze i podłączenie domeny.',
       },
       {
-        title: 'Integracje zgłoszeń',
+        title: 'Obsługa zgłoszeń',
         text: 'Formularz → e-mail / CRM / Sheets. W razie potrzeby — połączenie z chatbotem.',
       },
       {
@@ -211,7 +211,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Czysty kod i struktura, którą można rozbudować do strony z wieloma podstronami.',
       },
     ],
-    useCasesTitle: 'Do jakich zadań robimy landingu',
+    useCasesTitle: 'Kiedy tworzymy landing page',
     useCases: [
       {
         title: 'Oferta reklamowa',
@@ -226,28 +226,28 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Zapis, telefon, dojazd, social proof — szybko i jasno z telefonu.',
       },
       {
-        title: 'B2B lead gen',
-        text: 'Case’y, stack, formularz briefu — menedżer dostaje zakwalifikowane zapytanie.',
+        title: 'Pozyskiwanie klientów B2B',
+        text: 'Realizacje, technologie, formularz briefu — handlowiec dostaje zweryfikowane zapytanie.',
       },
     ],
     showcaseTitle: 'Przykłady z portfolio',
     showcaseIntro: 'Strony i witryny zbudowane pod konwersję i nowoczesny styl wizualny.',
     showcaseCaptions: [
-      'Landing / oferta pod start',
+      'Landing page pod start oferty',
       'Strona marki z naciskiem na wizual',
       'Format osobisty / ekspercki',
     ],
     stats: [
-      { value: 'od $150', label: 'landing pod klucz' },
+      { value: 'od $150', label: 'landing page' },
       { value: '7–14 dni', label: 'typowy termin' },
-      { value: 'Next.js', label: 'nowoczesny stack' },
+      { value: 'Next.js', label: 'nowoczesna technologia' },
       { value: 'baza SEO', label: 'od pierwszego dnia' },
     ],
     sections: [
       {
-        title: 'Kiedy potrzebny jest osobny landing',
+        title: 'Kiedy potrzebny jest osobny landing page',
         paragraphs: [
-          'Landing działa lepiej niż „duża strona”, gdy jest jedna oferta, kampania reklamowa lub potrzebny szybki test produktu bez zbędnych podstron.',
+          'Landing page (strona jednostronicowa, one page) działa lepiej niż „duża strona”, gdy jest jedna oferta, kampania reklamowa lub potrzebny szybki test produktu bez zbędnych podstron.',
           'Składamy stronę tak, by użytkownik w 5–10 sekund zrozumiał wartość i zrobił kolejny krok — zgłoszenie, telefon lub płatność.',
           'Jeśli po teście oferta wchodzi — rozbudowujemy do wielostronicowej witryny lub e-commerce, zachowując system designu i analitykę.',
         ],
@@ -255,30 +255,30 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         title: 'Technologie i SEO',
         paragraphs: [
-          'Build na nowoczesnym stacku (często Next.js): szybkość, czysty HTML, poprawne meta-tagi. To pomaga i reklamom, i organicznemu wyszukiwaniu.',
+          'Budujemy w nowoczesnej technologii (często Next.js): szybkość, czysty HTML, poprawne meta-tagi. To pomaga i reklamom, i organicznemu wyszukiwaniu.',
           'Zakładamy logiczną hierarchię nagłówków, alt dla obrazów, poprawny viewport i podstawowe tagi Open Graph do udostępniania.',
         ],
       },
     ],
-    processTitle: 'Jak uruchamiamy landing',
+    processTitle: 'Jak uruchamiamy landing page',
     processSteps: [
       { title: 'Oferta i struktura', text: 'Ustalamy USP, bloki, teksty i referencje.' },
-      { title: 'Design i build', text: 'Makiety albo od razu rozwój z responsywnym layoutem.' },
+      { title: 'Projekt i wdrożenie', text: 'Makiety albo od razu wdrożenie responsywnej strony.' },
       { title: 'Start', text: 'Domena, formularze, analityka, sprawdzenie szybkości i wersji mobilnej.' },
     ],
-    faqTitle: 'Pytania o landingu',
+    faqTitle: 'Pytania o landing page',
     faq: [
       {
-        question: 'Ile kosztuje landing?',
+        question: 'Ile kosztuje landing page?',
         answer:
-          'Typowy landing pod klucz — od $150. Złożone animacje, integracje lub wielojęzyczność wpływają na wycenę.',
+          'Typowy landing page — od $150 (ok. 600 zł). Złożone animacje, integracje lub wielojęzyczność wpływają na wycenę.',
       },
       {
         question: 'W ile można uruchomić?',
         answer: 'Często 7–14 dni od uzgodnionego briefu. Pilne starty omawiamy osobno.',
       },
       {
-        question: 'Czy landing nadaje się do reklam Google/Meta?',
+        question: 'Czy landing page nadaje się do reklam Google/Meta?',
         answer: 'Tak. Robimy szybką wersję mobilną, jasne CTA i spełniamy wymagania techniczne paneli reklamowych.',
       },
       {
@@ -286,31 +286,31 @@ export const PL_SEO_LANDINGS: AllLandings = {
         answer: 'Tak — uk/en/pl/ru lub inne. Wielojęzyczność zakładamy w strukturze URL i meta-tagach.',
       },
     ],
-    midCtaTitle: 'Masz ofertę, ale nie ma strony pod reklamy?',
+    midCtaTitle: 'Masz ofertę, ale brakuje strony pod reklamy?',
     midCtaText: 'Wyślij niszę i cel (zgłoszenie / telefon / płatność) — zaproponujemy strukturę bloków.',
-    ctaTitle: 'Potrzebujesz landingu pod reklamę lub start?',
+    ctaTitle: 'Potrzebujesz landing page pod reklamę lub start?',
     ctaText: 'Napisz niszę i cel strony — zaproponujemy strukturę i termin.',
     relatedServiceLabel: 'Wszystkie strony i rozwiązania web',
     pricingLabel: 'Ceny stron',
     portfolioLabel: 'Przykłady prac',
     contactLabel: 'Zostaw zgłoszenie',
-    breadcrumbLabel: 'Landingi',
+    breadcrumbLabel: 'Landing page',
   },
   'online-stores': {
-    metaTitle: 'Tworzenie sklepu internetowego pod klucz | od $400',
+    metaTitle: 'Tworzenie sklepów internetowych | od 1600 zł',
     metaDescription:
-      'Sklep internetowy pod klucz od $400: katalog, koszyk, płatności, dostawa, admin. Next.js, SEO i szybkość. Konsultacja bezpłatna — TeleBots.',
+      'Sklep internetowy dla firmy od $400 (ok. 1600 zł): katalog, koszyk, płatności, dostawa, panel administracyjny, podstawy SEO. Darmowa konsultacja — TeleBots.',
     keywords:
-      'tworzenie sklepu internetowego, sklep internetowy pod klucz, stworzyć sklep online, e-commerce Next.js, sklep z płatnością, cena sklepu internetowego, TeleBots',
-    h1: 'Tworzenie sklepu internetowego pod klucz — od $400',
+      'tworzenie sklepów internetowych, sklep internetowy dla firmy, stworzyć sklep online, e-commerce Next.js, sklep z płatnością, cena sklepu internetowego, TeleBots',
+    h1: 'Tworzenie sklepów internetowych — od $400 (ok. 1600 zł)',
     intro:
       'Budujemy e-commerce wygodny dla kupującego i dla Ciebie: katalog, filtry, koszyk, płatności, statusy zamówień oraz integracje z dostawą lub CRM.',
     lead:
-      'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub UX marki. Budujemy katalog i checkout tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
+      'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub wygląd i wygodę marki. Budujemy katalog i koszyk tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
     benefitsTitle: 'Co dostajesz w sklepie',
     benefits: [
       'Katalog z wariantami produktów, wyszukiwaniem i filtrami',
-      'Koszyk, checkout i płatności online',
+      'Koszyk, finalizacja zamówienia i płatności online',
       'Responsywność i szybkość — krytyczne dla konwersji z mobile',
       'Struktura SEO kategorii i kart produktów',
       'Procesy admina: zamówienia, statusy, podstawowe raporty',
@@ -373,8 +373,8 @@ export const PL_SEO_LANDINGS: AllLandings = {
     stats: [
       { value: 'od $400', label: 'start sklepu' },
       { value: 'Next.js', label: 'szybkość i SEO' },
-      { value: 'płatności', label: 'karty / krypto' },
-      { value: 'mobile', label: 'first UX' },
+      { value: 'płatności', label: 'Przelewy24 / Stripe' },
+      { value: 'mobile', label: 'w pierwszej kolejności' },
     ],
     sections: [
       {
@@ -386,7 +386,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         ],
       },
       {
-        title: 'Stack i wsparcie',
+        title: 'Technologie i wsparcie',
         paragraphs: [
           'Często używamy Next.js: szybkie strony, wygodne SEO, elastyczne integracje.',
           'Po starcie pomagamy z poprawkami, nowymi sekcjami i optymalizacją lejka zamówienia.',
@@ -396,7 +396,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     processTitle: 'Etapy startu sklepu',
     processSteps: [
       { title: 'Katalog i logika', text: 'Produkty, warianty, ceny, dostawa, płatności, role.' },
-      { title: 'UX i rozwój', text: 'Strony katalogu, karty, koszyk, checkout, admin.' },
+      { title: 'UX i rozwój', text: 'Strony katalogu, karty, koszyk, finalizacja zamówienia, panel administracyjny.' },
       { title: 'Start i szkolenie', text: 'Testowe zamówienia, domena, instrukcja dla zespołu.' },
     ],
     faqTitle: 'Pytania o sklepy internetowe',
@@ -404,7 +404,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         question: 'Ile kosztuje sklep internetowy?',
         answer:
-          'Typowy sklep internetowy pod klucz — od $400. Cena zależy od katalogu, integracji i logiki checkout; dokładny zakres podajemy po krótkim audycie wymagań.',
+          'Typowy sklep internetowy — od $400 (ok. 1600 zł). Cena zależy od katalogu, integracji i sposobu składania zamówień; dokładny zakres podajemy po krótkim audycie wymagań.',
       },
       {
         question: 'Czy można przenieść produkty z Excela / innego sklepu?',
@@ -417,7 +417,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       },
       {
         question: 'Jakie płatności podłączacie?',
-        answer: 'Bramki kartowe (np. WayForPay), Stripe, krypto i inne — pod geo i model biznesowy.',
+        answer: 'Przelewy24, Stripe, kryptowaluty i inne — zależnie od rynku i modelu biznesowego.',
       },
     ],
     midCtaTitle: 'Planujesz start lub migrację sklepu?',
@@ -426,14 +426,14 @@ export const PL_SEO_LANDINGS: AllLandings = {
     ctaText: 'Krótki brief — i dostaniesz orientacyjną architekturę z etapami.',
     relatedServiceLabel: 'Tworzenie stron',
     pricingLabel: 'Orientacyjne ceny',
-    portfolioLabel: 'Case’y e-commerce',
+    portfolioLabel: 'Realizacje e-commerce',
     contactLabel: 'Omówić projekt',
     breadcrumbLabel: 'Sklepy internetowe',
   },
   'ai-chatbots': {
     metaTitle: 'Chatbot AI dla biznesu | strona i komunikatory',
     metaDescription:
-      'Chatbot AI na bazie GPT: odpowiedzi z Twojej bazy wiedzy, kwalifikacja leadów, wsparcie 24/7 na stronie lub w komunikatorze. Konsultacja — TeleBots.',
+      'Chatbot AI na bazie GPT: odpowiedzi z Twojej bazy wiedzy, kwalifikacja klientów, wsparcie 24/7 na stronie lub w komunikatorze. Konsultacja — TeleBots.',
     keywords:
       'chatbot ai, bot chatgpt dla biznesu, chatbot ai na stronie, sieć neuronowa do wsparcia, bot ze sztuczną inteligencją, konsultant ai, TeleBots',
     h1: 'Chatbot AI dla biznesu — na stronie i w czacie',
@@ -444,7 +444,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     benefitsTitle: 'Możliwości bota AI',
     benefits: [
       'Odpowiedzi na podstawie Twojego cennika, FAQ i polityki firmy',
-      'Kwalifikacja leadów i zbieranie kontaktów w wygodnym scenariuszu',
+      'Kwalifikacja klientów i zbieranie kontaktów w wygodnym scenariuszu',
       'Wsparcie w kilku językach bez osobnego zespołu',
       'Eskalacja do człowieka z kontekstem dialogu',
       'Działa na stronie, w komunikatorze lub w obu kanałach',
@@ -457,7 +457,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       'Potrzebujesz odpowiedzi 24/7 bez rozszerzania zespołu',
       'Klienci piszą swobodnie, nie tylko klikają przyciski',
       'Chcesz hybrydę: menu do akcji + AI do wyjaśnień',
-      'Wrażliwa nisza — potrzebne ostrożne odpowiedzi i handoff',
+      'Wrażliwa branża — potrzebne ostrożne odpowiedzi i przekazanie do człowieka',
     ],
     deliverablesTitle: 'Co wchodzi we wdrożenie',
     deliverables: [
@@ -466,7 +466,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Zbieranie i strukturyzacja materiałów, ton komunikacji, tematy tabu.',
       },
       {
-        title: 'Scenariusz i guardrails',
+        title: 'Scenariusz i zasady bezpieczeństwa',
         text: 'Reguły odpowiedzi, eskalacja, zbieranie leada, zakaz zmyślania.',
       },
       {
@@ -507,8 +507,8 @@ export const PL_SEO_LANDINGS: AllLandings = {
     stats: [
       { value: 'GPT', label: 'nowoczesne modele' },
       { value: '24/7', label: 'odpowiedzi' },
-      { value: 'hybrid', label: 'przyciski + AI' },
-      { value: 'handoff', label: 'do człowieka' },
+      { value: 'przyciski', label: 'oraz AI' },
+      { value: 'człowiek', label: 'w trudnych sprawach' },
     ],
     sections: [
       {
@@ -523,14 +523,14 @@ export const PL_SEO_LANDINGS: AllLandings = {
         title: 'Bezpieczeństwo i jakość odpowiedzi',
         paragraphs: [
           'Ograniczamy źródła wiedzy, dodajemy reguły i testy na typowych dialogach.',
-          'Dla wrażliwych tematów ustawiamy ostrożne odpowiedzi i obowiązkowy handoff do specjalisty.',
+          'Dla wrażliwych tematów ustawiamy ostrożne odpowiedzi i obowiązkowe przekazanie do specjalisty.',
         ],
       },
     ],
     processTitle: 'Jak podłączamy AI',
     processSteps: [
       { title: 'Baza wiedzy', text: 'Zbieramy FAQ, dokumenty, ton komunikacji i tabu.' },
-      { title: 'Scenariusz i integracja', text: 'Kanał (strona/komunikator), CRM, przekazanie leadów.' },
+      { title: 'Scenariusz i integracja', text: 'Kanał (strona/komunikator), CRM, przekazanie zapytań.' },
       { title: 'Testy i tuning', text: 'Kontrola jakości, poprawki promptów, monitoring pierwszych tygodni.' },
     ],
     faqTitle: 'Pytania o chatboty AI',
@@ -541,7 +541,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       },
       {
         question: 'Czy AI zastąpi menedżerów?',
-        answer: 'Zwykle nie — zdejmuje część typowych pytań i daje cieplejsze leady. Żywa sprzedaż zostaje przy zespole.',
+        answer: 'Zwykle nie — przejmuje część typowych pytań i dostarcza lepiej przygotowane zapytania. Żywa sprzedaż zostaje przy zespole.',
       },
       {
         question: 'Ile kosztuje bot AI?',
@@ -553,7 +553,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       },
     ],
     midCtaTitle: 'Masz przykłady pytań klientów?',
-    midCtaText: 'Wyślij 10–20 realnych wiadomości — powiemy, czy AI je dobrze zamknie.',
+    midCtaText: 'Wyślij 10–20 realnych wiadomości — powiemy, czy AI dobrze na nie odpowie.',
     ctaTitle: 'Chcesz wsparcie AI bez chaosu w odpowiedziach?',
     ctaText: 'Wyślij przykłady pytań klientów — ocenimy, czy AI pasuje właśnie Tobie.',
     relatedServiceLabel: 'Chatboty TeleBots',

@@ -319,10 +319,10 @@ const en: OfferPageCopy = {
 };
 
 const pl: OfferPageCopy = {
-  metaTitle: 'Strona za $200 — darmowa konsultacja i prototyp strony',
+  metaTitle: 'Strona internetowa za $200 — darmowy prototyp',
   metaDescription:
     'Zobacz, jak będzie wyglądać Twoja strona jeszcze przed płatnością. Darmowa konsultacja + prototyp strony. Jeśli pasuje — dokończymy za $200 w 5 dni roboczych.',
-  metaKeywords: 'strona za 200 dolarów, darmowy prototyp strony, strona dla MŚP, landing Next.js, TeleBots',
+  metaKeywords: 'strona za 200 dolarów, darmowy prototyp strony, strona dla MŚP, landing page Next.js, TeleBots',
   breadcrumb: 'Oferta $200',
   navLabel: 'Strona za $200',
   heroEyebrow: 'Oferta · strona za $200',
@@ -333,7 +333,7 @@ const pl: OfferPageCopy = {
   heroNote: 'Bez przedpłaty. Bez zobowiązań.',
   riskTitle: 'A jeśli się nie spodoba?',
   riskLead:
-    'Największy strach MŚP: „Zapłacę — i dostanę nie to”. Zamykamy od razu: najpierw widzisz prototyp — potem płacisz. Bez kota w worku.',
+    'Największa obawa małych firm: „Zapłacę i dostanę nie to”. Rozwiewamy ją od razu: najpierw widzisz prototyp — potem płacisz. Bez kota w worku.',
   riskPoints: [
     'Najpierw konsultacja i prototyp strony',
     'Płacisz tylko, gdy prototyp pasuje',
@@ -343,7 +343,7 @@ const pl: OfferPageCopy = {
   riskBeamOff: 'Wyłącz światło',
   painTitle: 'Znasz to?',
   painItems: [
-    'Freelancer obiecał — zniknął.',
+    'Freelancer obiecał i zniknął.',
     'Agencja zrobiła szablon za $800.',
     'Strona jest, ale wstyd pokazywać.',
     'Nie wiem ile kosztuje i co dostanę.',
@@ -359,7 +359,7 @@ const pl: OfferPageCopy = {
     {
       badge: '02 · Free',
       title: 'Prototyp strony',
-      text: 'Działająca strona: strona główna + 1–2 sekcje, responsyw. Otwierasz w przeglądarce — widzisz efekt przed płatnością.',
+      text: 'Działająca strona: strona główna + 1–2 sekcje, wersja mobilna. Otwierasz w przeglądarce — widzisz efekt przed płatnością.',
     },
   ],
   priceTitle: 'Co wchodzi w $200',
@@ -368,7 +368,7 @@ const pl: OfferPageCopy = {
   priceItems: [
     'Next.js lub statyka',
     'Podstawy SEO',
-    'Pełna responsywność',
+    'Pełne dopasowanie do telefonów',
     'Formularz zgłoszeń',
     'Podłączenie do CRM lub Telegram',
     '5 dni roboczych',
@@ -376,7 +376,7 @@ const pl: OfferPageCopy = {
   ],
   priceNote: 'Po akceptacji prototypu — stała cena, stały zakres.',
   priceScopeText:
-    'Oferta $200 dotyczy wyłącznie prostych landingów z prostymi integracjami — formularze, CRM, Telegram itd. Dla wielostronicowych stron, sklepów internetowych z płatnościami i bardziej złożonych projektów obowiązują inne stawki — zobacz',
+    'Oferta $200 dotyczy wyłącznie prostych stron typu landing page z prostymi integracjami — formularze, CRM, Telegram itd. Dla wielostronicowych stron, sklepów internetowych z płatnościami i bardziej złożonych projektów obowiązują inne stawki — zobacz',
   priceScopePricingLabel: 'Cennik i pakiety',
   priceScopeWebsitesLabel: 'Strony i e-commerce',
   casesTitle: 'Podobne projekty',
@@ -384,23 +384,23 @@ const pl: OfferPageCopy = {
     {
       id: 'butenko-fit',
       niche: 'Marka osobista · fitness',
-      task: 'Oddać vibe ekspertki i prowadzić do zapisu na programy.',
-      solution: 'Wielostronicowa strona: osobne programy, powietrze, jakościowe zdjęcia.',
+      task: 'Oddać styl ekspertki i prowadzić do zapisu na programy.',
+      solution: 'Wielostronicowa strona: osobne strony programów, przestrzeń, dobre zdjęcia.',
       result: 'Sprzedaż kursów 24/7 bez wyglądu szablonu',
     },
     {
       id: 'zavadska',
       niche: 'Psycholog · marka osobista',
       task: 'Zbudować zaufanie przed pierwszą sesją i uprościć zapis.',
-      solution: 'Spokojny design, nacisk na ekspertyzę, zapis online.',
+      solution: 'Spokojny projekt, nacisk na kompetencje, zapis online.',
       result: 'Wyraźna ścieżka do pierwszej konsultacji',
     },
     {
       id: 'newlineschool',
       niche: 'Edukacja · szkoła angielskiego',
-      task: 'Zrobić ze strony kanał leadów, nie wizytówkę.',
-      solution: 'Formy lekcji próbnych, test poziomu, blog SEO, czysty kod.',
-      result: 'Narzędzie pod Ads i organic',
+      task: 'Zrobić ze strony źródło zgłoszeń, nie tylko wizytówkę.',
+      solution: 'Formularze lekcji próbnych, test poziomu, blog SEO, czysty kod.',
+      result: 'Narzędzie pod reklamy i ruch z wyszukiwarki',
     },
   ],
   whoTitle: 'Kto robi',
@@ -412,7 +412,7 @@ const pl: OfferPageCopy = {
     {
       question: 'Czy za $200 da się zrobić normalną stronę?',
       answer:
-        'Tak — dla prostego landingu z formularzem, CRM lub Telegram. Nie dla sklepów internetowych, płatności i wielostronicowych stron — tam inne stawki na stronach Cennik i Strony i e-commerce. Najpierw prototyp: widzisz zakres i wynik przed płatnością.',
+        'Tak — dla prostej strony landing page z formularzem, CRM lub Telegram. Nie dla sklepów internetowych, płatności i wielostronicowych stron — tam inne stawki na stronach Cennik i Strony i e-commerce. Najpierw prototyp: widzisz zakres i wynik przed płatnością.',
     },
     {
       question: 'Ile trwa prototyp?',

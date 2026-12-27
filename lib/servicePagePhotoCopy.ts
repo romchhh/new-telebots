@@ -160,7 +160,7 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
     },
     apps: {
       title: 'Jak wygląda praca nad aplikacją',
-      lead: 'Ekrany telefonu, push i buildy — od prototypu w Figma do releasu w App Store i Google Play.',
+      lead: 'Ekrany telefonu, push i wersje produkcyjne — od prototypu w Figma do publikacji w App Store i Google Play.',
       alts: [
         'Aplikacja mobilna na ekranie telefonu',
         'Stanowisko podczas tworzenia aplikacji',
@@ -171,7 +171,7 @@ const COPY: Record<Language, Record<ServiceId, PhotoStripCopy>> = {
     },
     crm: {
       title: 'Jak wygląda praca nad CRM',
-      lead: 'Lejek, karty klientów i role — od briefu procesu do panelu, w którym zespół nie gubi leadów w czatach.',
+      lead: 'Lejek, karty klientów i role — od briefu procesu do panelu, w którym zespół nie gubi zapytań w czatach.',
       alts: [
         'Panel CRM: lejek i klienci',
         'Stanowisko podczas tworzenia CRM',

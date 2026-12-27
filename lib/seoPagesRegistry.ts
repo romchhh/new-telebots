@@ -73,7 +73,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     descriptions: {
       uk: 'Робимо Telegram-боти від $100, лендінги від $150 і магазини від $400. Напишіть, що треба зібрати — на консультації скажемо строк і що входить у роботу.',
       en: 'We build Telegram bots from $100, landings from $150, and stores from $400. Tell us the job — on a call we say what is included and how long it takes.',
-      pl: 'Robimy boty Telegram od $100, landingi od $150 i sklepy od $400. Napisz, co trzeba złożyć — na rozmowie podamy termin i zakres.',
+      pl: 'Robimy boty Telegram od $100, landing page od $150 i sklepy od $400. Napisz, co trzeba złożyć — na rozmowie podamy termin i zakres.',
       ru: 'Делаем Telegram-ботов от $100, лендинги от $150 и магазины от $400. Напишите задачу — на консультации скажем срок и что входит в работу.',
     },
     keywords: {
@@ -153,7 +153,7 @@ const HUB_SEO: Record<'home' | 'about' | 'contact' | 'services' | 'portfolio', H
     descriptions: {
       uk: 'Кейси, які вже в проді: магазини, лендінги й боти з оплатою. Можна відкрити живий сайт або розібрати, як зібраний сценарій.',
       en: 'Work that is already live: stores, landings, and bots that take payment. Open the site or see how the flow was built.',
-      pl: 'Realizacje, które już działają: sklepy, landingi i boty z płatnością. Można otworzyć stronę albo zobaczyć, jak złożono scenariusz.',
+      pl: 'Realizacje, które już działają: sklepy, landing page i boty z płatnością. Można otworzyć stronę albo zobaczyć, jak złożono scenariusz.',
       ru: 'Кейсы, которые уже в проде: магазины, лендинги и боты с оплатой. Можно открыть живой сайт или разобрать, как собран сценарий.',
     },
     keywords: {
