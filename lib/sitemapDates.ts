@@ -7,7 +7,7 @@ import type { SiteLanguage } from '@/lib/site';
  * caseStudy синхронізуйте з CASE_ARTICLE_MODIFIED у lib/seo.ts.
  */
 export const SITE_PAGE_LASTMOD = {
-  home: '2026-10-04',
+  home: '2026-12-27',
   about: '2026-12-27',
   services: '2026-12-27',
   portfolio: '2026-12-26',
@@ -47,7 +47,7 @@ export function getPageLastmod(lang: SiteLanguage, path: string, fallback: strin
 }
 
 export function getPricingLastmod(lang: SiteLanguage): string {
-  return lang === 'pl' ? PL_CHANGED : SITE_PAGE_LASTMOD.pricing;
+  return lang === 'en' ? SITE_PAGE_LASTMOD.pricing : PL_CHANGED;
 }
 
 export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): string {

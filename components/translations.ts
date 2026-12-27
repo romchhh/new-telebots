@@ -25,12 +25,12 @@ export const translations = {
       tagline: 'Зручні сайти та боти, які ведуть клієнта до заявки й покупки.',
       viewButton: 'Переглянути',
       startDate: {
-        label: 'швидкий старт',
-        value: 'за 24 години'
+        label: 'прототип бота',
+        value: 'від 24 годин'
       },
       duration: {
-        label: 'готове рішення',
-        value: 'за 2 тижні'
+        label: 'типовий лендинг',
+        value: '1–2 тижні'
       }
     },
     about: {
@@ -212,7 +212,7 @@ export const translations = {
           },
           {
             question: 'Скільки часу займає розробка?',
-            answer: 'Термін розробки залежить від складності проекту. Прості рішення можуть бути готові за 2-4 тижні, складніші проекти займають 1-3 місяці. Після консультації ми надамо точну оцінку термінів.'
+            answer: 'Термін розробки залежить від складності проекту. Прототип простого бота може бути готовий за 24 години, лендинг за 1–2 тижні, інтернет-магазин від 4 тижнів, а більші системи за 1–3 місяці. Після консультації ми надамо точну оцінку термінів.'
           },
           {
             question: 'Які технології ви використовуєте?',
@@ -976,12 +976,12 @@ export const translations = {
       tagline: 'Websites and bots that turn visitors into leads and sales.',
       viewButton: 'View',
       startDate: {
-        label: 'quick start',
-        value: 'in 24 hours'
+        label: 'bot prototype',
+        value: 'from 24 hours'
       },
       duration: {
-        label: 'ready solution',
-        value: 'in 2 weeks'
+        label: 'typical landing',
+        value: '1–2 weeks'
       }
     },
     about: {
@@ -1163,7 +1163,7 @@ export const translations = {
           },
           {
             question: 'How long does development take?',
-            answer: 'The development time depends on the complexity of the project. Simple solutions can be ready in 2-4 weeks, more complex projects take 1-3 months. After consultation, we will provide an accurate time estimate.'
+            answer: 'The development time depends on the complexity of the project. A simple bot prototype can be ready in 24 hours, a landing page in 1–2 weeks, an online store from 4 weeks, and larger systems in 1–3 months. After consultation, we will provide an accurate time estimate.'
           },
           {
             question: 'What technologies do you use?',
@@ -2744,12 +2744,12 @@ export const translations = {
       tagline: 'Удобные сайты и боты, которые ведут клиента к заявке и к покупке.',
       viewButton: 'Смотреть',
       startDate: {
-        label: 'быстрый старт',
-        value: 'за 24 часа'
+        label: 'прототип бота',
+        value: 'от 24 часов'
       },
       duration: {
-        label: 'готовое решение',
-        value: 'за 2 недели'
+        label: 'типовой лендинг',
+        value: '1–2 недели'
       }
     },
     about: {
@@ -2931,7 +2931,7 @@ export const translations = {
           },
           {
             question: 'Сколько времени занимает разработка?',
-            answer: 'Срок разработки зависит от сложности проекта. Простые решения могут быть готовы за 2-4 недели, более сложные проекты занимают 1-3 месяца. После консультации мы предоставим точную оценку сроков.'
+            answer: 'Срок разработки зависит от сложности проекта. Прототип простого бота может быть готов за 24 часа, лендинг за 1–2 недели, интернет-магазин от 4 недель, а крупные системы за 1–3 месяца. После консультации мы предоставим точную оценку сроков.'
           },
           {
             question: 'Какие технологии вы используете?',

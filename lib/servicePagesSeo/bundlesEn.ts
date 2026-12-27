@@ -156,7 +156,7 @@ export const EN_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       {
         question: 'How long does a project take?',
         answer:
-          'Landing pages: from a few days. Brochure sites: about 1–2 weeks. Corporate builds: 2–4 weeks. Stores depend on catalog depth and integrations — we document timelines in the proposal.',
+          'Landing pages: 1–2 weeks. Brochure sites: about 1–2 weeks. Corporate builds: 2–4 weeks. Stores depend on catalog depth and integrations — we document timelines in the proposal.',
       },
       {
         question: 'Do you help with SEO after launch?',
