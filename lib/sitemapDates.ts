@@ -8,7 +8,7 @@ import type { SiteLanguage } from '@/lib/site';
  */
 export const SITE_PAGE_LASTMOD = {
   home: '2026-10-04',
-  about: '2026-12-26',
+  about: '2026-12-27',
   services: '2026-12-27',
   portfolio: '2026-12-26',
   contact: '2026-10-04',

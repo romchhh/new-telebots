@@ -78,11 +78,11 @@ export function getCaseOgHero(
   };
 }
 
-/** About — цитата в hero + підзаголовок. */
+/** About — H1 і підзаголовок з hero. */
 export function getAboutOgHero(lang: Language): OgHeroCopy {
   const a = translations[lang].about;
   return {
-    title: a.quote,
+    title: a.headline.title,
     description: joinLead(a.headline?.sub, a.headline?.body),
   };
 }

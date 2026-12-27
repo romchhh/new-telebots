@@ -1,20 +1,54 @@
-import Link from 'next/link';
 import Image from 'next/image';
+import Link from 'next/link';
+import AboutInfoCards from '@/components/AboutInfoCards';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import ContactFormSection from '@/components/ContactFormSection';
+import FaqAccordion from '@/components/FaqAccordion';
+import FullBleedHeroImage from '@/components/FullBleedHeroImage';
 import OrderCtaPill from '@/components/OrderCtaPill';
+import PageHeroOverview from '@/components/PageHeroOverview';
+import PortfolioShowcaseScroller from '@/components/PortfolioShowcaseScroller';
+import ServiceHomeCard from '@/components/ServiceHomeCard';
+import ServicePrincipleKey from '@/components/ServicePrincipleKey';
+import ServiceSplitSection from '@/components/ServiceSplitSection';
+import SiteCtaBand from '@/components/SiteCtaBand';
 import StructuredData from '@/components/StructuredData';
 import { translations, type Language } from '@/components/translations';
-import { WHATSAPP_HREF, legal } from '@/lib/legal';
-import { SITE_PX, SITE_CONTAINER, SITE_INNER_WIDE } from '@/lib/siteLayout';
-import AboutHeadline from '@/components/AboutHeadline';
-import AboutServiceTeasers from '@/components/AboutServiceTeasers';
-import AboutInfoCards from '@/components/AboutInfoCards';
-import SiteCtaBand from '@/components/SiteCtaBand';
-import FaqAccordion from '@/components/FaqAccordion';
-import { FaTelegramPlane, FaWhatsapp } from 'react-icons/fa';
 import { BREADCRUMB_HOME } from '@/lib/breadcrumbLabels';
+import { legal } from '@/lib/legal';
+import { getPortfolioCards } from '@/lib/portfolioCards';
+import { SITE_INNER_WIDE, SITE_PX } from '@/lib/siteLayout';
+import { RADIUS_PILL, RADIUS_SHELL, SITE_SECTION_Y } from '@/lib/siteUi';
+
+const display = { fontFamily: 'var(--font-display)' };
+const sans = { fontFamily: 'var(--font-sans)' };
+const montserrat = { fontFamily: 'var(--font-montserrat)' };
+const cardGrid = 'grid w-full min-w-0 grid-cols-2 gap-3 sm:gap-5 lg:gap-6';
+
+const HERO_IMAGE = '/other/about-hero-macbook.jpg';
+const GALLERY = [
+  '/other/about-hero-macbook.jpg',
+  '/other/about-hero.png',
+  '/other/workspace-laptop-phone.jpg',
+] as const;
+const SHOWCASE_IDS = ['flixmarket', 'flix-market', 'tradeground-bot', 'cosmy', 'lumen-crm', 'royal-glow'];
+
+function copy(lang: Language, uk: string, en: string, pl: string, ru: string) {
+  if (lang === 'en') return en;
+  if (lang === 'pl') return pl;
+  if (lang === 'ru') return ru;
+  return uk;
+}
+
+function splitStep(step: string) {
+  const [title, ...rest] = step.split('.');
+  const body = rest.join('.').trim();
+  return { title: title.trim(), body: body || step };
+}
 
 export default function AboutPageClient({ lang }: { lang: Language }) {
   const t = translations[lang];
+  const headline = t.about.headline;
 
   const howToSteps = [
     { name: t.about.process.step1.split('.')[0], text: t.about.process.step1 },
@@ -24,437 +58,430 @@ export default function AboutPageClient({ lang }: { lang: Language }) {
     { name: t.about.process.step5.split('.')[0], text: t.about.process.step5 },
   ];
 
+  const developItems = [
+    t.about.weDevelopServices.telegramBots,
+    t.about.weDevelopServices.chatbots,
+    t.about.weDevelopServices.websites,
+    t.about.weDevelopServices.parsers,
+    t.about.weDevelopServices.funnels,
+    t.about.weDevelopServices.leadGen,
+    t.about.weDevelopServices.ecommerce,
+    t.about.weDevelopServices.ai,
+    t.about.weDevelopServices.design,
+  ];
+  const advantageItems = [
+    t.about.advantages.experience,
+    t.about.advantages.designer,
+    t.about.advantages.crm,
+    t.about.advantages.stores,
+    t.about.advantages.payments,
+    t.about.advantages.speed,
+    t.about.advantages.individual,
+  ];
+  const processItems = [
+    t.about.process.step1,
+    t.about.process.step2,
+    t.about.process.step3,
+    t.about.process.step4,
+    t.about.process.step5,
+  ].map(splitStep);
+
+  const serviceCards = [
+    {
+      href: `/${lang}/services/websites`,
+      title: t.services.websites,
+      body: t.services.websitesDesc,
+    },
+    {
+      href: `/${lang}/services/chatbots`,
+      title: t.services.chatbots,
+      body: t.services.chatbotsDesc,
+    },
+    {
+      href: `/${lang}/services/apps`,
+      title: t.services.appsPage.title,
+      body: t.services.appsPage.subtitle,
+    },
+    {
+      href: `/${lang}/services/design`,
+      title: t.services.designService,
+      body: t.services.designServiceDesc,
+    },
+    {
+      href: `/${lang}/solutions/data-parsers`,
+      title: t.services.parsers,
+      body: t.services.parsersDesc,
+    },
+  ];
+
+  const portfolioById = new Map(getPortfolioCards(lang).map((card) => [card.id, card]));
+  const showcaseCards = SHOWCASE_IDS.map((id) => portfolioById.get(id)).filter(
+    (card): card is NonNullable<typeof card> => Boolean(card)
+  );
+
+  const legalCopy = {
+    title: copy(lang, 'Реквізити', 'Company details', 'Dane firmy', 'Реквизиты'),
+    provider: copy(lang, 'Виконавець', 'Provider', 'Wykonawca', 'Исполнитель'),
+    address: copy(lang, 'Адреса', 'Address', 'Adres', 'Адрес'),
+    addressValue:
+      lang === 'pl' ? 'Warszawa, Polska · adres prawny: Kijów, Ukraina' : legal.legalAddress,
+    teamNote: copy(
+      lang,
+      'TeleBots веде Роман Федонюк як ФОП. У команді розробка і UI/UX — від брифу до запуску, без окремого підрядника посередині.',
+      'TeleBots is run by Roman Fedoniuk as a sole proprietorship. The team covers development, UI/UX and launch — without a separate design vendor in the middle.',
+      'TeleBots prowadzi Roman Fedoniuk jako jednoosobowa działalność. W zespole są development i UI/UX — od briefu do startu, bez osobnej agencji „w środku”.',
+      'TeleBots ведёт Роман Федонюк как ФОП. В команде разработка и UI/UX — от брифа до запуска, без отдельного подрядчика посередине.'
+    ),
+    portfolioLead: copy(
+      lang,
+      'Дивіться роботи за цифрою 200+: ',
+      'See the work behind the 200+ projects: ',
+      'Zobacz realizacje stojące za 200+ projektami: ',
+      'Смотрите работы за цифрой 200+: '
+    ),
+    blog: 'блог',
+  };
+
+  const breadcrumbs = [
+    { name: BREADCRUMB_HOME[lang], url: `/${lang}` },
+    { name: t.about.pageTitle, url: `/${lang}/about` },
+  ];
+
   return (
     <>
       <StructuredData type="organization" lang={lang} />
       <StructuredData type="localBusiness" lang={lang} />
-      <StructuredData
-        type="breadcrumb"
-        lang={lang}
-        breadcrumbs={[
-          { name: BREADCRUMB_HOME[lang], url: `/${lang}` },
-          { name: t.about.pageTitle, url: `/${lang}/about` },
-        ]}
-      />
-      <StructuredData
-        type="howTo"
-        lang={lang}
-        howToSteps={howToSteps}
-      />
-      {t.about.faq?.items && t.about.faq.items.length > 0 && (
+      <StructuredData type="breadcrumb" lang={lang} breadcrumbs={breadcrumbs} />
+      <StructuredData type="howTo" lang={lang} howToSteps={howToSteps} />
+      {t.about.faq?.items && t.about.faq.items.length > 0 ? (
         <StructuredData type="faq" lang={lang} faqs={t.about.faq.items} />
-      )}
-        <main id="main-content">
-      {/* Hero з фото та цитатою */}
-      <div className="relative min-h-[50vh] md:min-h-[60vh] flex items-center justify-center overflow-hidden -mt-16 pt-16">
-        <div className="absolute inset-0">
-          <Image
-            src="/other/about-hero-macbook.jpg"
-            alt="TeleBots — робоче місце команди розробки"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-top"
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-black/20" />
-        <div
-          className="pointer-events-none absolute inset-0 opacity-[0.28]"
-          style={{
-            backgroundImage: `
-              linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px),
-              linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px)
-            `,
-            backgroundSize: '48px 48px',
-          }}
-          aria-hidden
-        />
-        <div className="pointer-events-none absolute -right-20 top-1/3 h-[min(65vw,520px)] w-[min(65vw,520px)] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.12)_0%,transparent_70%)] blur-3xl" aria-hidden />
-        <div className={`relative z-10 py-24 md:py-32 ${SITE_CONTAINER}`}>
-          <div className="mx-auto max-w-5xl">
-            <blockquote>
-              <p className="text-2xl md:text-3xl lg:text-4xl font-black leading-relaxed italic text-white drop-shadow-lg">
-                <span className="text-5xl md:text-7xl lg:text-8xl text-white/40 font-black leading-none" style={{ fontFamily: 'serif' }}>&ldquo;</span>
-                {t.about.quote}
-                <span className="text-5xl md:text-7xl lg:text-8xl text-white/40 font-black leading-none" style={{ fontFamily: 'serif' }}>&rdquo;</span>
-              </p>
-            </blockquote>
-          </div>
-        </div>
-      </div>
+      ) : null}
 
-      {/* Основний блок під цитатою */}
-      <section className={`bg-white py-12 md:py-16 lg:py-20 ${SITE_PX}`}>
-        <div className="mx-auto max-w-[1600px]">
-          <div className="mb-12 min-w-0 md:mb-16 lg:mb-20">
-            <div className="flex flex-col gap-10 md:flex-row md:items-stretch md:justify-between md:gap-8 lg:gap-10 xl:gap-12">
-              <div className="min-w-0 w-full flex-1 md:min-w-0 md:pr-4 lg:pr-8 xl:pr-10">
-                <AboutHeadline headline={t.about.headline} />
+      <main id="main-content">
+        <section className="relative min-h-[100svh] overflow-hidden rounded-b-[28px] bg-black">
+          <FullBleedHeroImage src={HERO_IMAGE} alt={headline.title} />
+          <div className="absolute inset-0 z-10 bg-black/35" aria-hidden />
+          <div
+            className="absolute inset-0 z-10 bg-gradient-to-t from-black/92 via-black/50 to-black/10"
+            aria-hidden
+          />
+          <div
+            className="absolute inset-0 z-10 bg-gradient-to-r from-black/55 via-black/20 to-transparent md:from-black/50"
+            aria-hidden
+          />
+          <div
+            className="pointer-events-none absolute inset-0 z-[15]"
+            style={{
+              backgroundImage: `
+                linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px),
+                linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px)
+              `,
+              backgroundSize: '48px 48px',
+            }}
+            aria-hidden
+          />
+
+          <div
+            className={`relative z-20 grid min-h-[100svh] w-full pb-8 pt-20 sm:pb-10 sm:pt-24 lg:pt-28 ${SITE_PX}`}
+            style={{ gridTemplateRows: '1fr auto' }}
+          >
+            <div className="flex min-h-0 flex-col justify-center">
+              <div className="min-h-0 w-full max-w-[min(100%,56rem)]">
+                <h1
+                  className="font-black uppercase leading-[0.92] tracking-[-0.02em] text-white text-[clamp(1.85rem,7.4vw,2.65rem)] sm:text-[clamp(2.25rem,5.6vw,3.35rem)] md:text-5xl lg:text-6xl xl:text-[4.5rem] xl:leading-[0.9]"
+                  style={montserrat}
+                >
+                  {headline.title}
+                </h1>
+                <p
+                  className="mt-4 max-w-3xl text-sm leading-relaxed text-white/85 sm:mt-5 sm:text-base md:mt-6 md:text-lg lg:text-xl"
+                  style={montserrat}
+                >
+                  {headline.sub}
+                </p>
               </div>
-              <AboutServiceTeasers t={t} lang={lang} />
+            </div>
+
+            <div className="flex w-full min-w-0 flex-col gap-3 sm:flex-row sm:items-end sm:justify-end sm:gap-4">
+              <Link
+                href={`/${lang}/portfolio`}
+                className={`group inline-flex min-h-[3.25rem] items-center justify-between gap-3 ${RADIUS_PILL} border border-white/75 bg-transparent py-2 pl-5 pr-1.5 text-white transition-colors hover:bg-white/10 sm:min-w-[14rem]`}
+                style={sans}
+              >
+                <span className="text-sm font-bold sm:text-base">{t.nav.portfolio}</span>
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white text-white sm:h-11 sm:w-11">
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </Link>
+              <OrderCtaPill
+                size="hero"
+                label={t.about.homeCta.contactLabel}
+                className="w-full max-w-full sm:w-auto"
+              />
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* CEO / засновник */}
-      <section className={`border-t border-gray-100 bg-white pb-16 md:pb-24 ${SITE_PX}`} aria-labelledby="about-founder-name">
-        <div className={`${SITE_INNER_WIDE}`}>
-          <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14 lg:gap-20">
-            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-2xl bg-zinc-100 md:mx-0 md:max-w-none">
+        <section className={`bg-white pt-8 ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <Breadcrumbs
+              variant="inline"
+              items={[
+                { name: BREADCRUMB_HOME[lang], href: `/${lang}` },
+                { name: t.about.pageTitle },
+              ]}
+            />
+            <PageHeroOverview text={headline.body} />
+            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-neutral-500 md:text-xl" style={sans}>
+              {t.about.quote}
+            </p>
+          </div>
+        </section>
+
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-4 md:gap-5">
+              {GALLERY.map((src, index) => (
+                <div
+                  key={src}
+                  className={`relative aspect-[4/3] overflow-hidden ${RADIUS_SHELL} bg-neutral-100 ${
+                    index === 1 ? 'sm:translate-y-3 md:translate-y-4' : ''
+                  }`}
+                >
+                  <Image
+                    src={src}
+                    alt={headline.title}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 640px) 100vw, 33vw"
+                    quality={85}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <dl className={`grid grid-cols-2 gap-3 sm:gap-4 ${SITE_INNER_WIDE}`}>
+            {[
+              { value: t.about.whyUs.projectsValue, label: t.about.whyUs.projectsLabel },
+              { value: t.about.whyUs.yearsValue, label: t.about.whyUs.yearsLabel },
+            ].map((stat, index) => (
+              <div
+                key={`${stat.value}-${stat.label}`}
+                className={`flex flex-col ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-4 sm:p-7`}
+              >
+                <div className="mb-3 sm:mb-5">
+                  <ServicePrincipleKey number={index + 1} />
+                </div>
+                <dt className="sr-only">{stat.label}</dt>
+                <dd>
+                  <p
+                    className="text-[clamp(1.5rem,4vw,3.25rem)] font-black leading-none tracking-tight text-neutral-900"
+                    style={display}
+                  >
+                    {stat.value}
+                  </p>
+                  <p className="mt-2 text-sm leading-snug text-neutral-500 sm:text-base" style={sans}>
+                    {stat.label}
+                  </p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`} aria-labelledby="about-founder-name">
+          <div className={`grid items-center gap-8 lg:grid-cols-2 lg:gap-12 ${SITE_INNER_WIDE}`}>
+            <div className={`relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden ${RADIUS_SHELL} bg-neutral-100 lg:mx-0 lg:max-w-none`}>
               <Image
                 src="/other/roman-fedoniuk.webp"
                 alt={t.about.founder.imageAlt}
                 fill
                 className="object-cover object-[center_25%]"
-                sizes="(max-width: 768px) 90vw, 40vw"
-                quality={82}
+                sizes="(max-width: 1024px) 90vw, 40vw"
+                quality={85}
               />
             </div>
             <div className="max-w-xl">
-              <p className="mb-3 text-sm font-semibold tracking-wide text-gray-500">
+              <p className="mb-3 text-sm font-semibold tracking-wide text-neutral-500" style={sans}>
                 {t.about.founder.role}
               </p>
               <h2
                 id="about-founder-name"
-                className="mb-5 text-3xl font-black tracking-tight text-black md:text-4xl lg:text-5xl"
-                style={{ fontFamily: 'var(--font-display)' }}
+                className="mb-5 text-[clamp(2rem,5vw,3.5rem)] font-black leading-[1.02] tracking-tight text-neutral-900"
+                style={display}
               >
                 {t.about.founder.name}
               </h2>
-              <p className="text-lg leading-relaxed text-gray-700 md:text-xl md:leading-[1.65]">
+              <p className="text-lg leading-relaxed text-neutral-600 md:text-xl" style={sans}>
                 {t.about.founder.bio}
               </p>
-              <p className="mt-5 text-base leading-relaxed text-gray-600">
-                {lang === 'en'
-                  ? 'TeleBots is run by Roman Fedoniuk as a sole proprietorship. The team covers development, UI/UX and launch — without a separate design vendor in the middle.'
-                  : lang === 'pl'
-                    ? 'TeleBots prowadzi Roman Fedoniuk jako jednoosobowa działalność. W zespole są development i UI/UX — od briefu do startu, bez osobnej agencji „w środku”.'
-                    : lang === 'ru'
-                      ? 'TeleBots ведёт Роман Федонюк как ФОП. В команде разработка и UI/UX — от брифа до запуска, без отдельного подрядчика посередине.'
-                      : 'TeleBots веде Роман Федонюк як ФОП. У команді розробка і UI/UX — від брифу до запуску, без окремого підрядника посередині.'}
+              <p className="mt-5 text-base leading-relaxed text-neutral-500 md:text-lg" style={sans}>
+                {legalCopy.teamNote}
               </p>
               <div className="mt-8">
-                <OrderCtaPill size="sm" label={t.modal.title} className="w-full sm:w-auto" />
+                <OrderCtaPill size="md" label={t.about.homeCta.contactLabel} className="w-full sm:w-auto" />
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Фото + сітка — як на головній (AboutSection): на фото stats.cta, ourWorkDesc у першій колонці */}
-      <section className={`relative bg-white pb-20 md:pb-28 lg:pb-36 ${SITE_PX}`}>
-        <div className={SITE_INNER_WIDE}>
-          <div className="relative mb-6 overflow-hidden rounded-2xl md:mb-20">
-            <div className="relative h-[200px] w-full sm:h-[220px] md:h-[240px] lg:h-[260px]">
-              <Image
-                src="/other/about-hero.png"
-                alt="Команда TeleBots: робочий процес розробки сайтів і Telegram-ботів"
-                fill
-                className="object-cover object-center"
-                sizes="(max-width: 768px) 100vw, 90vw"
-                priority
-              />
-              <div
-                className="pointer-events-none absolute inset-0 w-full"
-                style={{
-                  background:
-                    'linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 45%, rgba(0,0,0,0.25) 100%)',
-                }}
-                aria-hidden
-              />
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 px-6 py-4 md:gap-5 md:px-10">
-                <p
-                  className="max-w-3xl text-center text-sm font-semibold leading-snug tracking-[0.01em] text-white sm:text-base md:max-w-4xl md:text-lg md:font-bold lg:text-xl"
-                  style={{
-                    fontFamily: 'var(--font-sans)',
-                    textShadow: '0 2px 16px rgba(0,0,0,0.4), 0 1px 3px rgba(0,0,0,0.3)',
-                  }}
-                >
-                  {t.about.photoMessage}
-                </p>
-                <div className="hidden w-full max-w-sm md:block">
-                  <OrderCtaPill
-                    size="sm"
-                    label={t.modal.title}
-                    className="w-full"
-                  />
-                </div>
-              </div>
-            </div>
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <div className={SITE_INNER_WIDE}>
+            <AboutInfoCards copy={t.about.whyUs} lang={lang} contactHref={`/${lang}/contact`} />
+            <p className="mt-6 text-base text-neutral-600 md:text-lg" style={sans}>
+              {legalCopy.portfolioLead}
+              <Link href={`/${lang}/portfolio`} className="font-semibold text-neutral-900 underline-offset-4 hover:underline">
+                {t.nav.portfolio}
+              </Link>
+              {lang === 'uk' ? (
+                <>
+                  {' · '}
+                  <Link href="/uk/blog" className="font-semibold text-neutral-900 underline-offset-4 hover:underline">
+                    {legalCopy.blog}
+                  </Link>
+                </>
+              ) : null}
+            </p>
           </div>
+        </section>
 
-          <div className="mb-16 flex justify-center md:hidden">
-            <OrderCtaPill
-              size="md"
-              label={t.modal.title}
-              elevated
-              className="w-full max-w-md"
-            />
+        <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
+          <div className={`max-w-3xl ${SITE_INNER_WIDE}`}>
+            <p className="text-[clamp(1.5rem,3.4vw,2.35rem)] font-black leading-[1.15] tracking-tight text-neutral-900" style={display}>
+              {t.about.pageIntro}
+            </p>
+            <p className="mt-5 text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+              {t.about.photoMessage}
+            </p>
           </div>
+        </section>
 
-          <AboutInfoCards copy={t.about.whyUs} lang={lang} contactHref={`/${lang}/contact`} />
-          <p className="mt-6 text-base text-gray-600 md:text-lg">
-            {lang === 'en' ? 'See the work behind the 200+ projects: ' : lang === 'pl' ? 'Zobacz realizacje stojące za 200+ projektami: ' : lang === 'ru' ? 'Смотрите работы за цифрой 200+: ' : 'Дивіться роботи за цифрою 200+: '}
-            <Link href={`/${lang}/portfolio`} className="font-semibold text-black underline-offset-4 hover:underline">
-              {t.nav.portfolio}
-            </Link>
-            {lang === 'uk' ? (
-              <>
-                {' · '}
-                <Link href="/uk/blog" className="font-semibold text-black underline-offset-4 hover:underline">
-                  блог
-                </Link>
-              </>
-            ) : null}
+        <ServiceSplitSection title={t.about.weDevelop}>
+          <div className={cardGrid}>
+            {developItems.map((item, index) => (
+              <ServiceHomeCard key={item} number={index + 1} body={item} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={t.about.whyChoose}>
+          <div className={cardGrid}>
+            {advantageItems.map((item, index) => (
+              <ServiceHomeCard key={item} number={index + 1} body={item} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        <ServiceSplitSection title={t.about.howItWorks}>
+          <div className={cardGrid}>
+            {processItems.map((step, index) => (
+              <ServiceHomeCard key={step.title} number={index + 1} title={step.title} body={step.body} />
+            ))}
+          </div>
+        </ServiceSplitSection>
+
+        {showcaseCards.length > 0 ? (
+          <PortfolioShowcaseScroller
+            lang={lang}
+            cards={showcaseCards}
+            headingId="about-showcase-heading"
+            heading={
+              <h2
+                id="about-showcase-heading"
+                className="max-w-3xl text-[clamp(2rem,5vw,3.5rem)] font-black leading-[1.02] tracking-tight text-neutral-900"
+                style={display}
+              >
+                {t.about.ourWork}
+              </h2>
+            }
+            lead={
+              <p className="max-w-2xl text-base leading-relaxed text-neutral-600 sm:text-lg">
+                {t.about.ourWorkDesc}
+              </p>
+            }
+            viewAllHref={`/${lang}/portfolio`}
+            viewAllLabel={t.portfolio.viewPortfolio}
+            scrollPrevLabel={t.portfolio.homeScrollPrev ?? 'Previous'}
+            scrollNextLabel={t.portfolio.homeScrollNext ?? 'Next'}
+            categoryCopy={{
+              filterWebsites: t.portfolio.filterWebsites,
+              filterChatbots: t.portfolio.filterChatbots,
+            }}
+          />
+        ) : null}
+
+        <ServiceSplitSection title={t.about.services}>
+          <p className="mb-6 text-base leading-relaxed text-neutral-600 md:text-lg" style={sans}>
+            {t.about.servicesDesc}
           </p>
-        </div>
-      </section>
+          <div className={cardGrid}>
+            {serviceCards.map((card, index) => (
+              <Link key={card.href} href={card.href} className="block h-full">
+                <ServiceHomeCard number={index + 1} title={card.title} body={card.body} />
+              </Link>
+            ))}
+          </div>
+          <div className="mt-8">
+            <Link
+              href={`/${lang}/services`}
+              className={`${RADIUS_PILL} inline-flex border border-neutral-200 bg-neutral-50 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:border-neutral-300`}
+            >
+              {t.services.mainTitle}
+            </Link>
+          </div>
+        </ServiceSplitSection>
 
-      <section className={`border-t border-gray-100 bg-white py-12 md:py-16 ${SITE_PX}`}>
-        <div className="mx-auto max-w-6xl">
-          <h2 className="mb-6 text-sm font-bold uppercase tracking-[0.3em] text-black">
-            {lang === 'en' ? 'Company details' : lang === 'pl' ? 'Dane firmy' : lang === 'ru' ? 'Реквизиты' : 'Реквізити'}
-          </h2>
-          <dl className="grid gap-4 text-base text-gray-700 md:grid-cols-2 md:text-lg">
-            <div>
-              <dt className="text-sm uppercase tracking-wider text-gray-500">
-                {lang === 'pl' ? 'Wykonawca' : lang === 'en' ? 'Provider' : 'Виконавець'}
-              </dt>
-              <dd className="mt-1 font-semibold text-black">{legal.companyName}</dd>
+        <ServiceSplitSection title={legalCopy.title}>
+          <dl className="grid gap-4 text-base text-neutral-700 md:grid-cols-2 md:text-lg">
+            <div className={`${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-5`}>
+              <dt className="text-sm uppercase tracking-wider text-neutral-500">{legalCopy.provider}</dt>
+              <dd className="mt-1 font-semibold text-neutral-900">{legal.companyName}</dd>
             </div>
-            <div>
-              <dt className="text-sm uppercase tracking-wider text-gray-500">ЄДРПОУ</dt>
-              <dd className="mt-1 font-semibold text-black">{legal.edrpou}</dd>
+            <div className={`${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-5`}>
+              <dt className="text-sm uppercase tracking-wider text-neutral-500">ЄДРПОУ</dt>
+              <dd className="mt-1 font-semibold text-neutral-900">{legal.edrpou}</dd>
             </div>
-            <div>
-              <dt className="text-sm uppercase tracking-wider text-gray-500">
-                {lang === 'pl' ? 'Adres' : lang === 'en' ? 'Address' : 'Адреса'}
-              </dt>
-              <dd className="mt-1">{lang === 'pl' ? 'Warszawa, Polska · adres prawny: Kijów, Ukraina' : legal.legalAddress}</dd>
+            <div className={`${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-5`}>
+              <dt className="text-sm uppercase tracking-wider text-neutral-500">{legalCopy.address}</dt>
+              <dd className="mt-1">{legalCopy.addressValue}</dd>
             </div>
-            <div>
-              <dt className="text-sm uppercase tracking-wider text-gray-500">Email</dt>
+            <div className={`${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-5`}>
+              <dt className="text-sm uppercase tracking-wider text-neutral-500">Email</dt>
               <dd className="mt-1">
-                <a href={`mailto:${legal.email}`} className="font-semibold text-black hover:underline">
+                <a href={`mailto:${legal.email}`} className="font-semibold text-neutral-900 hover:underline">
                   {legal.email}
                 </a>
               </dd>
             </div>
           </dl>
-        </div>
-      </section>
-      
-      <section className={`bg-gray-50 py-12 md:py-16 lg:py-20 ${SITE_PX}`}>
-        <div className="mx-auto max-w-6xl">
-          <div className="mb-10 md:mb-12">
-            <p className="max-w-3xl text-2xl font-normal leading-[1.6] text-gray-800 md:text-3xl lg:text-4xl">
-              {t.about.pageIntro}
-            </p>
-          </div>
+        </ServiceSplitSection>
 
-          <div className="grid lg:grid-cols-2 gap-16 lg:gap-20">
-            <div>
-              <h2 className="text-sm font-bold text-black tracking-[0.3em] uppercase mb-8">
-                {t.about.weDevelop}
-              </h2>
-              <ul className="space-y-4">
-                {[
-                  t.about.weDevelopServices.telegramBots,
-                  t.about.weDevelopServices.chatbots,
-                  t.about.weDevelopServices.websites,
-                  t.about.weDevelopServices.parsers,
-                  t.about.weDevelopServices.funnels,
-                  t.about.weDevelopServices.leadGen,
-                  t.about.weDevelopServices.ecommerce,
-                  t.about.weDevelopServices.ai,
-                  t.about.weDevelopServices.design,
-                ].map((text, i) => (
-                  <li key={i} className="flex gap-3 text-gray-700 text-lg md:text-xl leading-[1.7]">
-                    <span className="text-black font-bold mt-1">—</span>
-                    <span>{text}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div>
-              <h2 className="text-sm font-bold text-black tracking-[0.3em] uppercase mb-8">
-                {t.about.whyChoose}
-              </h2>
-              <ul className="space-y-4">
-                {[
-                  t.about.advantages.experience,
-                  t.about.advantages.designer,
-                  t.about.advantages.crm,
-                  t.about.advantages.stores,
-                  t.about.advantages.payments,
-                  t.about.advantages.speed,
-                  t.about.advantages.individual,
-                ].map((text, i) => (
-                  <li key={i} className="flex gap-3 text-gray-700 text-lg md:text-xl leading-[1.7]">
-                    <span className="text-black font-bold mt-1">—</span>
-                    <span>{text}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className={`bg-white pb-16 pt-12 md:pb-20 md:pt-16 ${SITE_PX}`}>
-        <div className="mx-auto max-w-[1600px]">
-          <div className="mb-12 lg:mb-16">
-            <h2 className="mb-8 text-sm font-bold uppercase tracking-[0.3em] text-black">
-              {t.about.howItWorks}
-            </h2>
-            <div className="space-y-6">
-              {[
-                t.about.process.step1,
-                t.about.process.step2,
-                t.about.process.step3,
-                t.about.process.step4,
-                t.about.process.step5,
-              ].map((step, i) => (
-                <div key={i} className="flex gap-6 items-start group">
-                  <span className="flex-shrink-0 w-12 h-12 rounded-full bg-black text-white flex items-center justify-center text-base font-bold">
-                    {i + 1}
-                  </span>
-                  <p className="text-gray-700 text-lg md:text-xl leading-[1.75] pt-1.5 group-hover:text-black transition-colors">
-                    {step}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Секція Що ми робимо? */}
-          <div className="mb-12 lg:mb-16">
-            <h2 className="mb-5 text-sm font-bold uppercase tracking-[0.3em] text-black">
-              {t.about.services}
-            </h2>
-            <p className="mb-8 max-w-2xl text-xl leading-[1.7] text-gray-600 md:text-2xl">
-              {t.about.servicesDesc}
-            </p>
-            <div className="mb-12 grid gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
-              <Link href={`/${lang}/services/websites`} className="group block rounded-2xl bg-gray-50 p-6 transition-colors hover:bg-gray-100 md:p-8">
-                <h3 className="mb-4 text-xl font-semibold text-black group-hover:text-gray-800">
-                  {t.services.websites}
-                </h3>
-                <p className="mb-6 line-clamp-3 text-lg leading-[1.65] text-gray-600">
-                  {t.services.websitesDesc}
-                </p>
-                <span className="inline-flex items-center gap-2 text-base font-medium uppercase tracking-wider text-black">
-                  {t.services.learnMore}
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-              <Link href={`/${lang}/services/chatbots`} className="group block rounded-2xl bg-gray-50 p-6 transition-colors hover:bg-gray-100 md:p-8">
-                <h3 className="mb-4 text-xl font-semibold text-black group-hover:text-gray-800">
-                  {t.services.chatbots}
-                </h3>
-                <p className="mb-6 line-clamp-3 text-lg leading-[1.65] text-gray-600">
-                  {t.services.chatbotsDesc}
-                </p>
-                <span className="inline-flex items-center gap-2 text-base font-medium uppercase tracking-wider text-black">
-                  {t.services.learnMore}
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-              <Link href={`/${lang}/services/apps`} className="group block rounded-2xl bg-gray-50 p-6 transition-colors hover:bg-gray-100 md:p-8">
-                <h3 className="mb-4 text-xl font-semibold text-black group-hover:text-gray-800">
-                  {t.services.appsPage.title}
-                </h3>
-                <p className="mb-6 line-clamp-3 text-lg leading-[1.65] text-gray-600">
-                  {t.services.appsPage.subtitle}
-                </p>
-                <span className="inline-flex items-center gap-2 text-base font-medium uppercase tracking-wider text-black">
-                  {t.services.learnMore}
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-              <Link href={`/${lang}/services/design`} className="group block rounded-2xl bg-gray-50 p-6 transition-colors hover:bg-gray-100 md:p-8">
-                <h3 className="mb-4 text-xl font-semibold text-black group-hover:text-gray-800">
-                  {t.services.designService}
-                </h3>
-                <p className="mb-6 line-clamp-3 text-lg leading-[1.65] text-gray-600">
-                  {t.services.designServiceDesc}
-                </p>
-                <span className="inline-flex items-center gap-2 text-base font-medium uppercase tracking-wider text-black">
-                  {t.services.learnMore}
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-              <Link href={`/${lang}/solutions/data-parsers`} className="group block rounded-2xl bg-gray-50 p-6 transition-colors hover:bg-gray-100 md:p-8">
-                <h3 className="mb-4 text-xl font-semibold text-black group-hover:text-gray-800">
-                  {t.services.parsers}
-                </h3>
-                <p className="mb-6 line-clamp-3 text-lg leading-[1.65] text-gray-600">
-                  {t.services.parsersDesc}
-                </p>
-                <span className="inline-flex items-center gap-2 text-base font-medium uppercase tracking-wider text-black">
-                  {t.services.learnMore}
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-            </div>
-            <Link
-              href={`/${lang}/services`}
-              className="inline-flex items-center justify-center bg-black text-white px-10 py-5 hover:bg-gray-800 transition-colors rounded-full font-medium text-base md:text-lg"
-            >
-              {t.services.mainTitle}
-            </Link>
-          </div>
-
-          <div className="flex flex-col items-center justify-center gap-4 pt-20 sm:flex-row sm:gap-6">
-            <Link
-              href={`/${lang}/contact`}
-              className="inline-flex items-center justify-center bg-black text-white px-10 py-5 hover:bg-gray-800 transition-colors rounded-full font-medium text-base md:text-lg uppercase tracking-wider w-full sm:w-auto"
-            >
-              {t.about.getInTouch}
-            </Link>
-            <a
-              href="https://t.me/telebotsnowayrm"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-3 bg-black text-white px-10 py-5 hover:bg-gray-800 transition-colors rounded-full font-medium text-base md:text-lg uppercase tracking-wider w-full sm:w-auto"
-            >
-              <FaTelegramPlane className="w-6 h-6 flex-shrink-0" aria-hidden />
-              {t.contact.telegram}
-            </a>
-            <a
-              href={WHATSAPP_HREF}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-3 bg-black text-white px-10 py-5 hover:bg-gray-800 transition-colors rounded-full font-medium text-base md:text-lg uppercase tracking-wider w-full sm:w-auto"
-            >
-              <FaWhatsapp className="w-6 h-6 flex-shrink-0" aria-hidden />
-              {t.contact.whatsapp}
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <SiteCtaBand
-        title={t.about.homeCta.title}
-        text={t.about.homeCta.text}
-        contactLabel={t.about.homeCta.contactLabel}
-        pricingLabel={t.about.homeCta.pricingLabel}
-        portfolioLabel={t.about.homeCta.portfolioLabel}
-        pricingHref={`/${lang}/pricing`}
-        portfolioHref={`/${lang}/portfolio`}
-      />
-
-      {(t.about.faq?.items?.length ?? 0) > 0 ? (
-        <FaqAccordion
-          title={t.about.faq?.title || 'Часті запитання'}
-          items={t.about.faq!.items}
-          sectionClassName={SITE_PX}
+        <SiteCtaBand
+          title={t.about.homeCta.title}
+          text={t.about.homeCta.text}
+          contactLabel={t.about.homeCta.contactLabel}
+          pricingLabel={t.about.homeCta.pricingLabel}
+          portfolioLabel={t.about.homeCta.portfolioLabel}
+          pricingHref={`/${lang}/pricing`}
+          portfolioHref={`/${lang}/portfolio`}
+          className="pt-10 md:pt-12"
         />
-      ) : null}
-        </main>
+
+        {(t.about.faq?.items?.length ?? 0) > 0 ? (
+          <FaqAccordion
+            title={t.about.faq?.title || 'Часті запитання'}
+            items={t.about.faq!.items}
+            sectionClassName={SITE_PX}
+          />
+        ) : null}
+
+        <ContactFormSection t={t} lang={lang} serviceName={headline.title} className="bg-white" />
+      </main>
     </>
   );
 }
-
