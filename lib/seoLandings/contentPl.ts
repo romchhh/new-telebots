@@ -23,10 +23,10 @@ export const PL_SEO_LANDINGS: AllLandings = {
     intro:
       'Budujemy chatboty, które zbierają zgłoszenia, przyjmują płatności, odpowiadają klientom i łączą się z CRM. Bez zbędnych funkcji — tylko scenariusze, które oszczędzają czas i pomagają sprzedawać.',
     lead:
-      'Chatbot odciąża zespół: kwalifikuje zapytanie, podaje cennik, przyjmuje płatność i przekazuje „gorący” lead do CRM. Projektujemy dialog pod Twój proces sprzedaży — od prostego chatbota zgłoszeń po sprzedaż w czacie.',
+      'Chatbot odciąża zespół: kwalifikuje zapytanie, podaje cennik, przyjmuje płatność i przekazuje „gorące” zapytanie do CRM. Projektujemy dialog pod Twój proces sprzedaży — od prostego chatbota zgłoszeń po sprzedaż w czacie.',
     benefitsTitle: 'Co daje chatbot biznesowy',
     benefits: [
-      'Zgłoszenia i kwalifikacja leadów 24/7 bez menedżera na linii',
+      'Zgłoszenia i kwalifikacja klientów 24/7 bez udziału pracownika',
       'Płatności Stripe, Przelewy24 lub krypto bezpośrednio w czacie',
       'Synchronizacja z CRM, Google Sheets, Notion i wewnętrznymi API',
       'Odpowiedzi AI na typowe pytania z eskalacją do człowieka',
@@ -64,7 +64,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     useCasesTitle: 'Typowe scenariusze, które uruchamiamy',
     useCases: [
       {
-        title: 'Bot leadów i zapis',
+        title: 'Bot do zapytań i zapisów',
         text: 'Klient wybiera usługę, zostawia kontakt, dostaje potwierdzenie. Menedżer widzi gotowy brief w CRM.',
       },
       {
@@ -100,7 +100,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
         paragraphs: [
           'Bot przejmuje powtarzalne zadania: zapis na usługę, katalog i koszyk, wsparcie klientów, onboarding pracowników, ankiety i wewnętrzne narzędzia firmy.',
           'Jeśli masz już stronę lub Instagram — bot staje się kanałem, w którym klient szybciej zostawia kontakt i dochodzi do płatności bez zbędnych kroków.',
-          'Nie „rysujemy przycisków dla przycisków”. Najpierw ustalamy cel biznesowy (lead, sprzedaż, wsparcie, subskrypcja), potem budujemy minimalny scenariusz, który można sprawdzić na realnych dialogach.',
+          'Nie „rysujemy przycisków dla przycisków”. Najpierw ustalamy cel biznesowy (zapytanie, sprzedaż, wsparcie, subskrypcja), potem budujemy minimalny scenariusz, który można sprawdzić na realnych dialogach.',
         ],
       },
       {
@@ -226,14 +226,14 @@ export const PL_SEO_LANDINGS: AllLandings = {
         text: 'Zapis, telefon, dojazd, social proof — szybko i jasno z telefonu.',
       },
       {
-        title: 'B2B lead gen',
+        title: 'Pozyskiwanie klientów B2B',
         text: 'Realizacje, technologie, formularz briefu — handlowiec dostaje zweryfikowane zapytanie.',
       },
     ],
     showcaseTitle: 'Przykłady z portfolio',
     showcaseIntro: 'Strony i witryny zbudowane pod konwersję i nowoczesny styl wizualny.',
     showcaseCaptions: [
-      'Landing / oferta pod start',
+      'Landing page pod start oferty',
       'Strona marki z naciskiem na wizual',
       'Format osobisty / ekspercki',
     ],
@@ -306,11 +306,11 @@ export const PL_SEO_LANDINGS: AllLandings = {
     intro:
       'Budujemy e-commerce wygodny dla kupującego i dla Ciebie: katalog, filtry, koszyk, płatności, statusy zamówień oraz integracje z dostawą lub CRM.',
     lead:
-      'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub UX marki. Budujemy katalog i checkout tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
+      'Sklep na zamówienie ma sens, gdy szablonowy konstruktor ogranicza logikę cen, opcje produktów, warunki B2B lub wygląd i wygodę marki. Budujemy katalog i koszyk tak, by na mobile było tak samo wygodnie jak na desktopie — i by SEO kategorii działało od pierwszego dnia.',
     benefitsTitle: 'Co dostajesz w sklepie',
     benefits: [
       'Katalog z wariantami produktów, wyszukiwaniem i filtrami',
-      'Koszyk, checkout i płatności online',
+      'Koszyk, finalizacja zamówienia i płatności online',
       'Responsywność i szybkość — krytyczne dla konwersji z mobile',
       'Struktura SEO kategorii i kart produktów',
       'Procesy admina: zamówienia, statusy, podstawowe raporty',
@@ -396,7 +396,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     processTitle: 'Etapy startu sklepu',
     processSteps: [
       { title: 'Katalog i logika', text: 'Produkty, warianty, ceny, dostawa, płatności, role.' },
-      { title: 'UX i rozwój', text: 'Strony katalogu, karty, koszyk, checkout, admin.' },
+      { title: 'UX i rozwój', text: 'Strony katalogu, karty, koszyk, finalizacja zamówienia, panel administracyjny.' },
       { title: 'Start i szkolenie', text: 'Testowe zamówienia, domena, instrukcja dla zespołu.' },
     ],
     faqTitle: 'Pytania o sklepy internetowe',
@@ -404,7 +404,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
       {
         question: 'Ile kosztuje sklep internetowy?',
         answer:
-          'Typowy sklep internetowy — od $400 (ok. 1600 zł). Cena zależy od katalogu, integracji i logiki checkout; dokładny zakres podajemy po krótkim audycie wymagań.',
+          'Typowy sklep internetowy — od $400 (ok. 1600 zł). Cena zależy od katalogu, integracji i sposobu składania zamówień; dokładny zakres podajemy po krótkim audycie wymagań.',
       },
       {
         question: 'Czy można przenieść produkty z Excela / innego sklepu?',
@@ -433,7 +433,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
   'ai-chatbots': {
     metaTitle: 'Chatbot AI dla biznesu | strona i komunikatory',
     metaDescription:
-      'Chatbot AI na bazie GPT: odpowiedzi z Twojej bazy wiedzy, kwalifikacja leadów, wsparcie 24/7 na stronie lub w komunikatorze. Konsultacja — TeleBots.',
+      'Chatbot AI na bazie GPT: odpowiedzi z Twojej bazy wiedzy, kwalifikacja klientów, wsparcie 24/7 na stronie lub w komunikatorze. Konsultacja — TeleBots.',
     keywords:
       'chatbot ai, bot chatgpt dla biznesu, chatbot ai na stronie, sieć neuronowa do wsparcia, bot ze sztuczną inteligencją, konsultant ai, TeleBots',
     h1: 'Chatbot AI dla biznesu — na stronie i w czacie',
@@ -444,7 +444,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     benefitsTitle: 'Możliwości bota AI',
     benefits: [
       'Odpowiedzi na podstawie Twojego cennika, FAQ i polityki firmy',
-      'Kwalifikacja leadów i zbieranie kontaktów w wygodnym scenariuszu',
+      'Kwalifikacja klientów i zbieranie kontaktów w wygodnym scenariuszu',
       'Wsparcie w kilku językach bez osobnego zespołu',
       'Eskalacja do człowieka z kontekstem dialogu',
       'Działa na stronie, w komunikatorze lub w obu kanałach',
@@ -530,7 +530,7 @@ export const PL_SEO_LANDINGS: AllLandings = {
     processTitle: 'Jak podłączamy AI',
     processSteps: [
       { title: 'Baza wiedzy', text: 'Zbieramy FAQ, dokumenty, ton komunikacji i tabu.' },
-      { title: 'Scenariusz i integracja', text: 'Kanał (strona/komunikator), CRM, przekazanie leadów.' },
+      { title: 'Scenariusz i integracja', text: 'Kanał (strona/komunikator), CRM, przekazanie zapytań.' },
       { title: 'Testy i tuning', text: 'Kontrola jakości, poprawki promptów, monitoring pierwszych tygodni.' },
     ],
     faqTitle: 'Pytania o chatboty AI',

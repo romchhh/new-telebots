@@ -27,7 +27,7 @@ const BUY_BODY: IntentBody = {
     'Konstruktory były już testowane — pojawiły się limity i stałe opłaty',
     'Bot musi działać na konkretną datę startu lub kampanii',
     'Nie ma własnego programisty, który utrzyma rozwiązanie',
-    'Leady z Instagrama, reklam i strony trzeba zebrać w jednym kanale',
+    'Zapytania z Instagrama, reklam i strony trzeba zebrać w jednym kanale',
     'Chcesz przyjmować płatności bez osobnej strony kasowej',
     'Potrzebujesz jasnego zakresu i stałej kwoty przed startem prac',
   ],
@@ -40,17 +40,17 @@ const BUY_BODY: IntentBody = {
   ],
   useCasesTitle: 'Co klienci kupują najczęściej',
   useCases: [
-    { title: 'Bot leadowy', text: 'Menu usług, formularz kontaktu, natychmiastowe powiadomienie managera.' },
+    { title: 'Bot leadowy', text: 'Menu usług, formularz kontaktu, natychmiastowe powiadomienie handlowca.' },
     { title: 'Sprzedaż w czacie', text: 'Katalog, koszyk, płatność i status zamówienia bez wychodzenia z rozmowy.' },
     { title: 'Klub subskrypcyjny', text: 'Płatność za dostęp, automatyczne odnowienie, nadawanie i odbieranie dostępu.' },
     { title: 'Chatbot wsparcia', text: 'Odpowiedzi na powtarzalne pytania i przekazanie trudnych spraw człowiekowi.' },
   ],
   showcaseTitle: 'Chatboty już przekazane klientom',
-  showcaseIntro: 'Wdrożenia pod klucz: sprzedaż z płatnościami, leady i automatyzacja obsługi.',
+  showcaseIntro: 'Wdrożenia pod klucz: sprzedaż z płatnościami, zapytania i automatyzacja obsługi.',
   showcaseCaptions: [
     'Chatbot sprzedażowy z płatnością',
     'Chatbot subskrypcji i dostępu',
-    'Automatyzacja leadów w czacie',
+    'Automatyzacja zapytań w czacie',
   ],
   stats: [
     { value: '200+', label: 'wdrożonych projektów' },
@@ -106,7 +106,7 @@ const PRICE_BODY: IntentBody = {
   ],
   useCasesTitle: 'Orientacyjne budżety według typu bota',
   useCases: [
-    { title: 'Bot leadowy — od $100', text: 'Menu, formularz zgłoszenia, powiadomienie managera, podstawowe statystyki.' },
+    { title: 'Bot leadowy — od $100', text: 'Menu, formularz zgłoszenia, powiadomienie handlowca, podstawowe statystyki.' },
     { title: 'Bot z płatnościami — od $200', text: 'Katalog, koszyk, bramka płatnicza i potwierdzenie zamówienia.' },
     { title: 'Bot z CRM — od $300', text: 'Synchronizacja szans sprzedaży, segmenty klientów, automatyczne mailingi.' },
     { title: 'AI i złożona logika — wg specyfikacji', text: 'Baza wiedzy, role, konta użytkowników i zewnętrzne API.' },
@@ -116,7 +116,7 @@ const PRICE_BODY: IntentBody = {
   showcaseCaptions: [
     'TradeGround — złożona logika i role',
     'Bot z płatnościami i subskrypcjami',
-    'Automatyzacja leadów w średnim budżecie',
+    'Automatyzacja zapytań w średnim budżecie',
   ],
   stats: [
     { value: 'od $100', label: 'bot leadowy' },
@@ -158,14 +158,14 @@ const ORDER_BODY: IntentBody = {
   audience: [
     'Proces sprzedaży ma nietypowe kroki, których nie obsługują gotowe narzędzia',
     'Potrzebna integracja z wewnętrznym systemem księgowym lub własnym API',
-    'Bot musi obsłużyć kilka ról: klient, manager, administrator',
+    'Bot musi obsłużyć kilka ról: klient, pracownik, administrator',
     'Kalkulacje dzieją się w bocie: cena, dostawa, rabaty, stany magazynowe',
     'Planujesz rozwijać produkt i dokładać moduły w ciągu roku',
     'Liczy się kontrola dostępów, logowanie i trzymanie danych po Twojej stronie',
   ],
   deliverablesTitle: 'Co obejmuje zamówienie',
   deliverables: [
-    { title: 'Specyfikacja techniczna', text: 'Scenariusze, role, dane i integracje spisane i zatwierdzone przed developmentem.' },
+    { title: 'Specyfikacja techniczna', text: 'Scenariusze, role, dane i integracje spisane i zatwierdzone przed rozpoczęciem programowania.' },
     { title: 'Praca w sprintach', text: 'Pokazujemy efekt co tydzień, a Ty korygujesz priorytety w trakcie.' },
     { title: 'Testy obciążeniowe', text: 'Sprawdzamy zachowanie przy szczytowym ruchu i awariach usług zewnętrznych.' },
     { title: 'Opieka po wdrożeniu', text: 'Monitoring, aktualizacje zależności i nowe moduły jako osobne zadania.' },
@@ -194,7 +194,7 @@ const ORDER_BODY: IntentBody = {
     {
       title: 'Trzy przykłady ceny bota Telegram',
       paragraphs: [
-        'LITE $100–200 (ok. 400–800 zł): bot FAQ i leadów — powitanie, odpowiedzi na typowe pytania, przycisk do managera. Typowo 1–2 tygodnie.',
+        'LITE $100–200 (ok. 400–800 zł): bot FAQ i do zapytań — powitanie, odpowiedzi na typowe pytania, przycisk do konsultanta. Typowo 1–2 tygodnie.',
         'PRO $200–300 (ok. 800–1 200 zł): katalog albo zapis, płatność (Stripe, Przelewy24 lub inna bramka) i zapis do CRM lub Google Sheets. Zwykle 2–4 tygodnie.',
         'CUSTOM od $300 (ok. 1 200 zł+): role, kalkulacje, konto klienta, kilka integracji. Termin po specyfikacji; złożone wdrożenia często 2–4 tygodnie od uzgodnionego zakresu.',
       ],
@@ -202,7 +202,7 @@ const ORDER_BODY: IntentBody = {
     {
       title: 'Czego ta strona nie obejmuje',
       paragraphs: [
-        'Nie ma tu cennika landingów, sklepów ani designu — to jest na stronie /pl/pricing. Tu zostaje wyłącznie koszt bota Telegram na zamówienie i przykłady zakresu.',
+        'Nie ma tu cennika stron landing page, sklepów ani projektów graficznych — to jest na stronie /pl/pricing. Tu zostaje wyłącznie koszt bota Telegram na zamówienie i przykłady zakresu.',
       ],
     },
   ],
@@ -213,7 +213,7 @@ const ORDER_BODY: IntentBody = {
     { title: 'Start i rozwój', text: 'Uruchamiamy, obserwujemy realne rozmowy i dopracowujemy na podstawie danych.' },
   ],
   midCtaText: 'Opowiedz o procesie — zaproponujemy strukturę bota, termin i koszt.',
-  ctaText: 'Opisz zadanie: plan developmentu i koszt wrócą do Ciebie w 24 godziny.',
+  ctaText: 'Opisz zadanie: plan prac i koszt wrócą do Ciebie w 24 godziny.',
 };
 
 const FAQ_TAIL_PL = [
@@ -247,7 +247,7 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
       faq: [
         {
           question: 'Ile kosztuje chatbot?',
-          answer: 'Prosty bot leadów od $100. Płatności, CRM — od $200–300 lub custom. Cena po briefie.',
+          answer: 'Prosty bot do zapytań od $100. Płatności, CRM — od $200–300 lub custom. Cena po briefie.',
         },
         {
           question: 'Czy kod zostaje u nas po zakupie?',
@@ -307,7 +307,7 @@ export const PL_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
       faq: [
         {
           question: 'Ile kosztuje chatbot na zamówienie?',
-          answer: 'Od $100 za prosty chatbot leadów. Płatności, CRM — od $200–300.',
+          answer: 'Od $100 za prosty chatbot do zapytań. Płatności, CRM — od $200–300.',
         },
         {
           question: 'Co wpływa na koszt?',

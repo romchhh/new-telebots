@@ -47,7 +47,7 @@ export type CaseStudyDefinition = {
 const RELATED: Record<Language, Pick<CaseStudyCopy, 'relatedTitle' | 'relatedCta'>> = {
   uk: { relatedTitle: 'Інші кейси', relatedCta: 'Усі кейси' },
   en: { relatedTitle: 'Other cases', relatedCta: 'All cases' },
-  pl: { relatedTitle: 'Inne case’y', relatedCta: 'Wszystkie realizacje' },
+  pl: { relatedTitle: 'Inne realizacje', relatedCta: 'Wszystkie realizacje' },
   ru: { relatedTitle: 'Другие кейсы', relatedCta: 'Все кейсы' },
 };
 
@@ -393,7 +393,7 @@ const thirteenVplus: CaseStudyDefinition = {
         ],
       },
       solution: {
-        eyebrow: '/ SOLUTION',
+        eyebrow: '/ ROZWIĄZANIE',
         title: '/ ROZWIĄZANIE',
         lead:
           'Sklep internetowy szyty pod markę: warstwa wizualna i mikrointerakcje dopasowane do kolekcji, stabilny proces zamówienia i podstawy pod promocję. Każdy element buduje zaufanie i prowadzi do zakupu.',
@@ -1609,7 +1609,7 @@ const smartBody: CaseStudyDefinition = {
         { value: '0', label: 'ręcznych sprawdzeń płatności' },
       ],
       challenge: {
-        eyebrow: '/ CHALLENGE',
+        eyebrow: '/ WYZWANIE',
         title: '/ WYZWANIE',
         lead:
           'Sprzedaż kursu na Instagramie opierała się na ręcznym wystawianiu rachunków i sprawdzaniu płatności. Pierwsze kroki użytkownika, płatność i utrzymanie klienta musiały się zmieścić w jednej ścieżce w Telegramie.',

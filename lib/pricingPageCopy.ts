@@ -502,7 +502,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       {
         id: 'apps',
         plansNote:
-          'Aplikacje: MVP ($2 000–4 000) — pierwszy release; PRODUCT ($4 000–8 000) — konto i płatności; CUSTOM (od $8 000) — złożona logika i moduły natywne.',
+          'Aplikacje: MVP ($2 000–4 000) — pierwsza wersja; PRODUCT ($4 000–8 000) — konto i płatności; CUSTOM (od $8 000) — złożona logika i moduły natywne.',
         bullets: [
           'iOS i Android: React Native / Flutter lub native wg briefu',
           'MVP z kluczowymi ekranami, logowaniem i podstawowymi powiadomieniami push',

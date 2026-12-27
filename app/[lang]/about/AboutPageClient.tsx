@@ -129,7 +129,7 @@ export default function AboutPageClient({ lang }: { lang: Language }) {
       lang,
       'TeleBots веде Роман Федонюк як ФОП. У команді розробка і UI/UX — від брифу до запуску, без окремого підрядника посередині.',
       'TeleBots is run by Roman Fedoniuk as a sole proprietorship. The team covers development, UI/UX and launch — without a separate design vendor in the middle.',
-      'TeleBots prowadzi Roman Fedoniuk jako jednoosobowa działalność. W zespole są development i UI/UX — od briefu do startu, bez osobnej agencji „w środku”.',
+      'TeleBots prowadzi Roman Fedoniuk jako jednoosobowa działalność. W zespole są programowanie i UI/UX — od briefu do startu, bez osobnej agencji „w środku”.',
       'TeleBots ведёт Роман Федонюк как ФОП. В команде разработка и UI/UX — от брифа до запуска, без отдельного подрядчика посередине.'
     ),
     portfolioLead: copy(

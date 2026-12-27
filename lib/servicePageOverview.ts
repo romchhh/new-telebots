@@ -35,7 +35,7 @@ const OVERVIEW: Record<Language, Record<ServiceId, string>> = {
     chatbots:
       'Tworzymy chatboty dla biznesu w Telegramie: zapytania, rezerwacje i płatności. Prosty bot startuje od $100.',
     websites:
-      'Strony pod klucz: landingi, strony firmowe i sklepy. Zamówienie strony zaczyna się od $150, termin zależy od zakresu.',
+      'Strony pod klucz: landing page, strony firmowe i sklepy. Zamówienie strony zaczyna się od $150, termin zależy od zakresu.',
     design: 'Design strony i interfejsu w Figma oraz projekt logo. Logo startuje od $150.',
     apps: 'Tworzenie aplikacji mobilnych dla biznesu: od MVP do pełnego produktu.',
     crm: 'Tworzenie CRM dla biznesu: system na zamówienie, z modułami, rolami i integracjami pod proces firmy.',

@@ -126,7 +126,7 @@ export async function GET() {
         lines.push(`      <image:loc>${escapeXml(`${baseUrl}${caseData.mainImage}`)}</image:loc>`);
         lines.push('    </image:image>');
       }
-      lines.push(`    <lastmod>${getCaseStudyLastmod(caseId)}</lastmod>`);
+      lines.push(`    <lastmod>${getCaseStudyLastmod(caseId, asSiteLang(lang))}</lastmod>`);
       lines.push('    <changefreq>monthly</changefreq>');
       lines.push('    <priority>0.7</priority>');
       lines.push('  </url>');

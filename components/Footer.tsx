@@ -44,7 +44,7 @@ function copy(lang: Language) {
       heading: 'Potrzebujesz strony lub bota pod swój proces?',
       discuss: 'Omówmy projekt',
       channelLabel: 'Kanał Telegram',
-      channelSub: 'Case’y, newsy, krótkie notatki',
+      channelSub: 'Realizacje, nowości, krótkie notatki',
       privacy: 'Polityka prywatności',
       credit: 'Design i web — TeleBots',
       navAria: 'Sekcje strony',

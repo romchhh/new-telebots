@@ -226,7 +226,7 @@ export const EN_SEO_LANDINGS: AllLandings = {
         text: 'Booking, call, directions, social proof — fast and clear on mobile.',
       },
       {
-        title: 'B2B lead gen',
+        title: 'Pozyskiwanie klientów B2B',
         text: 'Cases, stack, brief form — the manager gets a qualified request.',
       },
     ],

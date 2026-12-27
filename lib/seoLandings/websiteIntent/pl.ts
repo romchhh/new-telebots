@@ -101,7 +101,7 @@ const LANDING_PRICE_BODY: IntentBody = {
   useCases: [
     { title: 'Premiera produktu', text: 'Jedna oferta, formularz, analityka — walidacja popytu.' },
     { title: 'Kampania reklamowa', text: 'UTM, konwersje, testy A/B nagłówków i CTA.' },
-    { title: 'Usługi i B2B', text: 'Case studies, proces, formularz briefu dla managera.' },
+    { title: 'Usługi i B2B', text: 'Realizacje, proces, formularz briefu dla handlowca.' },
     { title: 'Wydarzenie lub kurs', text: 'Program, prelegenci, płatność lub rejestracja.' },
   ],
   showcaseTitle: 'Landing page w portfolio',
@@ -117,15 +117,15 @@ const LANDING_PRICE_BODY: IntentBody = {
     {
       title: 'Landing page czy wielostronicowa strona',
       paragraphs: [
-        'Landing page działa, gdy masz jedną ofertę i jeden cel — lead lub zakup. Gdy potrzebujesz O nas, bloga i case studies — lepiej od razu zaplanować strukturę firmową.',
-        'Po udanym teście oferty rozwijamy landing w pełną stronę, zachowując design system i analitykę.',
+        'Landing page działa, gdy masz jedną ofertę i jeden cel — zapytanie lub zakup. Gdy potrzebujesz O nas, bloga i realizacji — lepiej od razu zaplanować strukturę firmową.',
+        'Po udanym teście oferty rozbudowujemy landing page do pełnej strony, zachowując system projektowy i analitykę.',
       ],
     },
   ],
   processTitle: 'Jak wdrażamy landing page',
   processSteps: [
     { title: 'Struktura i oferta', text: 'Uzgodniamy bloki, teksty i CTA przed kodowaniem.' },
-    { title: 'Development i integracje', text: 'Next.js, formularz, analityka, testy na mobile.' },
+    { title: 'Programowanie i integracje', text: 'Next.js, formularz, analityka, testy na mobile.' },
     { title: 'Start i poprawki', text: 'Deploy, weryfikacja pikseli reklamowych, dopracowanie po pierwszych leadach.' },
   ],
   midCtaText: 'Opowiedz o ofercie — podamy cenę landing page i termin.',
@@ -149,7 +149,7 @@ const STORE_PRICE_BODY: IntentBody = {
     'Potrzebujesz integracji z magazynem lub ERP',
     'Planujesz ruch SEO na kategorie produktów',
     'B2B: indywidualne ceny i panel dealera',
-    'Chcesz połączyć stronę i bota Telegram do leadów',
+    'Chcesz połączyć stronę i bota Telegram do zbierania zapytań',
   ],
   deliverablesTitle: 'Co wchodzi w sklep pod klucz',
   deliverables: [
@@ -163,7 +163,7 @@ const STORE_PRICE_BODY: IntentBody = {
     { title: 'Sklep startowy — od $400', text: 'Katalog do ~100 SKU, płatności, panel admina, podstawowe SEO.' },
     { title: 'Sklep średni — $800–1500', text: 'Filtry, kody promocyjne, kilka metod dostawy.' },
     { title: 'Zaawansowany e-commerce — wg specyfikacji', text: 'ERP, B2B, wielojęzyczność, synchronizacja magazynu.' },
-    { title: 'Strona + bot', text: 'Katalog SEO w Google + szybkie leady w Telegramie.' },
+    { title: 'Strona + bot', text: 'Katalog SEO w Google + szybkie zapytania na Telegramie.' },
   ],
   showcaseTitle: 'Sklepy internetowe w portfolio',
   showcaseIntro: 'E-commerce na Next.js: moda, kosmetyki, edukacja i B2B.',
@@ -179,14 +179,14 @@ const STORE_PRICE_BODY: IntentBody = {
       title: 'Sklep custom czy konstruktor',
       paragraphs: [
         'Konstruktory są dobre na szybki start z małym katalogiem. Gdy potrzebujesz niestandardowych opcji, cen B2B lub synchronizacji magazynu — custom na Next.js zwraca kontrolę i SEO.',
-        'Często łączymy stronę pod organiczny Google i bota Telegram pod szybkie leady z reklam — jeden zespół prowadzi oba kanały.',
+        'Często łączymy stronę pod organiczny Google i bota Telegram pod szybkie zapytania z reklam — jeden zespół prowadzi oba kanały.',
       ],
     },
   ],
   processTitle: 'Jak liczymy koszt sklepu internetowego',
   processSteps: [
     { title: 'Audyt katalogu', text: 'SKU, opcje, płatności, dostawa, integracje.' },
-    { title: 'Wycena i prototyp', text: 'Struktura katalogu i checkout przed developmentem.' },
+    { title: 'Wycena i prototyp', text: 'Struktura katalogu i checkout przed rozpoczęciem programowania.' },
     { title: 'Wdrożenie etapami', text: 'MVP → płatności → integracje → skalowanie.' },
   ],
   midCtaText: 'Opisz katalog i proces sprzedaży — podamy widełki budżetu.',
@@ -204,7 +204,7 @@ const FAQ_TAIL = [
   },
   {
     question: 'Czy można połączyć stronę i bota Telegram?',
-    answer: 'Tak. Popularny model: strona pod SEO w Google + bot pod leady z Instagramu i reklam. Jeden zespół TeleBots prowadzi oba kanały.',
+    answer: 'Tak. Popularny model: strona pod SEO w Google + bot pod zapytania z Instagramu i reklam. Jeden zespół TeleBots prowadzi oba kanały.',
   },
 ];
 

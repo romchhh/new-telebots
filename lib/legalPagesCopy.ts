@@ -405,7 +405,7 @@ const pl: Record<LegalDocId, LegalDocCopy> = {
       {
         title: 'Co wchodzi w usługę',
         paragraphs: [
-          'Tylko to, co uzgodniono: np. landing, sklep, chatbot, płatność/CRM, design. Dodatkowe strony, redesign po odbiorze i brakujące materiały wyceniane są osobno.',
+          'Tylko to, co uzgodniono: np. landing page, sklep, chatbot, płatność/CRM, design. Dodatkowe strony, redesign po odbiorze i brakujące materiały wyceniane są osobno.',
         ],
       },
       {
@@ -423,7 +423,7 @@ const pl: Record<LegalDocId, LegalDocCopy> = {
       {
         title: 'Obowiązki zamawiającego',
         paragraphs: [
-          'Zamawiający na czas przekazuje teksty, dostępy, logo i feedback. Opóźnienie materiałów przesuwa termin. Za legalność treści (zdjęcia, dane klientów zamawiającego, prawa do marki) odpowiada zamawiający.',
+          'Zamawiający na czas przekazuje teksty, dostępy, logo i uwagi. Opóźnienie materiałów przesuwa termin. Za legalność treści (zdjęcia, dane klientów zamawiającego, prawa do marki) odpowiada zamawiający.',
         ],
       },
       {

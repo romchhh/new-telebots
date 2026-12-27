@@ -344,7 +344,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       {
         question: 'Czy można zacząć od designu?',
         answer:
-          'Tak. UI/UX w Figma osobno lub razem z developmentem — mniej poprawek po starcie kodu.',
+          'Tak. UI/UX w Figma osobno lub razem z programowaniem — mniej poprawek po starcie kodu.',
       },
     ],
   },
@@ -356,7 +356,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
         'Masz wymagania, których nie ma w uniwersalnym SaaS „dla wszystkich”',
         'Potrzebujesz własnych encji i modułów pod proces Twojej firmy',
         'Role dostępu muszą odzwierciedlać działy i strefy odpowiedzialności',
-        'Leady z bota, strony i poczty muszą trafiać do Twoich pól',
+        'Zapytania z bota, strony i poczty muszą trafiać do Twoich pól',
         'Na dashboardzie — Twoje KPI, a nie szablonowe widgety z pudełka',
         'Kod i dane zostają u Ciebie na dalszy rozwój',
       ],
@@ -364,13 +364,13 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
     aboutParagraphs: [
       'Tworzymy systemy CRM na zamówienie: najpierw ustalamy nietypowe wymagania, potem składamy moduły, role i integracje pod ten proces — nie odwrotnie.',
       'Typowe potrzeby, które realizujemy: osobne strefy robocze (np. farm + CRM), katalog produktów + kolejka zapytań, KPI sales/marketing i referral, ewidencja czasu/projektów, niestandardowe ACL, API i migracja z Excel lub obcego SaaS.',
-      'Case’y Lumen, AdFocus i Elf Duck — trzy różne firmy z różnymi specyfikacjami. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
+      'Realizacje Lumen, AdFocus i Elf Duck — trzy różne firmy z różnymi specyfikacjami. Wspólne: system odwzorowuje ich proces 1:1, dane nie giną w czatach, kod należy do klienta.',
     ],
     whatWeDoTitle: 'Jakie nietypowe potrzeby realizujemy',
     whatWeDoItems: [
       {
         title: 'Moduły pod niszę firmy',
-        body: 'Nie tylko „leady i deale”: katalog i zapytania, strefa farm, SKU-insights, ewidencja godzin, referral — tego nie ma w pudełku, ale jest w Twoim procesie.',
+        body: 'Nie tylko „leady i transakcje”: katalog i zapytania, strefa farm, SKU-insights, ewidencja godzin, referral — tego nie ma w pudełku, ale jest w Twoim procesie.',
       },
       {
         title: 'Role i strefy dostępu',
@@ -378,7 +378,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
       },
       {
         title: 'Dashboard pod Twoje KPI',
-        body: 'Przychód, powtórne zakupy, aktywni klienci, kolejka leadów — widgety z briefu, bez abonamentu za zbędne bloki SaaS.',
+        body: 'Przychód, powtórne zakupy, aktywni klienci, kolejka zapytań — widżety z briefu, bez abonamentu za zbędne bloki SaaS.',
       },
       {
         title: 'Integracje z istniejącym stackiem',
@@ -418,7 +418,7 @@ export const PL_SERVICE_LONGFORM: Record<ServiceSeoSlug, ServiceLongFormBundle> 
           'Osobne strefy farm+CRM z 4 rolami; admin studia (katalog, zapytania, media, ACL); panel e-commerce z KPI sales/marketing, referral i SKU-insights; migracje z arkuszy i API dla sąsiednich serwisów.',
       },
       {
-        question: 'Jak długo trwa pierwszy release?',
+        question: 'Kiedy będzie gotowa pierwsza wersja?',
         answer:
           'Typowo 3–8 tygodni po briefie wymagań i uzgodnionej liście modułów.',
       },

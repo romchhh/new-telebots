@@ -1933,7 +1933,7 @@ export const translations = {
         cards: [
           {
             title: 'najpierw cel i metryki',
-            body: 'Ustalamy, co uznajemy za sukces: leady, płatności, czas odpowiedzi — i dopiero potem wybieramy format. Bez „zrób ładnie”, jeśli nie ma celu biznesowego.',
+            body: 'Ustalamy, co uznajemy za sukces: zapytania, płatności, czas odpowiedzi — i dopiero potem wybieramy format. Bez „zrób ładnie”, jeśli nie ma celu biznesowego.',
           },
           {
             title: 'scenariusz i wycena przed kodem',
