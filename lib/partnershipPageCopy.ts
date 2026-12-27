@@ -369,13 +369,13 @@ const pl: PartnershipPageCopy = {
   breadcrumb: 'Partnerzy',
   metaTitle: 'Program partnerski TeleBots — 20% prowizji',
   metaDescription:
-    'Polecaj TeleBots klientom, którzy potrzebują stron www, sklepów internetowych lub landingów. My realizujemy projekt — Ty dostajesz 20% prowizji.',
+    'Polecaj TeleBots klientom, którzy potrzebują stron www, sklepów internetowych lub stron landing page. My realizujemy projekt — Ty dostajesz 20% prowizji.',
   metaKeywords:
-    'program partnerski TeleBots, prowizja 20%, strony www, sklep internetowy, partnerstwo SMM, target, marketing, agencja digital',
+    'program partnerski TeleBots, prowizja 20%, strony www, sklep internetowy, partnerstwo SMM, reklama, marketing, agencja marketingowa',
   heroEyebrow: 'Program partnerski TeleBots',
   heroTitle: 'Twoi klienci. Nasze wdrożenia. Twój dodatkowy dochód.',
   heroLead:
-    'Uzupełnij usługi marketingowe stronami www, sklepami internetowymi i landingami. My realizujemy projekt, a Ty dostajesz prowizję za polecenie.',
+    'Uzupełnij usługi marketingowe stronami www, sklepami internetowymi i landing page. My realizujemy projekt, a Ty dostajesz prowizję za polecenie.',
   commissionValue: '20%',
   commissionLabel: 'Prowizja za każdego poleconego klienta',
   heroCta: 'Zostań partnerem',
@@ -385,30 +385,30 @@ const pl: PartnershipPageCopy = {
   audienceCards: [
     {
       title: 'Specjaliści SMM',
-      body: 'Strony pod promocję, landingi pod kampanie i sklepy, które domykają sprzedaż.',
+      body: 'Strony pod promocję, landing page pod kampanie i sklepy, które domykają sprzedaż.',
     },
     {
       title: 'Specjaliści od reklam',
-      body: 'Landingi, strony ofertowe i sklepy pod płatny ruch.',
+      body: 'Landing page, strony ofertowe i sklepy pod płatny ruch.',
     },
     {
       title: 'Marketerzy',
       body: 'Techniczna realizacja strategii: strony, e-commerce i lejki sprzedaży.',
     },
     {
-      title: 'Agencje digital',
-      body: 'Poszerz listę usług o strony i sklepy bez własnego zespołu developerskiego.',
+      title: 'Agencje marketingowe',
+      body: 'Poszerz listę usług o strony i sklepy bez własnego zespołu programistów.',
     },
   ],
   servicesTitle: 'Techniczną stronę bierzemy na siebie',
   serviceCards: [
     {
       title: 'Strony i e-commerce',
-      body: 'Landingi, strony firmowe, sklepy internetowe.',
+      body: 'Landing page, strony firmowe, sklepy internetowe.',
     },
     {
       title: 'Chatboty',
-      body: 'Chatboty na stronie i w komunikatorach — leady i automatyzacja.',
+      body: 'Chatboty na stronie i w komunikatorach — zapytania i automatyzacja.',
     },
     {
       title: 'Automatyzacja',
@@ -427,14 +427,14 @@ const pl: PartnershipPageCopy = {
     {
       id: 'newlineschool',
       niche: 'Edukacja · Ads i organika',
-      task: 'Szkole potrzebny był kanał leadów, nie wizytówka.',
-      solution: 'Landing pod ruch: formularze, test poziomu, blog SEO.',
-      result: 'Strona gotowa na reklamę i organic',
+      task: 'Szkoła potrzebowała strony pozyskującej zgłoszenia, nie wizytówki.',
+      solution: 'Landing page pod reklamy: formularze, test poziomu, blog SEO.',
+      result: 'Strona gotowa na reklamę i ruch z wyszukiwarki',
     },
     {
       id: 'butenko-fit',
       niche: 'Marka osobista · SMM',
-      task: 'Oddać vibe ekspertki i prowadzić do zapisów.',
+      task: 'Oddać styl ekspertki i prowadzić do zapisów.',
       solution: 'Wielostronicowy serwis: zdjęcia, programy, CTA.',
       result: 'Sprzedaż kursów 24/7 bez szablonowego wyglądu',
     },
@@ -442,7 +442,7 @@ const pl: PartnershipPageCopy = {
       id: 'flix-market',
       niche: 'E-commerce · subskrypcje',
       task: 'Katalog subskrypcji z płatnością i panelem klienta.',
-      solution: 'Katalog, płatności, autowydanie, mobile-first.',
+      solution: 'Katalog, płatności, automatyczna realizacja, wygoda na telefonie.',
       result: 'Sklep pod klucz',
     },
     {
@@ -457,7 +457,7 @@ const pl: PartnershipPageCopy = {
   steps: [
     {
       title: 'Znajdujesz klienta',
-      body: 'Klient potrzebuje strony, sklepu lub landingu — polecasz TeleBots.',
+      body: 'Klient potrzebuje strony, sklepu lub landing page — polecasz TeleBots.',
     },
     {
       title: 'My realizujemy projekt',
@@ -471,7 +471,7 @@ const pl: PartnershipPageCopy = {
   termsTitle: 'Przejrzyste warunki. Jasna korzyść.',
   terms: [
     { label: 'Prowizja', body: '20%.' },
-    { label: 'Podstawa', body: 'Pozyskanie klienta na usługi developmentu TeleBots.' },
+    { label: 'Podstawa', body: 'Pozyskanie klienta na usługi programistyczne TeleBots.' },
     { label: 'Realizacja', body: 'Zespół TeleBots prowadzi projekt.' },
     {
       label: 'Wypłata',
@@ -482,7 +482,7 @@ const pl: PartnershipPageCopy = {
   ctaText:
     'Współpracujmy. Ty polecasz TeleBots, my pomagamy zrealizować projekt, a Ty dostajesz wynagrodzenie.',
   ctaButton: 'Omówić partnerstwo',
-  formTitle: 'Wniosek partnerski',
+  formTitle: 'Zgłoszenie partnerskie',
   formName: 'Imię',
   formNamePlaceholder: 'Jak się do Ciebie zwracać',
   formContact: 'Kontakt',
@@ -491,7 +491,7 @@ const pl: PartnershipPageCopy = {
   formDirectionPlaceholder: 'Wybierz opcję',
   formDirections: [
     { id: 'smm', label: 'SMM' },
-    { id: 'target', label: 'Target' },
+    { id: 'target', label: 'Reklama' },
     { id: 'marketing', label: 'Marketing' },
     { id: 'agency', label: 'Agencja' },
     { id: 'other', label: 'Inne' },
@@ -500,9 +500,9 @@ const pl: PartnershipPageCopy = {
   formCommentPlaceholder: 'Krótko o klientach lub formie współpracy (opcjonalnie)',
   formConsent: 'Wyrażam zgodę na przetwarzanie danych osobowych.',
   formConsentLink: 'Polityka prywatności',
-  formSubmit: 'Wyślij wniosek',
+  formSubmit: 'Wyślij zgłoszenie',
   formSending: 'Wysyłamy…',
-  formSuccess: 'Wniosek otrzymany. Skontaktujemy się wkrótce.',
+  formSuccess: 'Zgłoszenie otrzymane. Skontaktujemy się wkrótce.',
   formError: 'Nie udało się wysłać. Spróbuj ponownie lub napisz na e-mail.',
 };
 
