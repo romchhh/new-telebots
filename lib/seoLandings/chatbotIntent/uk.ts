@@ -332,12 +332,12 @@ export const UK_CHATBOT_INTENT: Record<ChatbotIntentSlug, SeoLandingCopy> = {
   'telegram-bot-order-price': buildChatbotIntentLanding(
     { ...LABELS, ...ORDER_BODY },
     {
-      metaTitle: 'Telegram-бот на замовлення — вартість від $100',
+      metaTitle: 'Замовити телеграм-бота — ціна від $100',
       metaDescription:
         'Telegram-бот на замовлення: вартість від $100, термін 3–10 днів для MVP. Оплата, CRM, AI. 200+ проєктів. Безкоштовна консультація — TeleBots.',
       keywords:
         'telegram бот на заказ вартість, телеграм бот на замовлення ціна, telegram бот на замовлення, вартість телеграм бота, замовити telegram бота, TeleBots',
-      h1: 'Telegram-бот на замовлення — вартість від $100',
+      h1: 'Замовити телеграм-бота: вартість від $100',
       intro:
         'Робимо Telegram-бота на замовлення під ваш бізнес: не шаблон, а сценарій, який веде до заявки або оплати.',
       lead:

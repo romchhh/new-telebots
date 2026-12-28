@@ -53,7 +53,7 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       'Розробка чат-ботів ціна від $100: чат-боти купити під ключ, Telegram з оплатою від $200. LITE/PRO/CUSTOM. 200+ проєктів. Безкоштовна консультація — TeleBots agency Ukraine.',
     metaKeywords:
       'чат бот ціна, розробка чат ботів ціна, чат боти купити, вартість телеграм бота, telegram бот на замовлення ціна, чат-бот замовити вартість, TeleBots',
-    h1: 'Ціни на розробку чат-ботів і сайтів',
+    h1: 'Ціни на розробку чат-ботів, Telegram-ботів і сайтів',
     subtitle:
       'Прозорі діапазони бюджету для сайтів, ботів і дизайну: орієнтуйтесь у вилках, а точну суму отримайте після брифу та узгодженого ТЗ.',
     intro:
@@ -222,6 +222,8 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Telegram-бот на замовлення', href: '/uk/solutions/telegram-bot-order-price' },
       { label: 'Скільки коштує сайт (блог)', href: '/uk/blog/skilky-koshtuye-sayt' },
       { label: 'Розробка сайтів', href: '/uk/services/websites' },
+      { label: 'Чат-боти в Telegram', href: '/uk/services/chatbots' },
+      { label: 'Дизайн і UI/UX', href: '/uk/services/design' },
       { label: 'Мобільні додатки', href: '/uk/services/apps' },
       { label: 'CRM-системи', href: '/uk/services/crm' },
     ],
@@ -400,6 +402,8 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Chatbot development price', href: '/en/solutions/chatbot-development-price' },
       { label: 'Custom Telegram bot cost', href: '/en/solutions/telegram-bot-order-price' },
       { label: 'Website services', href: '/en/services/websites' },
+      { label: 'Chatbot development', href: '/en/services/chatbots' },
+      { label: 'Design and UI/UX', href: '/en/services/design' },
       { label: 'Mobile apps', href: '/en/services/apps' },
       { label: 'CRM systems', href: '/en/services/crm' },
     ],
@@ -575,6 +579,8 @@ export const pricingPageCopy: Record<Language, PricingPageCopy> = {
       { label: 'Landing page — cena', href: '/pl/solutions/landing-page-price' },
       { label: 'Sklep internetowy — cena', href: '/pl/solutions/online-store-price' },
       { label: 'Strony internetowe', href: '/pl/services/websites' },
+      { label: 'Tworzenie chatbotów', href: '/pl/services/chatbots' },
+      { label: 'Projektowanie UI/UX', href: '/pl/services/design' },
       { label: 'Chatbot dla firm', href: '/pl/solutions/chatbots-buy' },
       { label: 'Cena tworzenia chatbota', href: '/pl/solutions/chatbot-development-price' },
       { label: 'Koszt bota Telegram na zamówienie', href: '/pl/solutions/telegram-bot-order-price' },

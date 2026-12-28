@@ -50,6 +50,30 @@ export default function BlogRelatedSection({ related }: BlogRelatedSectionProps)
             Послуги
           </Link>
           <Link
+            href="/uk/services/websites"
+            className="inline-flex items-center rounded-full border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-800 transition-colors hover:border-black hover:text-black"
+          >
+            Розробка сайтів
+          </Link>
+          <Link
+            href="/uk/services/chatbots"
+            className="inline-flex items-center rounded-full border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-800 transition-colors hover:border-black hover:text-black"
+          >
+            Чат-боти
+          </Link>
+          <Link
+            href="/uk/services/crm"
+            className="inline-flex items-center rounded-full border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-800 transition-colors hover:border-black hover:text-black"
+          >
+            CRM-системи
+          </Link>
+          <Link
+            href="/uk/services/design"
+            className="inline-flex items-center rounded-full border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-800 transition-colors hover:border-black hover:text-black"
+          >
+            Дизайн і UI/UX
+          </Link>
+          <Link
             href="/uk/contact"
             className="inline-flex items-center rounded-full border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-800 transition-colors hover:border-black hover:text-black"
           >

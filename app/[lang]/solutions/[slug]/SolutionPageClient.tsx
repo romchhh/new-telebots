@@ -108,6 +108,19 @@ function relatedLinks(lang: Language, slug: SeoLandingSlug, relatedHref: string,
     });
   }
 
+  if (websiteIntent) {
+    links.push({
+      href: `/${lang}/services/design`,
+      label:
+        lang === 'en' ? 'Design and UI/UX' : lang === 'pl' ? 'Projektowanie UI/UX' : lang === 'ru' ? 'Дизайн и UI/UX' : 'Дизайн і UI/UX',
+    });
+  } else if (SEO_LANDING_RELATED_SERVICE[slug] === 'chatbots') {
+    links.push({
+      href: `/${lang}/services/crm`,
+      label: lang === 'en' ? 'CRM systems' : lang === 'pl' ? 'Systemy CRM' : lang === 'ru' ? 'CRM-системы' : 'CRM-системи',
+    });
+  }
+
   if (lang === 'uk' && slug === 'data-parsers') {
     links.push({ href: '/uk/blog/parsing-danyh-telegram-bot', label: 'Парсинг даних через Telegram-ботів' });
   }
