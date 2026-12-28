@@ -54,10 +54,10 @@ export function getPricingLastmod(lang: SiteLanguage): string {
 
 export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): string {
   if (lang === 'pl') return PL_CHANGED;
-  if (serviceId === 'chatbots' && lang === 'uk') return '2026-12-28';
-  if (serviceId === 'websites' && (lang === 'uk' || lang === 'ru')) return CHANGED;
+  if (lang === 'uk') return '2026-12-28';
+  if (serviceId === 'websites' && lang === 'ru') return CHANGED;
   if (serviceId === 'design') return CHANGED;
-  if (serviceId === 'crm' && lang !== 'uk') return CHANGED;
+  if (serviceId === 'crm') return CHANGED;
   return SITE_PAGE_LASTMOD.serviceDetail;
 }
 
