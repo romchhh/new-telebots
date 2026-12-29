@@ -10,7 +10,7 @@ import MobileHorizontalScrollHint, {
   useHorizontalScrollState,
 } from '@/components/MobileHorizontalScrollHint';
 import { getHomeServiceCardImage } from '@/lib/homeServicesCardImages';
-import { SITE_PX, SITE_INNER_WIDE } from '@/lib/siteLayout';
+import { SITE_PX, SITE_SCROLL_PX, SITE_INNER_WIDE } from '@/lib/siteLayout';
 import {
   BTN_NAV_CIRCLE,
   HORIZONTAL_SCROLL_RAIL,
@@ -102,7 +102,7 @@ export default function HomeServicesCarousel({ copy, lang }: HomeServicesCarouse
       <div className={HORIZONTAL_SCROLL_WRAP}>
         <div
           ref={scrollerRef}
-          className={`${HORIZONTAL_SCROLL_RAIL} items-stretch gap-5 pb-2 sm:gap-6 ${SITE_PX}`}
+          className={`${HORIZONTAL_SCROLL_RAIL} items-stretch gap-5 pb-2 sm:gap-6 ${SITE_PX} ${SITE_SCROLL_PX}`}
         >
           {copy.cards.map((card, index) => {
             const num = String(index + 1).padStart(2, '0');

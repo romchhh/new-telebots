@@ -1,5 +1,10 @@
 /** Горизонтальні відступи як у hero на головній (повна ширина екрана) */
 export const SITE_PX = 'px-6 md:px-10 lg:px-16';
+/**
+ * Для snap-каруселей з SITE_PX: без такого ж scroll-padding браузер сам доскролює
+ * стрічку під час завантаження, а після скролу Chrome не рахує LCP (NO_LCP у PageSpeed).
+ */
+export const SITE_SCROLL_PX = 'scroll-px-6 md:scroll-px-10 lg:scroll-px-16';
 
 /** Абсолютний лівий inset (= SITE_PX) */
 export const SITE_INSET_L = 'left-6 md:left-10 lg:left-16';
