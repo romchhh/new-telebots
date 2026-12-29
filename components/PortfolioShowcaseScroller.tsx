@@ -132,7 +132,7 @@ export default function PortfolioShowcaseScroller({
       <div className={HORIZONTAL_SCROLL_WRAP}>
         <div
           ref={scrollerRef}
-          className={`${HORIZONTAL_SCROLL_RAIL} gap-4 pb-1 sm:gap-5 lg:gap-6 ${SITE_PX}`}
+          className={`${HORIZONTAL_SCROLL_RAIL} gap-4 pb-1 sm:gap-5 lg:gap-6`}
         >
           {cards.map((card, index) => {
             const wideOnLg = index % 3 === 1;
