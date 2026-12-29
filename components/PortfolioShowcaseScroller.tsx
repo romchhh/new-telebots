@@ -7,7 +7,7 @@ import type { Language } from '@/components/translations';
 import MobileHorizontalScrollHint, {
   useHorizontalScrollState,
 } from '@/components/MobileHorizontalScrollHint';
-import { SITE_PX, SITE_SCROLL_PX, SITE_INNER_WIDE } from '@/lib/siteLayout';
+import { SITE_PX, SITE_INNER_WIDE } from '@/lib/siteLayout';
 import PortfolioHomeShowcaseCard from '@/components/PortfolioHomeShowcaseCard';
 import {
   resolveShowcaseCategoryLabel,
@@ -132,7 +132,7 @@ export default function PortfolioShowcaseScroller({
       <div className={HORIZONTAL_SCROLL_WRAP}>
         <div
           ref={scrollerRef}
-          className={`${HORIZONTAL_SCROLL_RAIL} gap-4 pb-1 sm:gap-5 lg:gap-6 ${SITE_PX} ${SITE_SCROLL_PX}`}
+          className={`${HORIZONTAL_SCROLL_RAIL} gap-4 pb-1 sm:gap-5 lg:gap-6`}
         >
           {cards.map((card, index) => {
             const wideOnLg = index % 3 === 1;
