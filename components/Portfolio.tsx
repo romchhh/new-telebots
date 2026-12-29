@@ -146,7 +146,8 @@ export default function Portfolio({ onOrderClick }: PortfolioProps) {
               className="object-contain"
               sizes="100vw"
               priority
-              quality={85}
+              fetchPriority="high"
+              quality={75}
             />
             <div className="absolute bottom-0 left-0 right-0 z-10 bg-gradient-to-t from-black via-black/80 to-transparent p-6 sm:p-8">
               <p className="mb-2 text-xs font-normal tracking-[0.2em] text-gray-400">{t.portfolio.website}</p>
