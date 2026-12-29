@@ -16,7 +16,7 @@ export const SITE_PAGE_LASTMOD = {
   offer: '2026-10-04',
   partnership: '2026-10-29',
   serviceDetail: '2026-12-27',
-  solution: '2026-12-27',
+  solution: '2026-12-28',
   caseStudy: '2026-10-04',
   legal: '2026-08-13',
 } as const;
@@ -44,18 +44,20 @@ export function getCaseStudyLastmod(caseId: string, lang?: SiteLanguage): string
 const PL_TEXT_PAGES = new Set(['', '/about', '/services', '/portfolio', '/contact', '/offer', '/partnership', '/terms']);
 
 export function getPageLastmod(lang: SiteLanguage, path: string, fallback: string): string {
+  if (lang === 'uk' && path === '') return '2026-12-28';
   return lang === 'pl' && PL_TEXT_PAGES.has(path) ? PL_CHANGED : fallback;
 }
 
 export function getPricingLastmod(lang: SiteLanguage): string {
-  return lang === 'en' ? SITE_PAGE_LASTMOD.pricing : PL_CHANGED;
+  return '2026-12-28';
 }
 
 export function getServiceDetailLastmod(lang: SiteLanguage, serviceId: string): string {
   if (lang === 'pl') return PL_CHANGED;
-  if (serviceId === 'websites' && (lang === 'uk' || lang === 'ru')) return CHANGED;
+  if (lang === 'uk') return '2026-12-28';
+  if (serviceId === 'websites' && lang === 'ru') return CHANGED;
   if (serviceId === 'design') return CHANGED;
-  if (serviceId === 'crm' && lang !== 'uk') return CHANGED;
+  if (serviceId === 'crm') return CHANGED;
   return SITE_PAGE_LASTMOD.serviceDetail;
 }
 
