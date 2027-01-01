@@ -822,9 +822,9 @@ const topTrendShop: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'TopTrendShop',
       seoTitle: 'Кейс TopTrendShop: e-commerce під товарку',
-      heroTitle: 'TopTrendShop — e-commerce під товарку та масштабування',
+      heroTitle: 'TopTrendShop — інтернет-магазин із зручною адмінкою',
       heroLead:
-        'Повноцінний інтернет-магазин під товарний бізнес: швидкий запуск оферів, тест зв’язок і стабільний вихід у плюс. Зручна адмінка, логічні категорії, пошук і «Обрані» — без зайвої бюрократії.',
+        'Інтернет-магазин для товарного бізнесу: каталог із категоріями, пошук і «Обрані» для покупця, а в адмін-панелі команда сама міняє товари, ціни, креативи та порядок показу під рекламу.',
       visitSite: 'Обговорити подібний проєкт',
       stats: [
         { value: '↑', label: 'швидкий запуск оферів' },
@@ -870,9 +870,9 @@ const topTrendShop: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'TopTrendShop',
       seoTitle: 'TopTrendShop case: offer-driven e-commerce',
-      heroTitle: 'TopTrendShop — e-commerce built for offers and scale',
+      heroTitle: 'TopTrendShop — online store with a hands-on admin panel',
       heroLead:
-        'A full online store for product businesses: fast offer launches, creative testing and stable profitability. Clean admin, logical categories, search and favorites — without unnecessary process friction.',
+        'An online store for a product business: categories, search and favourites for shoppers, and an admin panel where the team changes products, prices, creatives and ordering for ad campaigns on their own.',
       visitSite: 'Discuss a similar project',
       stats: [
         { value: '↑', label: 'fast offer launches' },
@@ -918,9 +918,9 @@ const topTrendShop: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'TopTrendShop',
       seoTitle: 'Sklep internetowy pod reklamy — TopTrendShop',
-      heroTitle: 'TopTrendShop — sklep internetowy gotowy na rozwój',
+      heroTitle: 'TopTrendShop — sklep internetowy z wygodnym panelem',
       heroLead:
-        'Pełny sklep internetowy dla firmy sprzedającej produkty: szybkie uruchamianie ofert, testy reklam i stabilna praca. Wygodny panel, kategorie, wyszukiwanie i ulubione.',
+        'Sklep internetowy dla firmy sprzedającej produkty: kategorie, wyszukiwarka i ulubione dla klienta, a w panelu zespół sam zmienia towary, ceny, kreacje i kolejność pod reklamy.',
       visitSite: 'Omów podobny projekt',
       stats: [
         { value: '↑', label: 'szybki start ofert' },
@@ -965,9 +965,9 @@ const topTrendShop: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'TopTrendShop',
       seoTitle: 'Кейс TopTrendShop: e-commerce под товарку',
-      heroTitle: 'TopTrendShop — e-commerce под товарку и масштабирование',
+      heroTitle: 'TopTrendShop — интернет-магазин с удобной админкой',
       heroLead:
-        'Полноценный интернет-магазин под товарный бизнес: быстрый запуск офферов, тест связок и стабильный выход в плюс. Удобная админка, категории, поиск и избранное.',
+        'Интернет-магазин для товарного бизнеса: категории, поиск и избранное для покупателя, а в админ-панели команда сама меняет товары, цены, креативы и порядок показа под рекламу.',
       visitSite: 'Обсудить похожий проект',
       stats: [
         { value: '↑', label: 'быстрый запуск офферов' },
@@ -1021,9 +1021,9 @@ const journeyZavadska: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'Journey Course',
       seoTitle: 'Кейс Journey: сайт курсу + Telegram-бот',
-      heroTitle: 'Journey — сайт курсу + WayForPay + Telegram-бот доступу',
+      heroTitle: 'Journey — онлайн-курс з оплатою на сайті та уроками в Telegram',
       heroLead:
-        'Запуск онлайн-курсу без технічного головного болю: сайт, оплата через WayForPay і Telegram-бот, який автоматично видає доступ і щодня надсилає матеріали. Оплата → доступ → 7 днів навчання в боті.',
+        'Людина купує курс на сайті через WayForPay, а Telegram-бот одразу відкриває доступ і 7 днів щодня надсилає матеріали. Експерту не треба нікого додавати вручну.',
       visitSite: 'Відкрити проєкт',
       stats: [
         { value: '3', label: 'шар: сайт + оплата + бот' },
@@ -1069,9 +1069,9 @@ const journeyZavadska: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'Journey Course',
       seoTitle: 'Journey case: course site + Telegram bot',
-      heroTitle: 'Journey — course site + WayForPay + Telegram access bot',
+      heroTitle: 'Journey — online course paid on the site, delivered in Telegram',
       heroLead:
-        'Launch an online course without technical headache: a site, WayForPay checkout and a Telegram bot that grants access and sends daily lessons. Pay → access → 7 days of learning in the bot.',
+        'The student buys the course on the website via WayForPay, and a Telegram bot grants access at once and sends a lesson every day for 7 days. Nobody has to be added by hand.',
       visitSite: 'Open project',
       stats: [
         { value: '3', label: 'layers: site + pay + bot' },
@@ -1117,9 +1117,9 @@ const journeyZavadska: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'Journey Course',
       seoTitle: 'Sprzedaż kursu online: strona i bot Telegram',
-      heroTitle: 'Journey — strona kursu + WayForPay + bot dostępu',
+      heroTitle: 'Journey — kurs online: płatność na stronie, lekcje w Telegramie',
       heroLead:
-        'Uruchomienie kursu online bez problemów technicznych: strona, płatność WayForPay i bot Telegram, który daje dostęp i codziennie wysyła materiały.',
+        'Uczestnik kupuje kurs na stronie przez WayForPay, a bot Telegram od razu daje dostęp i przez 7 dni codziennie wysyła materiały. Nikogo nie trzeba dodawać ręcznie.',
       visitSite: 'Otwórz projekt',
       stats: [
         { value: '3', label: 'warstwy: strona + płatność + bot' },
@@ -1164,9 +1164,9 @@ const journeyZavadska: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'Journey Course',
       seoTitle: 'Кейс Journey: сайт курса + Telegram-бот',
-      heroTitle: 'Journey — сайт курса + WayForPay + Telegram-бот доступа',
+      heroTitle: 'Journey — онлайн-курс с оплатой на сайте и уроками в Telegram',
       heroLead:
-        'Запуск онлайн-курса без технической головной боли: сайт, оплата WayForPay и Telegram-бот, который выдаёт доступ и ежедневно присылает материалы.',
+        'Человек покупает курс на сайте через WayForPay, а Telegram-бот сразу открывает доступ и 7 дней ежедневно присылает материалы. Эксперту не нужно никого добавлять вручную.',
       visitSite: 'Открыть проект',
       stats: [
         { value: '3', label: 'слоя: сайт + оплата + бот' },
