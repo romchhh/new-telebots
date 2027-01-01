@@ -100,32 +100,6 @@ def create_liqpay_payment(order_id: str, amount: float, description: str):
     signature = liqpay.cnb_signature(params)
     return signature, params`;
 
-  const cryptoCode = `from web3 import Web3
-from eth_account import Account
-import secrets
-
-def setup_crypto_payment():
-    # Підключення до Ethereum мережі
-    w3 = Web3(Web3.HTTPProvider('your_ethereum_node_url'))
-    
-    # Створення нового гаманця для отримання платежу
-    private_key = secrets.token_hex(32)
-    account = Account.from_key(private_key)
-    
-    return {
-        'address': account.address,
-        'private_key': private_key
-    }
-
-def check_payment_status(address: str, expected_amount: float):
-    w3 = Web3(Web3.HTTPProvider('your_ethereum_node_url'))
-    balance = w3.eth.get_balance(address)
-    
-    # Конвертація Wei в ETH
-    balance_eth = w3.from_wei(balance, 'ether')
-    
-    return balance_eth >= expected_amount`;
-
   return (
     <div className="max-w-4xl mx-auto">
       {/* Заголовок та вступ */}
@@ -140,9 +114,8 @@ def check_payment_status(address: str, expected_amount: float):
           <li className="hover:text-blue-600 cursor-pointer">2. Інтеграція Stripe</li>
           <li className="hover:text-blue-600 cursor-pointer">3. Робота з вебхуками</li>
           <li className="hover:text-blue-600 cursor-pointer">4. LiqPay інтеграція</li>
-          <li className="hover:text-blue-600 cursor-pointer">5. Криптовалютні платежі</li>
-          <li className="hover:text-blue-600 cursor-pointer">6. Безпека платежів</li>
-          <li className="hover:text-blue-600 cursor-pointer">7. Найкращі практики</li>
+          <li className="hover:text-blue-600 cursor-pointer">5. Безпека платежів</li>
+          <li className="hover:text-blue-600 cursor-pointer">6. Найкращі практики</li>
         </ul>
       </div>
 
@@ -164,10 +137,20 @@ def check_payment_status(address: str, expected_amount: float):
             <li>Stripe - міжнародні платежі</li>
             <li>LiqPay - популярний в Україні</li>
             <li>WayForPay - локальний провайдер</li>
-            <li>Криптовалютні платежі</li>
             <li>Telegram Payments</li>
           </ul>
         </div>
+      </div>
+
+      <div className="bg-yellow-50 p-6 rounded-lg mb-8">
+        <p className="font-bold mb-2">Важливо: цифрові товари — лише за Telegram Stars</p>
+        <p className="text-lg">
+          Доступ, контент, курси та інші цифрові товари всередині Telegram продаються тільки за Stars (XTR).
+          Stripe, LiqPay чи WayForPay підходять для фізичних товарів і реальних послуг. Деталі — в{' '}
+          <a href="https://core.telegram.org/bots/payments-stars" className="underline" target="_blank" rel="noopener noreferrer">
+            документації Telegram
+          </a>.
+        </p>
       </div>
 
       {/* Stripe інтеграція */}
@@ -246,33 +229,6 @@ def check_payment_status(address: str, expected_amount: float):
             <li>QR-код оплата</li>
             <li>Розстрочка</li>
             <li>Масові виплати</li>
-          </ul>
-        </div>
-      </div>
-
-      {/* Криптовалюта */}
-      <div className="mb-8">
-        <div className="flex items-center mb-4">
-          <FaChartLine className="text-3xl mr-3 text-blue-600" />
-          <h2 className="text-3xl font-bold">Криптовалютні платежі</h2>
-        </div>
-        <p className="text-lg mb-6">
-          Інтеграція криптовалютних платежів стає все більш популярною. Ось приклад 
-          роботи з Ethereum платежами:
-        </p>
-
-        <pre className="bg-gray-100 p-4 mb-6 rounded-lg shadow-md overflow-x-auto">
-          <code>{cryptoCode}</code>
-        </pre>
-
-        <div className="bg-blue-50 p-4 rounded-lg mb-6">
-          <h3 className="font-bold mb-2">🌐 Особливості крипто-платежів:</h3>
-          <ul className="list-disc list-inside space-y-2">
-            <li>Низькі комісії</li>
-            <li>Міжнародні перекази</li>
-            <li>Швидкі транзакції</li>
-            <li>Безпека блокчейну</li>
-            <li>Прозорість операцій</li>
           </ul>
         </div>
       </div>

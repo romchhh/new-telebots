@@ -19,13 +19,13 @@ export const pricingPosts: BlogPost[] = [
     slug: 'skilky-koshtuye-sayt',
     category: 'pricing',
     publishedAt: '2026-05-01',
-    updatedAt: '2026-05-25',
+    updatedAt: '2027-01-01',
     readingTimeMinutes: 14,
     image: IMG.website,
     imageAlt: 'Розробка сайту під ключ — код на екрані монітора',
     featured: true,
-    seoTitle: 'Скільки коштує сайт у 2026: ціни та бюджет',
-    title: 'Скільки коштує сайт у 2026: ціни та що впливає на бюджет',
+    seoTitle: 'Скільки коштує сайт у 2027: ціни та бюджет',
+    title: 'Скільки коштує сайт у 2027: ціни та що впливає на бюджет',
     description:
       'Дізнайтеся ціни на розробку сайтів від TeleBots: лендинги від $150, корпоративні сайти та e-commerce. Вартість, терміни та що входить у послугу.',
     relatedSlugs: [
@@ -40,13 +40,13 @@ export const pricingPosts: BlogPost[] = [
     sections: [
       {
         type: 'p',
-        text: `Питання «скільки коштує сайт» у 2026 році зазвичай має відповідь у діапазоні, а не в одній цифрі. Бюджет залежить від типу проєкту (лендинг, корпоративний сайт, інтернет-магазин), обсягу контенту, інтеграцій і термінів. У [TeleBots](/uk) ми одразу показуємо орієнтири за типом проєкту, а після ${CONSULT} фіксуємо точну оцінку в комерційній пропозиції — без прихованих платежів.`,
+        text: `Питання «скільки коштує сайт» у 2027 році зазвичай має відповідь у діапазоні, а не в одній цифрі. Бюджет залежить від типу проєкту (лендинг, корпоративний сайт, інтернет-магазин), обсягу контенту, інтеграцій і термінів. У [TeleBots](/uk) ми одразу показуємо орієнтири за типом проєкту, а після ${CONSULT} фіксуємо точну оцінку в комерційній пропозиції — без прихованих платежів.`,
       },
       {
         type: 'p',
         text: `Якщо вам потрібен швидкий старт — напишіть у ${FORM} або на ${CONTACT}: опишіть нішу, ціль (заявки, продажі, імідж) і приклади сайтів, які подобаються. Зазвичай відповідаємо протягом робочого дня з діапазоном ціни та терміном.`,
       },
-      { type: 'h2', text: 'Орієнтири цін TeleBots на сайти (2026)' },
+      { type: 'h2', text: 'Орієнтири цін TeleBots на сайти (2027)' },
       {
         type: 'p',
         text: `Нижче — актуальні тарифи з ${PRICING} і сторінки ${WEBSITES}. Ціни в USD; для українського бізнесу можливий розрахунок у гривні за курсом на дату оплати.`,
@@ -197,13 +197,13 @@ export const pricingPosts: BlogPost[] = [
     slug: 'skilky-koshtuye-internet-mahazyn',
     category: 'pricing',
     publishedAt: '2026-05-05',
-    updatedAt: '2026-05-25',
+    updatedAt: '2027-01-01',
     readingTimeMinutes: 16,
     image: IMG.shop,
     imageAlt: 'Інтернет-магазин — сучасна digital-студія',
     featured: true,
-    seoTitle: 'Скільки коштує інтернет-магазин у 2026: тарифи',
-    title: 'Скільки коштує інтернет-магазин у 2026: тарифи та складові ціни',
+    seoTitle: 'Скільки коштує інтернет-магазин у 2027: тарифи',
+    title: 'Скільки коштує інтернет-магазин у 2027: тарифи та складові ціни',
     description:
       'Вартість інтернет-магазину від $400: каталог, оплата Mono/LiqPay/WayForPay, CRM, SEO, доставка. Порівняння з лендингом. Ціни та етапи TeleBots.',
     keywords:
@@ -355,7 +355,7 @@ export const pricingPosts: BlogPost[] = [
     slug: 'skilky-koshtuye-telegram-bot',
     category: 'pricing',
     publishedAt: '2026-05-08',
-    updatedAt: '2026-08-09',
+    updatedAt: '2027-01-01',
     readingTimeMinutes: 12,
     image: IMG.telegram,
     imageAlt: 'Telegram-бот та штучний інтелект — 3D-абстракція даних',
@@ -365,7 +365,7 @@ export const pricingPosts: BlogPost[] = [
       'skilky-koshtuye-sayt',
       'skilky-koshtuye-internet-mahazyn',
     ],
-    title: 'Скільки коштує Telegram-бот у 2026: LITE, PRO та CUSTOM',
+    title: 'Скільки коштує Telegram-бот у 2027: LITE, PRO та CUSTOM',
     description:
       'Ціни на чат-ботів TeleBots: $100–200 (LITE), $200–300 (PRO), індивідуально (CUSTOM). Оплата, CRM, AI, WhatsApp. Старт від 24 год.',
     keywords:
@@ -374,13 +374,13 @@ export const pricingPosts: BlogPost[] = [
     sections: [
       {
         type: 'p',
-        text: `Telegram-бот (чат-бот) замінює або доповнює менеджера на першому етапі: приймає заявки 24/7, продає, нагадує про запис, інтегрується з CRM і Google Sheets. У 2026 році питання «скільки коштує телеграм бот» актуальне для e-commerce, сервісів, освіти та B2B. Повний огляд сценаріїв для бізнесу — у гайді [«Telegram-бот для бізнесу у 2026»](/uk/blog/telegram-bot-dlya-biznesu-2026). У [TeleBots](/uk) ${BOTS} — простий сценарій можна запустити від 24 годин; складніший — поетапно з прозорою ціною. Актуальний ${PRICING} — на сайті.`,
+        text: `Telegram-бот (чат-бот) замінює або доповнює менеджера на першому етапі: приймає заявки 24/7, продає, нагадує про запис, інтегрується з CRM і Google Sheets. У 2027 році питання «скільки коштує телеграм бот» актуальне для e-commerce, сервісів, освіти та B2B. Повний огляд сценаріїв для бізнесу — у гайді [«Telegram-бот для бізнесу у 2027»](/uk/blog/telegram-bot-dlya-biznesu-2026). У [TeleBots](/uk) ${BOTS} — простий сценарій можна запустити від 24 годин; складніший — поетапно з прозорою ціною. Актуальний ${PRICING} — на сайті.`,
       },
       {
         type: 'p',
         text: `Опишіть сценарій у 3–5 реченнях у ${FORM} або на ${CONTACT} — отримаєте тариф (LITE / PRO / CUSTOM), термін і орієнтовну ціну протягом робочого дня.`,
       },
-      { type: 'h2', text: 'Тарифи TeleBots на Telegram-ботів (2026)' },
+      { type: 'h2', text: 'Тарифи TeleBots на Telegram-ботів (2027)' },
       {
         type: 'pricing',
         plans: [
@@ -494,13 +494,13 @@ export const pricingPosts: BlogPost[] = [
     slug: 'skilky-koshtuye-dyzayn',
     category: 'pricing',
     publishedAt: '2026-05-12',
-    updatedAt: '2026-05-25',
+    updatedAt: '2027-01-01',
     readingTimeMinutes: 11,
     image: IMG.design,
     imageAlt: 'UI/UX дизайн — макет інтерфейсу смартфона',
     featured: true,
-    seoTitle: 'Скільки коштує дизайн сайту та бренду у 2026',
-    title: 'Скільки коштує дизайн сайту та бренду у 2026: LOGO, BRAND, UI/UX',
+    seoTitle: 'Скільки коштує дизайн сайту та бренду у 2027',
+    title: 'Скільки коштує дизайн сайту та бренду у 2027: LOGO, BRAND, UI/UX',
     description:
       'Ціни на дизайн TeleBots: лого $150–300, фірмовий стиль $300–600, UI/UX від $500. Figma, брендбук, handoff у розробку.',
     keywords:
@@ -509,9 +509,9 @@ export const pricingPosts: BlogPost[] = [
     sections: [
       {
         type: 'p',
-        text: `Дизайн сайту та бренду в 2026 році — це не «красива картинка», а система, яка підвищує довіру, впізнаваність і конверсію. Логотип, фірмовий стиль (айдентика) і UI/UX-макети в Figma закладають основу для [розробки сайту](/uk/services/websites), [чат-бота](/uk/services/chatbots) або ${APPS}. У [TeleBots](/uk) ${DESIGN} — 2–3 раунди правок у межах ТЗ. Ціни нижче; точну оцінку — після ${CONSULT} через ${FORM} або ${CONTACT}.`,
+        text: `Дизайн сайту та бренду в 2027 році — це не «красива картинка», а система, яка підвищує довіру, впізнаваність і конверсію. Логотип, фірмовий стиль (айдентика) і UI/UX-макети в Figma закладають основу для [розробки сайту](/uk/services/websites), [чат-бота](/uk/services/chatbots) або ${APPS}. У [TeleBots](/uk) ${DESIGN} — 2–3 раунди правок у межах ТЗ. Ціни нижче; точну оцінку — після ${CONSULT} через ${FORM} або ${CONTACT}.`,
       },
-      { type: 'h2', text: 'Тарифи TeleBots на дизайн (2026)' },
+      { type: 'h2', text: 'Тарифи TeleBots на дизайн (2027)' },
       {
         type: 'pricing',
         plans: [
