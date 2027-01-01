@@ -12,7 +12,7 @@ const BlogPost1 = () => {
   const commandsCode = `from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import CommandHandler, CallbackQueryHandler
 
-def help_command(update: Update, context: CallbackContext) -> None:
+async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     keyboard = [
         [
             InlineKeyboardButton("📝 Команди", callback_data='commands'),
@@ -25,27 +25,30 @@ def help_command(update: Update, context: CallbackContext) -> None:
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
     
-    update.message.reply_text(
+    await update.message.reply_text(
         'Оберіть розділ довідки:',
         reply_markup=reply_markup
     )`;
 
-  const mediaCode = `from telegram.ext import MessageHandler, Filters
+  const mediaCode = `from telegram.ext import MessageHandler, filters
 
-def handle_photo(update: Update, context: CallbackContext) -> None:
+async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     # Отримуємо найбільшу версію фото
     photo = update.message.photo[-1]
     
     # Зберігаємо фото
-    file = photo.get_file()
-    file.download('user_photo.jpg')
+    file = await photo.get_file()
+    await file.download_to_drive('user_photo.jpg')
     
     # Відправляємо відповідь
-    update.message.reply_text(
+    await update.message.reply_text(
         f"Фото збережено!\n"
         f"Розмір: {photo.width}x{photo.height}\n"
         f"File ID: {photo.file_id[:20]}..."
-    )`;
+    )
+
+# Реєстрація в main():
+app.add_handler(MessageHandler(filters.PHOTO, handle_photo))`;
 
   const dbCode = `import sqlite3
 from datetime import datetime
@@ -65,21 +68,23 @@ def init_db():
         )
     ''')`;
 
-  const schedulerCode = `from telegram.ext import JobQueue
+  const schedulerCode = `# pip install "python-telegram-bot[job-queue]"
 from datetime import time
+from zoneinfo import ZoneInfo
 
-def schedule_daily_message(context: CallbackContext) -> None:
-    context.bot.send_message(
+from telegram.ext import ContextTypes
+
+async def send_daily_message(context: ContextTypes.DEFAULT_TYPE) -> None:
+    await context.bot.send_message(
         chat_id='YOUR_CHAT_ID',
         text='Це щоденне повідомлення!'
     )
 
-def schedule_jobs(job_queue: JobQueue) -> None:
-    # Відправка повідомлення кожен день о 10:00
-    job_queue.run_daily(
-        schedule_daily_message,
-        time(hour=10, minute=0)
-    )`;
+# У main(): щодня о 10:00 за київським часом
+app.job_queue.run_daily(
+    send_daily_message,
+    time(hour=10, minute=0, tzinfo=ZoneInfo('Europe/Kyiv'))
+)`;
 
   return (
     <div className="max-w-4xl mx-auto">
@@ -162,7 +167,7 @@ def schedule_jobs(job_queue: JobQueue) -> None:
         <div className="bg-gray-100 p-6 rounded-lg mb-6">
           <h3 className="font-bold mb-4">Необхідні інструменти:</h3>
           <ul className="space-y-2">
-            <li>✅ Python 3.7 або новіше</li>
+            <li>✅ Python 3.10 або новіше</li>
             <li>✅ pip (менеджер пакетів Python)</li>
             <li>✅ Текстовий редактор (VS Code, PyCharm, тощо)</li>
             <li>✅ Віртуальне середовище (опціонально, але рекомендовано)</li>
@@ -182,7 +187,10 @@ venv\Scripts\activate
 source venv/bin/activate
 
 # Встановлення бібліотеки
-pip install python-telegram-bot`}
+pip install python-telegram-bot
+
+# Токен від BotFather (Linux/Mac)
+export BOT_TOKEN=ваш_токен`}
           </code>
         </pre>
       </div>
@@ -199,48 +207,59 @@ pip install python-telegram-bot`}
         <pre className="bg-gray-100 p-4 mb-6 rounded-lg shadow-md overflow-x-auto">
           <code>
 {`import logging
-from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
-from telegram.ext import Updater, CommandHandler, CallbackContext, MessageHandler, Filters
+import os
+
+from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
+from telegram.ext import (
+    Application,
+    CallbackQueryHandler,
+    CommandHandler,
+    ContextTypes,
+    MessageHandler,
+    filters,
+)
 
 # Налаштування логування
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     level=logging.INFO
 )
-
-logger = logging.getLogger(__name__)
+# httpx пише в лог адресу запиту разом з токеном, тому лише попередження
+logging.getLogger('httpx').setLevel(logging.WARNING)
 
 # Обробник команди /start
-def start(update: Update, context: CallbackContext) -> None:
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     keyboard = [
         [InlineKeyboardButton("📚 Допомога", callback_data='help')],
         [InlineKeyboardButton("ℹ️ Про бота", callback_data='about')]
     ]
-    reply_markup = InlineKeyboardMarkup(keyboard)
-    
-    update.message.reply_text(
-        'Привіт! Я ваш перший Telegram бот.\n'
-        'Оберіть опцію нижче:',
-        reply_markup=reply_markup
+    await update.message.reply_text(
+        'Привіт! Я ваш перший Telegram бот. Оберіть опцію нижче:',
+        reply_markup=InlineKeyboardMarkup(keyboard)
     )
 
+# Обробник натискань на кнопки
+async def on_button(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    query = update.callback_query
+    await query.answer()
+    texts = {'help': 'Напишіть будь-яке повідомлення', 'about': 'Навчальний бот'}
+    await query.edit_message_text(texts.get(query.data, 'Невідома кнопка'))
+
 # Обробник текстових повідомлень
-def echo(update: Update, context: CallbackContext) -> None:
-    update.message.reply_text(f"Ви написали: {update.message.text}")
+async def echo(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    await update.message.reply_text(f"Ви написали: {update.message.text}")
 
 def main() -> None:
-    # Введіть токен, отриманий від @BotFather
-    updater = Updater("YOUR_TOKEN_HERE")
-
-    dispatcher = updater.dispatcher
+    # Токен від @BotFather беремо зі змінної середовища
+    app = Application.builder().token(os.environ['BOT_TOKEN']).build()
 
     # Додавання обробників
-    dispatcher.add_handler(CommandHandler("start", start))
-    dispatcher.add_handler(MessageHandler(Filters.text & ~Filters.command, echo))
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(CallbackQueryHandler(on_button))
+    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, echo))
 
     # Запуск бота
-    updater.start_polling()
-    updater.idle()
+    app.run_polling()
 
 if __name__ == '__main__':
     main()`}
@@ -270,7 +289,7 @@ if __name__ == '__main__':
             <li><strong>Обробники повідомлень (Handlers)</strong> - це функції, які реагують на певні типи повідомлень або команд. Наприклад, CommandHandler обробляє команди, що починаються з "/", а MessageHandler може обробляти текстові повідомлення, фото, документи тощо.</li>
             <li><strong>Контекст (Context)</strong> - об'єкт, який містить додаткову інформацію про поточний стан бота та може використовуватися для зберігання тимчасових даних під час розмови з користувачем.</li>
             <li><strong>Оновлення (Update)</strong> - об'єкт, який містить всю інформацію про вхідне повідомлення або дію користувача, включаючи текст повідомлення, інформацію про користувача, чат тощо.</li>
-            <li><strong>Диспетчер (Dispatcher)</strong> - компонент, який відповідає за маршрутизацію вхідних повідомлень до відповідних обробників.</li>
+            <li><strong>Застосунок (Application)</strong> - компонент, який відповідає за маршрутизацію вхідних повідомлень до відповідних обробників.</li>
           </ul>
         </div>
       </div>
@@ -417,16 +436,16 @@ TOKEN = os.getenv('BOT_TOKEN')
               <pre className="bg-gray-100 p-4 rounded-lg shadow-md overflow-x-auto">
                 <code>{`
 def admin_required(func):
-    def wrapper(update: Update, context: CallbackContext):
+    async def wrapper(update: Update, context: ContextTypes.DEFAULT_TYPE):
         user_id = update.effective_user.id
         if user_id not in ADMIN_IDS:
-            update.message.reply_text("Доступ заборонено!")
+            await update.message.reply_text("Доступ заборонено!")
             return
-        return func(update, context)
+        return await func(update, context)
     return wrapper
 
 @admin_required
-def admin_command(update: Update, context: CallbackContext):
+async def admin_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # Код для адміністраторів
     pass
                 `}</code>

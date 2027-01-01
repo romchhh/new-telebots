@@ -81,7 +81,8 @@ export function initMenu(): () => void {
   const setMenuChrome = (open: boolean) => {
     header.classList.toggle('site-header--menu', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    const label = toggle.querySelectorAll('.menu-toggle-label > span')[open ? 1 : 0];
+    toggle.setAttribute('aria-label', label?.textContent || (open ? 'Close menu' : 'Open menu'));
     nav.hidden = !open;
     if (controls) {
       if (open) {

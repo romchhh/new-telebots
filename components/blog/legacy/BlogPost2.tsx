@@ -78,26 +78,26 @@ def create_hubspot_contact(api_key, properties):
     except Exception as e:
         print(f"Exception when creating contact: {e}")`;
 
-  const openaiCode = `import openai
-from telegram import Update
-from telegram.ext import CallbackContext
+  const openaiCode = `# pip install openai python-telegram-bot
+import os
 
-async def handle_ai_response(update: Update, context: CallbackContext):
-    user_message = update.message.text
-    
+from openai import AsyncOpenAI
+from telegram import Update
+from telegram.ext import ContextTypes
+
+client = AsyncOpenAI()  # бере ключ зі змінної OPENAI_API_KEY
+
+async def handle_ai_response(update: Update, context: ContextTypes.DEFAULT_TYPE):
     try:
-        response = await openai.ChatCompletion.create(
-            model="gpt-3.5-turbo",
+        response = await client.chat.completions.create(
+            model=os.environ["OPENAI_MODEL"],  # назву моделі тримайте в налаштуваннях
             messages=[
                 {"role": "system", "content": "Ви - корисний асистент"},
-                {"role": "user", "content": user_message}
-            ]
+                {"role": "user", "content": update.message.text},
+            ],
         )
-        
-        ai_response = response.choices[0].message.content
-        await update.message.reply_text(ai_response)
-        
-    except Exception as e:
+        await update.message.reply_text(response.choices[0].message.content)
+    except Exception:
         await update.message.reply_text(
             "Вибачте, виникла помилка при обробці запиту."
         )`;

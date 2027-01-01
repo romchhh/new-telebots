@@ -13,14 +13,7 @@ const LegacyArticles: Record<number, ComponentType> = {
   5: dynamic(() => import('./BlogPost5')),
   6: dynamic(() => import('./BlogPost6')),
   7: dynamic(() => import('./BlogPost7')),
-  8: dynamic(() => import('./BlogPost8')),
-  9: dynamic(() => import('./BlogPost9')),
   10: dynamic(() => import('./BlogPost10')),
-  11: dynamic(() => import('./BlogPost11')),
-  12: dynamic(() => import('./BlogPost12')),
-  13: dynamic(() => import('./BlogPost13')),
-  14: dynamic(() => import('./BlogPost14')),
-  15: dynamic(() => import('./BlogPost15')),
 };
 
 export default function LegacyBlogContent({ legacyId }: { legacyId: number }) {

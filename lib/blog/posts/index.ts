@@ -2,10 +2,12 @@ import type { BlogPost } from '../types';
 import { pricingPosts } from './pricing';
 import { telegramBusinessPosts } from './telegram-business';
 import { legacyBlogMeta } from '../legacy-meta';
+import { refreshedPosts } from './refreshed';
 
 export const allBlogPosts: BlogPost[] = [
   ...telegramBusinessPosts,
   ...pricingPosts,
+  ...refreshedPosts,
   ...legacyBlogMeta,
 ];
 
