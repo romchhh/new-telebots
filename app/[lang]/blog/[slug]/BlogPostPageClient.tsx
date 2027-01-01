@@ -52,13 +52,13 @@ export default function BlogPostPageClient({ post }: { post: BlogPost }) {
       />
       {faqs.length > 0 ? <StructuredData type="faq" lang="uk" faqs={faqs} /> : null}
 
-      <article id="main-content" className="bg-white pt-16 md:pt-28 lg:pt-32">
+      <article id="main-content" className="bg-white pt-24 md:pt-28 lg:pt-32">
         {!isLegacy ? (
           <>
             <header className={`mx-auto max-w-4xl pb-8 ${SITE_PX}`}>
               <Breadcrumbs variant="inline" items={visibleBreadcrumbs} />
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">
-                {dateStr} · {post.readingTimeMinutes} min
+                {dateStr} · {post.readingTimeMinutes} хв
               </p>
               <h1
                 className="text-3xl font-black leading-tight tracking-tight text-black sm:text-4xl md:text-5xl"
