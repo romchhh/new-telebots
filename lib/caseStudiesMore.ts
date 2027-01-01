@@ -237,9 +237,9 @@ const dente: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'Denté',
       seoTitle: 'Кейс Denté: сайт стоматологічної клініки',
-      heroTitle: 'Denté — сайт стоматологічної клініки під довіру й запис',
+      heroTitle: 'Denté — сайт стоматології з записом на консультацію',
       heroLead:
-        'Сучасний сайт для стоматологічної клініки з акцентом на довіру та конверсію: преміальний дизайн, логічна структура, зручний запис на консультацію, адаптивність і швидке завантаження.',
+        'Сайт стоматологічної клініки: пацієнт бачить послуги та команду лікарів і записується на консультацію. Спокійний преміальний дизайн, зручний на телефоні, швидко завантажується.',
       visitSite: 'Обговорити подібний проєкт',
       stats: [
         { value: '1', label: 'фокус на довірі' },
@@ -285,9 +285,9 @@ const dente: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'Denté',
       seoTitle: 'Denté case: dental clinic website',
-      heroTitle: 'Denté — dental clinic site built for trust and bookings',
+      heroTitle: 'Denté — dental clinic website with consultation booking',
       heroLead:
-        'A modern clinic website focused on trust and conversion: premium design, clear structure, easy consultation booking, full responsiveness and fast load times.',
+        'A dental clinic website: patients see the services and the team of doctors and book a consultation. Calm premium design, easy to use on a phone, fast to load.',
       visitSite: 'Discuss a similar project',
       stats: [
         { value: '1', label: 'trust-first design' },
@@ -333,9 +333,9 @@ const dente: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'Denté',
       seoTitle: 'Strona dla kliniki stomatologicznej Denté',
-      heroTitle: 'Denté — strona kliniki stomatologicznej z zapisem na wizytę',
+      heroTitle: 'Denté — strona gabinetu stomatologicznego z zapisem na wizytę',
       heroLead:
-        'Nowoczesna strona kliniki z naciskiem na zaufanie i konwersję: projekt premium, jasna struktura, wygodny zapis, responsywność i szybkie ładowanie.',
+        'Strona kliniki stomatologicznej: pacjent widzi usługi i zespół lekarzy i umawia się na konsultację. Spokojny projekt premium, wygodny na telefonie, szybkie ładowanie.',
       visitSite: 'Omów podobny projekt',
       stats: [
         { value: '1', label: 'nacisk na zaufanie' },
@@ -380,9 +380,9 @@ const dente: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'Denté',
       seoTitle: 'Кейс Denté: сайт стоматологической клиники',
-      heroTitle: 'Denté — сайт стоматологической клиники под доверие и запись',
+      heroTitle: 'Denté — сайт стоматологии с записью на консультацию',
       heroLead:
-        'Современный сайт клиники с акцентом на доверие и конверсию: премиальный дизайн, логичная структура, удобная запись, адаптивность и быстрая загрузка.',
+        'Сайт стоматологической клиники: пациент видит услуги и команду врачей и записывается на консультацию. Спокойный премиальный дизайн, удобный на телефоне, быстро загружается.',
       visitSite: 'Обсудить похожий проект',
       stats: [
         { value: '1', label: 'фокус на доверии' },
@@ -436,9 +436,9 @@ const royalAcademy: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'Royal Academy',
       seoTitle: 'Кейс Royal Academy: сайт школи',
-      heroTitle: 'Royal Academy School — сайт школи з сильним першим екраном',
+      heroTitle: 'Royal Academy School — сайт школи англійської мови',
       heroLead:
-        'Сайт школи з акцентом на перше враження: яскравий дизайн, зрозуміла структура, продумані CTA, адаптивність і швидке завантаження. Кожен блок допомагає знайти інформацію й залишити заявку на навчання.',
+        'Сайт школи англійської: відвідувач бачить, про що курс, яка програма й тарифи, читає відповіді на питання та залишає заявку. Дизайн яскравий, адаптований під телефон, сторінки швидко завантажуються.',
       visitSite: 'Відкрити сайт',
       stats: [
         { value: '↑', label: 'сильний перший екран' },
@@ -484,9 +484,9 @@ const royalAcademy: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'Royal Academy',
       seoTitle: 'Royal Academy case: school website',
-      heroTitle: 'Royal Academy School — school site with a strong hero',
+      heroTitle: 'Royal Academy School — website for an English language school',
       heroLead:
-        'A school website built for first impression: vivid design, clear structure, thoughtful CTAs, responsiveness and fast pages. Every block helps visitors find answers and apply.',
+        'A website for an English school: visitors see what the course is about, check the programme and pricing, read the answers to common questions and apply. Bright design, mobile-friendly, fast pages.',
       visitSite: 'Visit site',
       stats: [
         { value: '↑', label: 'strong first screen' },
@@ -531,9 +531,9 @@ const royalAcademy: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'Royal Academy',
       seoTitle: 'Strona internetowa dla szkoły Royal Academy',
-      heroTitle: 'Royal Academy School — strona internetowa dla szkoły',
+      heroTitle: 'Royal Academy School — strona szkoły języka angielskiego',
       heroLead:
-        'Strona szkoły, która robi dobre pierwsze wrażenie: wyrazisty projekt, jasna struktura, CTA, responsywność i szybkość. Każda sekcja prowadzi do informacji i zgłoszenia.',
+        'Strona szkoły angielskiego: odwiedzający widzi, o czym jest kurs, jaki ma program i cennik, czyta odpowiedzi na pytania i wysyła zgłoszenie. Wyrazisty projekt, wygodny na telefonie, szybkie ładowanie.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '↑', label: 'mocny pierwszy ekran' },
@@ -578,9 +578,9 @@ const royalAcademy: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'Royal Academy',
       seoTitle: 'Кейс Royal Academy: сайт школы',
-      heroTitle: 'Royal Academy School — сайт школы с сильным первым экраном',
+      heroTitle: 'Royal Academy School — сайт школы английского языка',
       heroLead:
-        'Сайт школы с акцентом на первое впечатление: яркий дизайн, понятная структура, CTA, адаптивность и быстрая загрузка.',
+        'Сайт школы английского: посетитель видит, о чём курс, какая программа и тарифы, читает ответы на вопросы и оставляет заявку. Яркий дизайн, удобный на телефоне, быстрые страницы.',
       visitSite: 'Открыть сайт',
       stats: [
         { value: '↑', label: 'сильный первый экран' },

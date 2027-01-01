@@ -27,9 +27,9 @@ const lumenCrm: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'Lumen CRM',
       seoTitle: 'Кейс Lumen CRM: кастомна CRM під студію',
-      heroTitle: 'Lumen CRM — кастомна система під одну студію',
+      heroTitle: 'Lumen CRM — CRM для студії: каталог і заявки з сайту',
       heroLead:
-        'Не коробковий SaaS, а CRM під конкретну компанію: каталог продуктів, черга запитів із сайту, медіатека й ролі «редактор каталогу / менеджер лідів». Усе зібрано під їхній щоденний процес, а не під чужі поля.',
+        'Адмін-система, зроблена під процес однієї студії: каталог продуктів, черга заявок із сайту з нагадуваннями, медіатека та окремі права для тих, хто веде каталог і хто відповідає клієнтам.',
       visitSite: 'Деталі проєкту',
       stats: [
         { value: '1', label: 'компанія — один кастомний ТЗ' },
@@ -72,9 +72,9 @@ const lumenCrm: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'Lumen CRM',
       seoTitle: 'Lumen CRM case: custom CRM for one studio',
-      heroTitle: 'Lumen CRM — a custom system for one studio',
+      heroTitle: 'Lumen CRM — CRM for a studio: catalogue and website enquiries',
       heroLead:
-        'Not boxed SaaS — a CRM built for one company: product catalog, site inquiry queue, media library, and roles for catalog editors vs lead managers.',
+        'An admin system built around one studio’s process: a product catalogue, a queue of website enquiries with follow-ups, a media library, and separate rights for catalogue editors and lead managers.',
       visitSite: 'Project details',
       stats: [
         { value: '1', label: 'company — one custom brief' },
@@ -117,9 +117,9 @@ const lumenCrm: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'Lumen CRM',
       seoTitle: 'Dedykowany system CRM dla studia — Lumen',
-      heroTitle: 'Lumen CRM — system CRM dla jednej firmy',
+      heroTitle: 'Lumen CRM — CRM dla studia: katalog i zapytania ze strony',
       heroLead:
-        'Nie gotowy program z abonamentem, lecz CRM dla konkretnej firmy: katalog produktów, kolejka zapytań, media i osobne role dla katalogu i zapytań.',
+        'System zbudowany pod proces jednego studia: katalog produktów, kolejka zapytań ze strony z przypomnieniami, biblioteka mediów i osobne uprawnienia dla katalogu i obsługi zapytań.',
       visitSite: 'Szczegóły projektu',
       stats: [
         { value: '1', label: 'firma — jeden brief' },
@@ -160,9 +160,9 @@ const lumenCrm: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'Lumen CRM',
       seoTitle: 'Кейс Lumen CRM: кастомная CRM под студию',
-      heroTitle: 'Lumen CRM — кастомная система под одну студию',
+      heroTitle: 'Lumen CRM — CRM для студии: каталог и заявки с сайта',
       heroLead:
-        'Не коробка SaaS, а CRM под конкретную компанию: каталог, очередь запросов с сайта, медиатека и роли «каталог / только лиды».',
+        'Админ-система под процесс одной студии: каталог продуктов, очередь заявок с сайта с напоминаниями, медиатека и отдельные права для тех, кто ведёт каталог и кто отвечает клиентам.',
       visitSite: 'Детали проекта',
       stats: [
         { value: '1', label: 'компания — одно ТЗ' },
@@ -211,9 +211,9 @@ const adfocusCrm: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'AdFocus CRM',
       seoTitle: 'Кейс AdFocus CRM: кастом фарм + CRM під компанію',
-      heroTitle: 'AdFocus CRM — кастом під фарм-операції й продажі',
+      heroTitle: 'AdFocus CRM — CRM для фарм-команди та менеджерів продажів',
       heroLead:
-        'Система під окрему компанію з нестандартним ТЗ: окремі зони фарму й CRM, ієрархія ролей (суперадмін → фармер), метрики профіту/банів і API — того, чого немає в універсальних CRM «для всіх».',
+        'Внутрішня система однієї компанії: окремі кабінети для фарму та роботи з клієнтами, чотири ролі доступу, дашборд із профітом, активними акаунтами й банами та REST API.',
       visitSite: 'Деталі проєкту',
       stats: [
         { value: '2', label: 'зони: фарм + CRM' },
@@ -256,9 +256,9 @@ const adfocusCrm: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'AdFocus CRM',
       seoTitle: 'AdFocus CRM case: custom farm + CRM for one company',
-      heroTitle: 'AdFocus CRM — custom for farm ops and sales',
+      heroTitle: 'AdFocus CRM — CRM for a farming team and sales managers',
       heroLead:
-        'Built for one company with a non-standard brief: separate farm and CRM zones, role hierarchy, profit/ban metrics and API — things generic CRMs do not cover.',
+        'An internal system for one company: separate workspaces for account farming and client work, four access roles, a dashboard with profit, active accounts and bans, and a REST API.',
       visitSite: 'Project details',
       stats: [
         { value: '2', label: 'zones: farm + CRM' },
@@ -300,9 +300,9 @@ const adfocusCrm: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'AdFocus CRM',
       seoTitle: 'System CRM na zamówienie — AdFocus',
-      heroTitle: 'AdFocus CRM — system dla farmu i sprzedaży',
+      heroTitle: 'AdFocus CRM — CRM dla zespołu farm i handlowców',
       heroLead:
-        'System pod jedną firmę: osobne strefy farm i CRM, hierarchia ról, metryki profit/ban i API — zamiast gotowego programu.',
+        'Wewnętrzny system jednej firmy: osobne panele dla farmu i obsługi klientów, cztery role dostępu, pulpit z zyskiem, aktywnymi kontami i banami oraz REST API.',
       visitSite: 'Szczegóły projektu',
       stats: [
         { value: '2', label: 'strefy: farm + CRM' },
@@ -343,9 +343,9 @@ const adfocusCrm: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'AdFocus CRM',
       seoTitle: 'Кейс AdFocus CRM: кастом фарм + CRM под компанию',
-      heroTitle: 'AdFocus CRM — кастом под фарм и продажи',
+      heroTitle: 'AdFocus CRM — CRM для фарм-команды и менеджеров продаж',
       heroLead:
-        'Система под одну компанию: зоны фарма и CRM, иерархия ролей, метрики профита/банов и API — вне универсального SaaS.',
+        'Внутренняя система одной компании: отдельные кабинеты для фарма и работы с клиентами, четыре роли доступа, дашборд с профитом, активными аккаунтами и банами и REST API.',
       visitSite: 'Детали проекта',
       stats: [
         { value: '2', label: 'зоны: фарм + CRM' },
@@ -394,9 +394,9 @@ const elfDuckCrm: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'Elf Duck CRM',
       seoTitle: 'Кейс Elf Duck CRM: кастомна CRM продажів і маркетингу',
-      heroTitle: 'Elf Duck CRM — кастом під e-commerce команду',
+      heroTitle: 'Elf Duck CRM — CRM для інтернет-магазину: продажі й маркетинг',
       heroLead:
-        'CRM під конкретний бренд і його відділи: замовлення, клієнти, ліди, реферали, пуші та product insights. Не «універсальна воронка», а модулі під їхні KPI й маркетинг.',
+        'Власна CRM бренду: замовлення, клієнти й ліди, реферали, кешбек, промокоди та пуші. Дашборд показує виручку, середній чек, повторні покупки й динаміку кожного SKU.',
       visitSite: 'Деталі проєкту',
       stats: [
         { value: '↑', label: 'sales + marketing в одному ТЗ' },
@@ -439,9 +439,9 @@ const elfDuckCrm: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'Elf Duck CRM',
       seoTitle: 'Elf Duck CRM case: custom sales & marketing CRM',
-      heroTitle: 'Elf Duck CRM — custom for an e-commerce team',
+      heroTitle: 'Elf Duck CRM — CRM for an online store: sales and marketing',
       heroLead:
-        'CRM for one brand and its teams: orders, clients, leads, referrals, push and product insights — modules for their KPIs, not a generic funnel.',
+        'The brand’s own CRM: orders, clients and leads, referrals, cashback, promo codes and push messages. The dashboard shows revenue, average order value, repeat purchases and the trend of each SKU.',
       visitSite: 'Project details',
       stats: [
         { value: '↑', label: 'sales + marketing in one brief' },
@@ -484,9 +484,9 @@ const elfDuckCrm: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'Elf Duck CRM',
       seoTitle: 'CRM dla sprzedaży i marketingu e-commerce — Elf Duck',
-      heroTitle: 'Elf Duck CRM — system dla zespołu sklepu internetowego',
+      heroTitle: 'Elf Duck CRM — CRM dla sklepu internetowego: sprzedaż i marketing',
       heroLead:
-        'CRM dla konkretnej marki: zamówienia, klienci, zapytania, referral, push i analizy SKU — moduły zgodne z ich KPI.',
+        'Własny CRM marki: zamówienia, klienci i zapytania, polecenia, cashback, kody rabatowe i powiadomienia push. Pulpit pokazuje przychód, średni koszyk, ponowne zakupy i dynamikę każdego SKU.',
       visitSite: 'Szczegóły projektu',
       stats: [
         { value: '↑', label: 'sprzedaż + marketing' },
@@ -527,9 +527,9 @@ const elfDuckCrm: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'Elf Duck CRM',
       seoTitle: 'Кейс Elf Duck CRM: кастомная CRM продаж и маркетинга',
-      heroTitle: 'Elf Duck CRM — кастом под e-commerce команду',
+      heroTitle: 'Elf Duck CRM — CRM для интернет-магазина: продажи и маркетинг',
       heroLead:
-        'CRM под конкретный бренд: заказы, клиенты, лиды, рефералы, пуши и insights по SKU — модули под их KPI, не универсальная воронка.',
+        'Собственная CRM бренда: заказы, клиенты и лиды, рефералы, кешбэк, промокоды и пуши. Дашборд показывает выручку, средний чек, повторные покупки и динамику каждого SKU.',
       visitSite: 'Детали проекта',
       stats: [
         { value: '↑', label: 'sales + marketing' },

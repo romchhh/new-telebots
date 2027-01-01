@@ -426,9 +426,9 @@ const newStudyLine: CaseStudyDefinition = {
     uk: {
       breadcrumbLabel: 'New Study Line',
       seoTitle: 'Кейс New Study Line: сайт школи англійської',
-      heroTitle: 'New Study Line — сайт школи англійської під лідогенерацію',
+      heroTitle: 'New Study Line — сайт школи англійської із записом на пробний урок',
       heroLead:
-        'Повноцінний інструмент залучення лідів для школи англійської: форми на пробні уроки, онлайн-тест рівня, SEO-блог і чистий код без конструкторів — швидкість для користувача й Google.',
+        'Сайт, який приводить школі учнів: форми запису на пробний урок, онлайн-тест рівня англійської та блог для пошуку Google. Написаний без конструкторів, тому швидко відкривається.',
       visitSite: 'Відкрити сайт',
       stats: [
         { value: '↑', label: 'форми на пробні уроки' },
@@ -474,9 +474,9 @@ const newStudyLine: CaseStudyDefinition = {
     en: {
       breadcrumbLabel: 'New Study Line',
       seoTitle: 'New Study Line case: English school site',
-      heroTitle: 'New Study Line — English school site built for lead gen',
+      heroTitle: 'New Study Line — English school website with trial lesson sign-up',
       heroLead:
-        'A full lead-generation tool for an English school: trial-lesson forms, an online level test, an SEO blog and clean code without page builders — speed for users and Google.',
+        'A website that brings the school new students: trial lesson forms, an online English level test and a blog for Google search. Built without page builders, so it loads fast.',
       visitSite: 'Visit site',
       stats: [
         { value: '↑', label: 'trial-lesson forms' },
@@ -522,9 +522,9 @@ const newStudyLine: CaseStudyDefinition = {
     pl: {
       breadcrumbLabel: 'New Study Line',
       seoTitle: 'Strona dla szkoły angielskiego New Study Line',
-      heroTitle: 'New Study Line — strona szkoły angielskiego, która pozyskuje uczniów',
+      heroTitle: 'New Study Line — strona szkoły angielskiego z zapisem na lekcję próbną',
       heroLead:
-        'Narzędzie do pozyskiwania uczniów dla szkoły angielskiego: formularze lekcji próbnych, test poziomu, blog SEO i czysty kod bez kreatorów.',
+        'Strona, która przyprowadza szkole uczniów: formularze zapisu na lekcję próbną, test poziomu angielskiego i blog pod wyszukiwarkę Google. Bez kreatorów, więc ładuje się szybko.',
       visitSite: 'Otwórz stronę',
       stats: [
         { value: '↑', label: 'formularze lekcji próbnych' },
@@ -569,9 +569,9 @@ const newStudyLine: CaseStudyDefinition = {
     ru: {
       breadcrumbLabel: 'New Study Line',
       seoTitle: 'Кейс New Study Line: сайт школы английского',
-      heroTitle: 'New Study Line — сайт школы английского под лидогенерацию',
+      heroTitle: 'New Study Line — сайт школы английского с записью на пробный урок',
       heroLead:
-        'Полноценный инструмент привлечения лидов для школы английского: формы на пробные уроки, онлайн-тест уровня, SEO-блог и чистый код без конструкторов.',
+        'Сайт, который приводит школе учеников: формы записи на пробный урок, онлайн-тест уровня английского и блог для поиска Google. Сделан без конструкторов, поэтому быстро открывается.',
       visitSite: 'Открыть сайт',
       stats: [
         { value: '↑', label: 'формы на пробные уроки' },

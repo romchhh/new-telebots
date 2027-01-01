@@ -50,25 +50,6 @@ function splitHighlightPhrases(highlights?: string, tags?: string[]) {
   );
 }
 
-function emphasizeText(text: string, phrases: string[]) {
-  const unique = [...new Set(phrases.map((item) => item.trim()).filter((item) => item.length >= 3))].sort(
-    (a, b) => b.length - a.length
-  );
-  if (!unique.length) return text;
-  const escaped = unique.map((item) => item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  const parts = text.split(new RegExp(`(${escaped.join('|')})`, 'gi'));
-  return parts.map((part, index) => {
-    const hit = unique.some((phrase) => phrase.toLowerCase() === part.toLowerCase());
-    return hit ? (
-      <strong key={`${part}-${index}`} className="font-semibold text-neutral-900">
-        {part}
-      </strong>
-    ) : (
-      part
-    );
-  });
-}
-
 function caseChallengeHeading(lang: Language, projectName: string) {
   return copy(
     lang,
@@ -175,6 +156,9 @@ export default function CasePage({ caseId }: CasePageProps) {
     portfolioCard?.subtitle ||
     caseData?.subtitle ||
     '';
+  // «Бренд — що це за проєкт»: бренд крупно, пояснення окремим рядком (текст H1 не змінюється)
+  const [titleBrand, ...titleRest] = title.split(' — ');
+  const titleKind = titleRest.join(' — ');
   const highlightPhrases = splitHighlightPhrases(portfolioCard?.highlights, portfolioCard?.tags);
   const crumb = studyCopy?.breadcrumbLabel || caseData?.title || caseId;
   const visitLabel =
@@ -224,8 +208,21 @@ export default function CasePage({ caseId }: CasePageProps) {
                 className="font-black uppercase leading-[0.92] tracking-[-0.02em] text-white text-[clamp(1.85rem,7.4vw,2.65rem)] sm:text-[clamp(2.25rem,5.6vw,3.35rem)] md:text-5xl lg:text-6xl xl:text-[4.5rem] xl:leading-[0.9]"
                 style={montserrat}
               >
-                {title}
+                {titleBrand}
+                {titleKind ? (
+                  <>
+                    <span className="sr-only"> — </span>
+                    <span className="mt-3 block max-w-2xl text-xl font-semibold normal-case leading-snug tracking-normal sm:text-2xl md:text-3xl">
+                      {titleKind}
+                    </span>
+                  </>
+                ) : null}
               </h1>
+              {overview ? (
+                <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 md:text-lg" style={sans}>
+                  {overview}
+                </p>
+              ) : null}
             </div>
           </div>
 
@@ -266,27 +263,17 @@ export default function CasePage({ caseId }: CasePageProps) {
               { name: crumb },
             ]}
           />
-          {overview ? (
-            <div className="mt-6 max-w-3xl">
-              <p
-                className="text-lg leading-relaxed text-neutral-600 md:text-xl md:leading-relaxed"
-                style={sans}
-              >
-                {emphasizeText(overview, highlightPhrases)}
-              </p>
-              {highlightPhrases.length ? (
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {highlightPhrases.map((item) => (
-                    <li
-                      key={item}
-                      className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-3.5 py-1.5 text-sm font-semibold text-neutral-900`}
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </div>
+          {highlightPhrases.length ? (
+            <ul className="mt-6 flex max-w-3xl flex-wrap gap-2">
+              {highlightPhrases.map((item) => (
+                <li
+                  key={item}
+                  className={`${RADIUS_PILL} border border-neutral-200 bg-neutral-50 px-3.5 py-1.5 text-sm font-semibold text-neutral-900`}
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
           ) : null}
         </div>
       </div>
