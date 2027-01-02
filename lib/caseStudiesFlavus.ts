@@ -56,9 +56,9 @@ const flavusCapital: CaseStudyDefinition = {
         eyebrow: '/ SOLUTION',
         title: 'Що зібрали',
         lead:
-          'Сайт-вітрина з сильним hero, картками послуг, блоком Health Check, процесом, about і CTA на консультацію.',
+          'Сайт-вітрина з виразним першим екраном, картками послуг, блоком Health Check, процесом, about і кнопкою запису на консультацію.',
         items: [
-          'Hero з офером і двома CTA: Speak with an advisor / Our services',
+          'Перший екран із пропозицією та двома кнопками: Speak with an advisor / Our services',
           'Картки Property Health Check і Buy · Sell · Rent · Invest',
           'Секції послуг із конкретними кроками супроводу',
           'Блок «hold, rent or sell» з порівнянними продажами й витратами',

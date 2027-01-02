@@ -23,6 +23,8 @@ import { RADIUS_PILL, RADIUS_SHELL, SITE_SECTION_Y } from '@/lib/siteUi';
 import { getCaseStudy, getCaseStudyCopy } from '@/lib/caseStudies';
 import { getPortfolioCards } from '@/lib/portfolioCards';
 import { getCaseData } from '@/lib/portfolioCases';
+import CaseGallerySection from '@/components/CaseGallerySection';
+import { CASE_GALLERY } from '@/lib/caseGallery';
 import { BREADCRUMB_HOME } from '@/lib/breadcrumbLabels';
 
 interface CasePageProps {
@@ -160,6 +162,10 @@ export default function CasePage({ caseId }: CasePageProps) {
   const [titleBrand, ...titleRest] = title.split(' — ');
   const titleKind = titleRest.join(' — ');
   const highlightPhrases = splitHighlightPhrases(portfolioCard?.highlights, portfolioCard?.tags);
+  const gallery = CASE_GALLERY[caseId];
+  // Великою цифрою показуємо лише справжні метрики; «1» та «↑» — це пункти, а не цифри
+  const metrics = (studyCopy?.stats ?? []).filter((stat) => !['1', '↑'].includes(stat.value));
+  const features = (studyCopy?.stats ?? []).filter((stat) => ['1', '↑'].includes(stat.value));
   const crumb = studyCopy?.breadcrumbLabel || caseData?.title || caseId;
   const visitLabel =
     studyCopy?.visitSite ||
@@ -278,32 +284,45 @@ export default function CasePage({ caseId }: CasePageProps) {
         </div>
       </div>
 
-      {studyCopy?.stats?.length ? (
+      {metrics.length || features.length ? (
         <section className={`bg-white ${SITE_SECTION_Y} ${SITE_PX}`}>
-          <dl className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-4 ${SITE_INNER_WIDE}`}>
-            {studyCopy.stats.map((stat, index) => (
-              <div
-                key={`${stat.value}-${stat.label}`}
-                className={`flex flex-col ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-6 sm:p-7`}
-              >
-                <div className="mb-5">
-                  <ServicePrincipleKey number={index + 1} />
-                </div>
-                <dt className="sr-only">{stat.label}</dt>
-                <dd>
-                  <p
-                    className="text-[clamp(2rem,5vw,3.25rem)] font-black leading-none tracking-tight text-neutral-900"
-                    style={display}
+          <div className={`flex flex-col gap-4 ${SITE_INNER_WIDE}`}>
+            {metrics.length ? (
+              <dl className="flex flex-col gap-4 sm:flex-row">
+                {metrics.map((stat) => (
+                  <div
+                    key={`${stat.value}-${stat.label}`}
+                    className={`flex flex-1 flex-col ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-6 sm:p-7`}
                   >
-                    {stat.value}
-                  </p>
-                  <p className="mt-3 text-sm leading-snug text-neutral-500 sm:text-base" style={sans}>
-                    {stat.label}
-                  </p>
-                </dd>
-              </div>
-            ))}
-          </dl>
+                    <dt className="order-2 mt-3 text-sm leading-snug text-neutral-500 sm:text-base" style={sans}>
+                      {stat.label}
+                    </dt>
+                    <dd
+                      className="text-[clamp(2rem,5vw,3.25rem)] font-black leading-none tracking-tight text-neutral-900"
+                      style={display}
+                    >
+                      {stat.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null}
+            {features.length ? (
+              <ul className="grid gap-4 sm:grid-cols-2 [&>li:last-child:nth-child(odd)]:sm:col-span-2">
+                {features.map((stat, index) => (
+                  <li
+                    key={stat.label}
+                    className={`flex items-center gap-4 ${RADIUS_SHELL} border border-neutral-200/80 bg-neutral-50 p-5 sm:p-6`}
+                  >
+                    <ServicePrincipleKey number={index + 1} />
+                    <p className="text-base font-semibold leading-snug text-neutral-900 first-letter:uppercase sm:text-lg" style={sans}>
+                      {stat.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
         </section>
       ) : null}
 
@@ -371,6 +390,8 @@ export default function CasePage({ caseId }: CasePageProps) {
           </div>
         </div>
       </section>
+
+      {gallery ? <CaseGallerySection lang={validLang} name={crumb} gallery={gallery} /> : null}
 
       {studyCopy?.outcome ? (
         <ServiceSplitSection eyebrow={studyCopy.outcome.eyebrow} title={studyCopy.outcome.title}>
